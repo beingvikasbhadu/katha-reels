@@ -128,6 +128,15 @@ def skel(w):
     return w.translate(_SIM)
 
 
+def stretch(a, tempo):
+    """Pitch-preserving time stretch (ffmpeg atempo): tempo 0.9 = 10% slower narration."""
+    import subprocess, imageio_ffmpeg
+    raw = (np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes()
+    r = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                        "-filter:a", f"atempo={tempo}", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-"], input=raw, capture_output=True, check=True)
+    return np.frombuffer(r.stdout, np.int16).astype(np.float32) / 32768
+
+
 def transcribe(wm, a16, sr=16000, target=14.0):
     """Whisper on short chunks cut at the quietest moments (one long pass skips whole sentences)."""
     env = np.sqrt(np.convolve(a16 ** 2, np.ones(sr // 50) / (sr // 50), mode="same"))
@@ -214,6 +223,8 @@ def main(story: Path):
         else:        # one request per character: their lines separated by paragraph breaks
             prompt = ACTING.get(who, ACTING["narrator"]) + "\n\n" + "\n\n".join(tagged(lines[i], who) for i in idx)
         a, model = speak_any(k, model, voice, prompt)
+        tempo = float(os.environ.get("SPEECH_TEMPO") or script.get("tempo") or 0.9)
+        if single and abs(tempo - 1.0) > 0.01: a = stretch(a, tempo)   # slower, same voice pitch
         print(f"{who:8s} {voice:8s} {len(idx)} lines -> {len(a) / SR:.1f}s", flush=True)
         a16 = np.interp(np.linspace(0, len(a) - 1, int(len(a) * 16000 / SR)), np.arange(len(a)), a).astype(np.float32)
         heard = transcribe(wm, a16)

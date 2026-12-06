@@ -9,14 +9,14 @@ import rig, backgrounds as BG
 ROOT = Path(__file__).parent
 API = "https://generativelanguage.googleapis.com/v1beta"
 MODELS = [m for m in os.environ.get("WRITER_MODELS", "gemini-3.8-flash,gemini-flash-latest,gemini-3.7-flash,gemini-3.6-flash").split(",") if m]
-SERIES = os.environ.get("SERIES_NAME", "पौराणिक कथाएँ")
-HANDLE = os.environ.get("IG_HANDLE", "@your.page")
+SERIES = os.environ.get("SERIES_NAME") or "अनसुनी कथाएँ"
+HANDLE = os.environ.get("IG_HANDLE") or "@ansuni_.kathayein"
 CTA_LINE = "ऐसी और कहानियों के लिए, फ़ॉलो करो।"
 POSES = [p for p in rig.POSES if p not in ("knees", "dhyana")] + ["knees", "dhyana"]
 EXPRS = ["calm", "smile", "serene", "angry", "stern", "surprised", "fear", "sad", "weary", "evil", "laugh"]
 MUSIC = ["epic", "battle", "calm", "tense", "mystery", "divine", "sad", "triumph", "anger", "playful"]
 CUES = ["boom", "hit", "sting", "riser", "swell", "dhum", "rewind"]
-VOICE_PROMPT = ("Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at a brisk pace, "
+VOICE_PROMPT = ("Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, "
                 "like telling a gripping story to a friend; change your tone slightly for each character's lines:")
 
 
@@ -82,7 +82,7 @@ VIRAL RULES (follow exactly):
 1. Line 1 = HOOK, spoken in under 4 seconds: a shocking claim, a paradox or a question that makes people stop scrolling
    (e.g. "इस योद्धा को भगवान भी नहीं हरा सकते थे…", "महाभारत का सबसे बड़ा धोखा एक इंसान ने नहीं, भगवान ने किया था।"). Never start with "एक बार की बात है".
    Line 1 must use cue "boom" and start the most dramatic scene (often a flash-forward to the climax); then use cue "rewind" on a short line like "कुछ साल पहले," to jump back — optional but powerful.
-2. Total narration 150-200 Hindi words, 16-24 lines → 60-75 seconds. Short punchy sentences, natural spoken Hindustani like a friend telling a story (not heavy Sanskrit, no English words).
+2. Total narration 130-165 Hindi words, 14-20 lines → about 60 seconds at a relaxed storytelling pace. Short punchy sentences, natural spoken Hindustani like a friend telling a story (not heavy Sanskrit, no English words).
 3. Story beats: hook → who is it about → the setup → rising tension → the twist / the moment nobody expects → climax → one-line powerful takeaway (not preachy) → final line exactly: "{CTA_LINE}".
 4. Characters SPEAK their key lines (who = cast id) — 3 to 7 dialogue lines total. Dialogue makes reels feel alive.
 5. Use "|" to split a line into 2-4 phrases where the narrator would naturally pause.
@@ -110,7 +110,7 @@ EDITOR = """You are the editor and fact-checker. Here is a draft reel script JSO
 Improve it and return the FULL corrected JSON (same schema, same allowed values):
 1. FACT-CHECK every event, name, number and quote against the actual scripture ({source}). Fix anything invented or wrong.
 2. Make the hook (line 1) as scroll-stopping as possible, under 4 seconds.
-3. Keep 150-200 words, 16-24 lines, natural spoken Hindi, no English words. Cut any boring line.
+3. Keep 130-165 words, 14-20 lines, natural spoken Hindi, no English words. Cut any boring line.
 4. Make sure the twist lands with a "punch" and a cue, and the takeaway line is memorable and short.
 5. The final line must be exactly "{cta}" in the last scene (bg cosmic, no chars).
 6. Remove any Sanskrit quote in the caption whose exact wording you cannot verify.
