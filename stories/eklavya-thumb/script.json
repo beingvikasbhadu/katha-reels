@@ -1,0 +1,307 @@
+{
+ "title": "एकलव्य का अंगूठा",
+ "source": "महाभारत, आदि पर्व",
+ "keywords": [
+  "एकलव्य",
+  "द्रोणाचार्य",
+  "अर्जुन",
+  "गुरुदक्षिणा",
+  "अंगूठा",
+  "धनुर्विद्या"
+ ],
+ "cast": {
+  "ekalavya": {
+   "preset": "ekalavya",
+   "name": "एकलव्य"
+  },
+  "drona": {
+   "preset": "drona",
+   "name": "द्रोणाचार्य"
+  },
+  "arjun": {
+   "preset": "arjun",
+   "name": "अर्जुन"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "forest",
+   "tod": "sunset",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "drona",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "ekalavya",
+     "at": "right",
+     "size": "medium",
+     "pose": "offer",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "ashram",
+   "tod": "day",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "drona",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "ekalavya",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "sad",
+     "sit": false,
+     "back": false,
+     "enter": "right"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "forest",
+   "tod": "day",
+   "music": "epic",
+   "fx": [
+    "arrows"
+   ],
+   "chars": [
+    {
+     "id": "ekalavya",
+     "at": "center",
+     "size": "close",
+     "pose": "archer",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "forest",
+   "tod": "day",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "drona",
+     "at": "left",
+     "size": "medium",
+     "pose": "think",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "arjun",
+     "at": "right",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "forest",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [],
+   "chars": [
+    {
+     "id": "drona",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "ekalavya",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s6": {
+   "bg": "forest",
+   "tod": "sunset",
+   "music": "epic",
+   "fx": [
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "ekalavya",
+     "at": "center",
+     "size": "close",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "बिना गुरु के सीखी विद्या, | और दक्षिणा में कटवा लिया अपना ही अंगूठा!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "यह दास्तान है निषाद पुत्र एकलव्य की।",
+   "pause": 250,
+   "cue": "rewind"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "धनुर्विद्या सीखने जब वह गुरु द्रोणाचार्य के आश्रम पहुंचा,",
+   "pause": 250
+  },
+  {
+   "scene": "s2",
+   "who": "drona",
+   "text": "मैं केवल क्षत्रिय राजकुमारों को शिक्षा देता हूँ। | लौट जाओ!",
+   "pause": 350,
+   "pose": {
+    "drona": "stop"
+   },
+   "punch": true
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "अपमान सहकर भी एकलव्य का संकल्प नहीं टूटा।",
+   "pause": 250
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "उसने वन में द्रोण की मिट्टी की प्रतिमा बनाई | और उसे गुरु मानकर दिन-रात बाण चलाए।",
+   "pause": 350,
+   "pose": {
+    "ekalavya": "archer"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "उसने भौंकते कुत्ते का मुंह | बिना चोट पहुंचाए सात तीरों से भर दिया!",
+   "pause": 300,
+   "cue": "sting",
+   "fx": [
+    "arrows"
+   ],
+   "punch": true
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "यह चमत्कारी बाण देखकर अर्जुन का अहंकार कांप उठा।",
+   "pause": 300,
+   "pose": {
+    "arjun": "ask"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "arjun",
+   "text": "गुरुदेव! | आपने तो मुझे संसार का सर्वश्रेष्ठ धनुर्धर बनाने का वचन दिया था!",
+   "pause": 350,
+   "punch": true
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "वचन की रक्षा के लिए द्रोणाचार्य एकलव्य की कुटिया में पहुंचे।",
+   "pause": 250
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "एकलव्य ने चरण छूकर कहा, 'आज्ञा दीजिए गुरुदेव!'",
+   "pause": 300,
+   "pose": {
+    "ekalavya": "namaste"
+   }
+  },
+  {
+   "scene": "s5",
+   "who": "drona",
+   "text": "यदि मुझे गुरु मानते हो, | तो गुरुदक्षिणा में अपने दाएं हाथ का अंगूठा दो!",
+   "pause": 400,
+   "cue": "hit",
+   "pose": {
+    "drona": "point"
+   },
+   "punch": true
+  },
+  {
+   "scene": "s6",
+   "who": "narrator",
+   "text": "बिना एक पल झिझके, मुस्कुराते हुए | एकलव्य ने अपना अंगूठा काटकर गुरु के चरणों में रख दिया।",
+   "pause": 400,
+   "cue": "dhum",
+   "punch": true
+  },
+  {
+   "scene": "s6",
+   "who": "narrator",
+   "text": "अर्जुन श्रेष्ठ बने रहे, | पर अमर केवल एकलव्य की गुरुभक्ति हुई।",
+   "pause": 350
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "🏹 जब गुरुदक्षिणा में मांग लिया गया दाहिना अंगूठा...\n\nमहाभारत के आदि पर्व की यह घटना गुरुभक्ति और त्याग की सबसे बड़ी मिसाल है। निषाद पुत्र एकलव्य ने केवल द्रोणाचार्य की मिट्टी की मूरत को साक्षी मानकर वह विद्या पाई, जिसने अर्जुन को भी चकित कर दिया।\n\nपर जब गुरु ने दक्षिणा में दाहिना अंगूठा मांगा, तो एकलव्य ने हंसते-हंसते समर्पण कर दिया।\n\nक्या द्रोणाचार्य का यह कदम न्यायसंगत था या पक्षपात? अपनी राय कमेंट्स में बताएं! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#ekalavya #mahabharat #dronacharya #arjun #sanatandharma #hindumythology #reelsindia #kahani #dharmik #puran #storytime #bhakti",
+ "id": "eklavya-thumb",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
