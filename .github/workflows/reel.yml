@@ -36,7 +36,7 @@ jobs:
       - name: save story + backlog state
         run: |
           git config user.name reel-bot && git config user.email reel-bot@users.noreply.github.com
-          git add used.json stories/*/script.json stories/*/post.json
+          git add used.json queue.json stories/*/script.json stories/*/post.json
           git commit -m "reel: ${{ steps.make.outputs.story }}" || true
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
       - name: keep the video as a run artifact (7 days)

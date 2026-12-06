@@ -82,7 +82,7 @@ VIRAL RULES (follow exactly):
 1. Line 1 = HOOK, spoken in under 4 seconds: a shocking claim, a paradox or a question that makes people stop scrolling
    (e.g. "इस योद्धा को भगवान भी नहीं हरा सकते थे…", "महाभारत का सबसे बड़ा धोखा एक इंसान ने नहीं, भगवान ने किया था।"). Never start with "एक बार की बात है".
    Line 1 must use cue "boom" and start the most dramatic scene (often a flash-forward to the climax); then use cue "rewind" on a short line like "कुछ साल पहले," to jump back — optional but powerful.
-2. Total narration 130-165 Hindi words, 14-20 lines → about 60 seconds at a relaxed storytelling pace. Short punchy sentences, natural spoken Hindustani like a friend telling a story (not heavy Sanskrit, no English words).
+2. Total narration 115-145 Hindi words (never more than 145), 13-18 lines → about 60 seconds at a relaxed storytelling pace. Short punchy sentences, natural spoken Hindustani like a friend telling a story (not heavy Sanskrit, no English words).
 3. Story beats: hook → who is it about → the setup → rising tension → the twist / the moment nobody expects → climax → one-line powerful takeaway (not preachy) → final line exactly: "{CTA_LINE}".
 4. Characters SPEAK their key lines (who = cast id) — 3 to 7 dialogue lines total. Dialogue makes reels feel alive.
 5. Use "|" to split a line into 2-4 phrases where the narrator would naturally pause.
@@ -92,6 +92,7 @@ VIRAL RULES (follow exactly):
 
 DIRECTION RULES:
 - 4 to 7 scenes. Each scene: one background that fits the place and a time of day that fits the mood; background changes are what keep viewers watching.
+- VARIETY: use at least 3 different backgrounds, and never give two consecutive scenes the same bg AND tod. If the story stays in one place, change the time of day (dawn → day → sunset → night) or cut to a symbolic background (cosmic, devlok, mountain) for the climax.
 - Characters on screen: 1-3 per scene. One character alone → size "close" at center. Two characters talking → "medium", one "left" one "right". Gods towering over mortals → "giant" at center. Crowds/distance → "far".
 - Speaking character should be on screen in that scene. Put "pose"/"expr" changes on the lines where the emotion changes (anger → "angry", shock → "surprised", grief → "sad"/"weep" pose, blessing → "bless", fighting → "fight"/"archer").
 - Use "punch": true on 2-4 lines with a dramatic beat. Use "fx" for spectacle (arrows in battle, rain/lightning in storms, petals when gods bless, fire, coins for wealth).
@@ -110,7 +111,7 @@ EDITOR = """You are the editor and fact-checker. Here is a draft reel script JSO
 Improve it and return the FULL corrected JSON (same schema, same allowed values):
 1. FACT-CHECK every event, name, number and quote against the actual scripture ({source}). Fix anything invented or wrong.
 2. Make the hook (line 1) as scroll-stopping as possible, under 4 seconds.
-3. Keep 130-165 words, 14-20 lines, natural spoken Hindi, no English words. Cut any boring line.
+3. Keep 115-145 words (hard limit 145), 13-18 lines, natural spoken Hindi, no English words. Cut any boring line.
 4. Make sure the twist lands with a "punch" and a cue, and the takeaway line is memorable and short.
 5. The final line must be exactly "{cta}" in the last scene (bg cosmic, no chars).
 6. Remove any Sanskrit quote in the caption whose exact wording you cannot verify.
@@ -189,6 +190,14 @@ def validate(sc, story):
 
 def pick(story_id=None):
     back = json.loads((ROOT / "backlog.json").read_text(encoding="utf-8"))["stories"]
+    qf = ROOT / "queue.json"
+    if not story_id and qf.exists():   # a hand-picked story waiting to go out next
+        q = json.loads(qf.read_text(encoding="utf-8")).get("next", [])
+        while q:
+            sid = q.pop(0)
+            qf.write_text(json.dumps({"next": q}, indent=1), encoding="utf-8")
+            if not (ROOT / "stories" / sid / "posted.json").exists() and any(s["id"] == sid for s in back):
+                return next(s for s in back if s["id"] == sid)
     used = set(json.loads((ROOT / "used.json").read_text(encoding="utf-8"))["used"]) if (ROOT / "used.json").exists() else set()
     if story_id: return next(s for s in back if s["id"] == story_id)
     for s in back:
