@@ -1,0 +1,6 @@
+numpy==2.5.5
+pillow==13.0.0
+scipy==1.18.1
+imageio-ffmpeg==0.8.2
+faster-whisper==1.2.1
+edge-tts==7.4.2

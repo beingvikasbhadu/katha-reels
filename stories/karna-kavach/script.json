@@ -1,0 +1,328 @@
+{
+ "title": "कर्ण का महाकवच दान",
+ "source": "महाभारत, वन पर्व",
+ "keywords": [
+  "कर्ण",
+  "कवच",
+  "कुंडल",
+  "इंद्र",
+  "महादान",
+  "महाभारत"
+ ],
+ "cast": {
+  "karna": {
+   "preset": "karna",
+   "name": "कर्ण"
+  },
+  "brahmin": {
+   "preset": "sage",
+   "name": "ब्राह्मण"
+  },
+  "indra": {
+   "preset": "indra",
+   "name": "इन्द्रदेव"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "river",
+   "tod": "dawn",
+   "music": "epic",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "karna",
+     "at": "center",
+     "size": "close",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "river",
+   "tod": "day",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "karna",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "brahmin",
+     "at": "right",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "stern",
+     "sit": false,
+     "back": false,
+     "enter": "right"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "river",
+   "tod": "day",
+   "music": "tense",
+   "fx": [
+    "red"
+   ],
+   "chars": [
+    {
+     "id": "karna",
+     "at": "left",
+     "size": "medium",
+     "pose": "hold2",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "brahmin",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "river",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "petals",
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "karna",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "indra",
+     "at": "right",
+     "size": "giant",
+     "pose": "bless",
+     "expr": "sad",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "जो कवच उसे अमर बनाता था, | वही दान में दे दिया इस महायोद्धा ने!",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "karna",
+   "prop": "kavach"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "जब तक कर्ण के पास उसका दिव्य कवच था, | तीनों लोकों में कोई उसे परास्त नहीं कर सकता था।",
+   "pause": 300,
+   "focus": "karna"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "सूर्यदेव ने स्वप्न में आकर चेताया था, | 'देवराज इंद्र छल से तुम्हारा कवच मांगेंगे!'",
+   "pause": 350,
+   "focus": "karna"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "मगर सूर्य वंदना समाप्त होते ही, | एक भिक्षुक ब्राह्मण सामने आ खड़ा हुआ।",
+   "pause": 250,
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "brahmin",
+   "text": "हे दानवीर कर्ण! | मुझे तुझसे एक महाभिक्षा चाहिए!",
+   "pause": 300,
+   "pose": {
+    "brahmin": "ask"
+   },
+   "expr": {
+    "brahmin": "stern"
+   },
+   "focus": "brahmin"
+  },
+  {
+   "scene": "s2",
+   "who": "karna",
+   "text": "मांगिए विप्रवर! | सोना, रत्न या राज्य, जो मांगेंगे वह आपका है।",
+   "pause": 300,
+   "pose": {
+    "karna": "namaste"
+   },
+   "expr": {
+    "karna": "smile"
+   },
+   "focus": "karna"
+  },
+  {
+   "scene": "s2",
+   "who": "brahmin",
+   "text": "मुझे धन-दौलत नहीं, | तुम्हारा जन्मजात कवच और कुंडल चाहिए!",
+   "pause": 400,
+   "cue": "sting",
+   "punch": true,
+   "pose": {
+    "brahmin": "point"
+   },
+   "expr": {
+    "brahmin": "stern"
+   },
+   "focus": "brahmin"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "कवच देने का सीधा अर्थ था — | कुरुक्षेत्र में अपनी निश्चित मृत्यु स्वीकार करना!",
+   "pause": 300,
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "karna",
+   "text": "देवराज! भेष बदलने की आवश्यकता न थी, | कर्ण के द्वार से साक्षात यमराज भी खाली हाथ नहीं लौटते!",
+   "pause": 350,
+   "punch": true,
+   "pose": {
+    "karna": "pointL"
+   },
+   "expr": {
+    "karna": "calm"
+   },
+   "focus": "karna"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "कर्ण ने बिना एक पल सोचे | हाँ कह दिया!",
+   "pause": 250,
+   "cue": "dhum",
+   "punch": true,
+   "pose": {
+    "karna": "hold2"
+   },
+   "expr": {
+    "brahmin": "surprised"
+   },
+   "focus": "karna"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "और जन्म से शरीर से जुड़े उस स्वर्ण कवच को | अपने हाथों से उतारकर दे दिया!",
+   "pause": 350,
+   "pose": {
+    "karna": "offer"
+   },
+   "expr": {
+    "karna": "weary"
+   },
+   "focus": "karna",
+   "prop": "kavach",
+   "set": {
+    "karna": {
+     "armor": false
+    }
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "असहनीय पीड़ा थी, | फिर भी चेहरे पर सिर्फ़ दान का संतोष था।",
+   "pause": 300,
+   "cue": "riser",
+   "expr": {
+    "karna": "smile"
+   },
+   "focus": "karna"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "यह देखकर देवराज इंद्र लज्जित हो गए | और अपने वास्तविक रूप में प्रकट हुए।",
+   "pause": 300,
+   "cue": "swell",
+   "focus": "indra"
+  },
+  {
+   "scene": "s4",
+   "who": "indra",
+   "text": "कर्ण! तुम्हारे इस महात्याग के आगे | आज स्वर्ग का सिंहासन भी झुक गया!",
+   "pause": 350,
+   "pose": {
+    "indra": "bless"
+   },
+   "expr": {
+    "indra": "sad"
+   },
+   "focus": "indra"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "इंद्र ने लज्जित होकर कर्ण को | अमोघ वास्वी शक्ति का वरदान दिया।",
+   "pause": 300,
+   "focus": "indra"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "कर्ण ने अपने प्राणों का सौदा कर लिया, | पर दानवीरता का धर्म कभी नहीं छोड़ा।",
+   "pause": 400,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जब भगवान भी एक दानवीर के आगे नतमस्तक हो गए! 🏹🩸\n\nमहाभारत के वन पर्व का सबसे रोमांचक प्रसंग — जब देवराज इंद्र अर्जुन की प्राण-रक्षा के लिए याचक बनकर कर्ण के पास आए। कर्ण सूर्यदेव की चेतावनी के बाद भी पीछे नहीं हटे और अपनी चमड़ी से काटकर अभेद्य कवच-कुंडल दान कर दिया।\n\n\"न मे काचिद् भवेद् भीतिः कवचाय प्रदाय च।\"\n— महाभारत, वन पर्व (कुण्डलाहरण पर्व)\n\nक्या कर्ण का यह दान वीरता थी या सबसे बड़ी भूल? अपनी राय कमेंट्स में बताएं!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #karna #danveerkarna #hindumythology #sanatandharma #reelsindia #storytime #kahani #arjun #vedas #bhagavadgita #itihas",
+ "id": "karna-kavach",
+ "version": 4,
+ "series": "पौराणिक कथाएँ",
+ "handle": "@your.page",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at a brisk pace, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

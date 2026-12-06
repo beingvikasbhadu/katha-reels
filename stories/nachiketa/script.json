@@ -1,0 +1,193 @@
+{
+  "id": "nachiketa",
+  "version": 3,
+  "title": "नचिकेता और यमराज",
+  "source": "कठोपनिषद (कृष्ण यजुर्वेद)",
+  "voice_direction": "A Hindi audio drama. Narrator: a gripping kathavachak, deep and warm, building suspense with pauses, whispering mysterious lines. Nachiketa: a calm, fearless 10-year-old boy. Father: a proud sage who explodes in anger. Yamraj: a slow, booming, godlike voice.",
+  "cast": {
+    "narrator": {
+      "voice": "hi-IN-MadhurNeural",
+      "rate": 4,
+      "pitch": -2,
+      "volume": 0
+    },
+    "boy": {
+      "voice": "hi-IN-SwaraNeural",
+      "rate": 6,
+      "pitch": 14,
+      "volume": 35
+    },
+    "father": {
+      "voice": "hi-IN-MadhurNeural",
+      "rate": 10,
+      "pitch": -10,
+      "volume": 10
+    },
+    "yama": {
+      "voice": "hi-IN-MadhurNeural",
+      "rate": -10,
+      "pitch": -22,
+      "volume": 10,
+      "fx": "divine"
+    }
+  },
+  "keywords": [
+    "यमराज",
+    "मृत्यु",
+    "मौत",
+    "सच",
+    "आत्मा",
+    "यमलोक",
+    "सवाल",
+    "वरदान",
+    "सोना",
+    "राज्य",
+    "उम्र",
+    "नहीं",
+    "बूढ़ी",
+    "बीमार",
+    "जा",
+    "तीसरा",
+    "तीसरी",
+    "नचिकेता",
+    "सन्न",
+    "दस"
+  ],
+  "lines": [
+    {
+      "scene": "hook",
+      "who": "narrator",
+      "text": "ये बच्चा, यमराज से वो सवाल पूछने वाला था, | जिसका जवाब देवता भी नहीं देना चाहते।",
+      "pause": 200,
+      "cue": "boom"
+    },
+    {
+      "scene": "hook",
+      "who": "narrator",
+      "text": "नाम था नचिकेता। | उम्र, सिर्फ़ दस साल।",
+      "pause": 250
+    },
+    {
+      "scene": "rewind",
+      "who": "narrator",
+      "text": "कुछ दिन पहले,",
+      "pause": 150,
+      "cue": "rewind"
+    },
+    {
+      "scene": "yajna",
+      "who": "narrator",
+      "text": "उसके पिता एक बड़ा यज्ञ कर रहे थे, | और दान में दे रहे थे बूढ़ी, बीमार गायें।",
+      "pause": 200
+    },
+    {
+      "scene": "ask",
+      "who": "narrator",
+      "text": "नचिकेता से रहा नहीं गया। उसने पूछा,",
+      "pause": 100
+    },
+    {
+      "scene": "ask",
+      "who": "boy",
+      "text": "पिताजी, आप मुझे किसे दान करेंगे?",
+      "pause": 200
+    },
+    {
+      "scene": "ask",
+      "who": "narrator",
+      "text": "पिता चुप रहे। | उसने फिर पूछा। | फिर तीसरी बार।",
+      "pause": 80,
+      "punch": true
+    },
+    {
+      "scene": "anger",
+      "who": "father",
+      "text": "जा! | तुझे मैं मृत्यु को देता हूँ!",
+      "pause": 350,
+      "cue": "hit",
+      "punch": true
+    },
+    {
+      "scene": "journey",
+      "who": "narrator",
+      "text": "और नचिकेता, सच में यमलोक पहुँच गया।",
+      "pause": 200
+    },
+    {
+      "scene": "wait",
+      "who": "narrator",
+      "text": "यमराज घर पर नहीं थे। | तीन दिन, तीन रात, | वो बच्चा भूखा-प्यासा दरवाज़े पर बैठा रहा।",
+      "pause": 200
+    },
+    {
+      "scene": "yama",
+      "who": "narrator",
+      "text": "यमराज लौटे, तो हैरान रह गए। बोले,",
+      "pause": 100,
+      "cue": "boom"
+    },
+    {
+      "scene": "yama",
+      "who": "yama",
+      "text": "बालक, तीन वरदान माँगो।",
+      "pause": 250
+    },
+    {
+      "scene": "question",
+      "who": "narrator",
+      "text": "पहले दो वरदान आसान थे। | पर तीसरा सुनकर, यमराज भी सन्न रह गए।",
+      "pause": 500,
+      "cue": "riser"
+    },
+    {
+      "scene": "question",
+      "who": "boy",
+      "text": "मरने के बाद, क्या होता है?",
+      "pause": 450,
+      "cue": "sting"
+    },
+    {
+      "scene": "tempt",
+      "who": "yama",
+      "text": "ये मत पूछो। | सोना ले लो, | राज्य ले लो, | सौ साल की उम्र ले लो।",
+      "pause": 250,
+      "punch": true
+    },
+    {
+      "scene": "refuse",
+      "who": "boy",
+      "text": "नहीं। | ये सब एक दिन ख़त्म हो जाएगा। | मुझे बस सच चाहिए।",
+      "pause": 250,
+      "cue": "dhum"
+    },
+    {
+      "scene": "atman",
+      "who": "narrator",
+      "text": "आख़िर यमराज को बताना पड़ा,",
+      "pause": 100,
+      "cue": "swell"
+    },
+    {
+      "scene": "atman",
+      "who": "yama",
+      "text": "आत्मा न कभी जन्म लेती है, न कभी मरती है। | शरीर मरता है, तुम नहीं।",
+      "pause": 300
+    },
+    {
+      "scene": "moral",
+      "who": "narrator",
+      "text": "उस दिन, एक दस साल के बच्चे ने, | मौत से ज़िंदगी का सबसे बड़ा सच सीख लिया।",
+      "pause": 350
+    },
+    {
+      "scene": "cta",
+      "who": "narrator",
+      "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+      "pause": 500
+    }
+  ],
+  "caption": "🔥 एक 10 साल का बच्चा जो यमराज से भिड़ गया — नचिकेता की कहानी (कठोपनिषद)\n\nपिता के ग़ुस्से में कहे एक वाक्य ने उसे मौत के द्वार तक पहुँचा दिया… और वहाँ उसने यमराज से वो सवाल पूछा, जिसका जवाब देवता भी नहीं देना चाहते थे।\n\n“न जायते म्रियते वा विपश्चित्” — आत्मा न जन्म लेती है, न मरती है। (कठोपनिषद 1.2.18)\n\nतुम नचिकेता की जगह होते तो क्या माँगते? कमेंट में बताओ 👇\nऐसी ही और कहानियों के लिए फ़ॉलो करो 🙏\n\n#nachiketa #kathopanishad #upanishad #vedas #hindumythology #mythology #sanatandharma #hindistory #kahani #yamraj #indianmythology #storytime #reelsindia #hindireels",
+  "narration": "single",
+  "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at a brisk pace, like telling a gripping story to a friend; change your tone slightly for each character's lines:",
+  "narrator_voice": "Fenrir"
+}
