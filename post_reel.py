@@ -17,30 +17,44 @@ def http(method, url, body=None, headers=None):
         raise RuntimeError(f"{method} {url.split('?')[0]} -> {e.code}: {e.read().decode(errors='ignore')[:500]}")
 
 
-def composio(slug, args):
-    body = {"arguments": args, "connected_account_id": os.environ["COMPOSIO_IG_ACCOUNT"]}
-    if os.environ.get("COMPOSIO_USER_ID"): body["user_id"] = os.environ["COMPOSIO_USER_ID"]
-    r = http("POST", f"https://backend.composio.dev/api/v3/tools/execute/{slug}", body, {"x-api-key": os.environ["COMPOSIO_API_KEY"]})
-    if not r.get("successful", True): raise RuntimeError(f"{slug} failed: {r.get('error')}")
-    return r.get("data", r)
+def composio(mcp, slug, args):
+    """Run one Composio tool through the Connect MCP endpoint, pinned to the page's connected account."""
+    r = mcp.tool("COMPOSIO_MULTI_EXECUTE_TOOL", {"tools": [{"tool_slug": slug, "arguments": args, "account": os.environ.get("COMPOSIO_IG_ACCOUNT", "ansuni_kathayein")}],
+                                                  "sync_response_to_workbench": False, "thought": "post the daily reel", "current_step": slug})
+    txt = json.dumps(r)
+    if '"successful": false' in txt and not find(r, "id", "creation_id", "media_id"): raise RuntimeError(f"{slug} failed: {txt[:600]}")
+    return r
 
 
 def find(d, *keys):
     """Pull the first matching key out of a nested tool response."""
     if isinstance(d, dict):
         for k in keys:
-            if d.get(k): return d[k]
+            if d.get(k) and not isinstance(d.get(k), (dict, list)): return d[k]
         for v in d.values():
+            r = find(v, *keys)
+            if r: return r
+    elif isinstance(d, list):
+        for v in d:
             r = find(v, *keys)
             if r: return r
     return None
 
 
 def post_composio(url, caption, ig):
-    c = composio("INSTAGRAM_POST_IG_USER_MEDIA", {"ig_user_id": ig, "media_type": "REELS", "video_url": url, "caption": caption, "share_to_feed": True})
+    from composio_mcp import MCP
+    mcp = MCP()
+    cap = caption.replace("#", "%23") if os.environ.get("CAPTION_HASH_ENCODE", "1") == "1" else caption
+    c = composio(mcp, "INSTAGRAM_POST_IG_USER_MEDIA", {"ig_user_id": ig, "media_type": "REELS", "video_url": url, "caption": cap, "share_to_feed": True})
     cid = find(c, "id", "creation_id"); print("container", cid, flush=True)
-    p = composio("INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH", {"ig_user_id": ig, "creation_id": cid, "max_wait_seconds": 300})
-    return find(p, "id", "media_id")
+    if not cid: raise RuntimeError(f"no container id: {json.dumps(c)[:600]}")
+    p = composio(mcp, "INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH", {"ig_user_id": ig, "creation_id": str(cid), "max_wait_seconds": 600, "poll_interval_seconds": 10})
+    mid = find(p, "id", "media_id")
+    try:   # read it back: confirms the post and shows how the caption rendered
+        g = composio(mcp, "INSTAGRAM_GET_IG_MEDIA", {"ig_media_id": str(mid), "fields": "id,caption,permalink"})
+        print("permalink", find(g, "permalink"), "| caption starts:", " ".join(str(find(g, "caption"))[:80].split()), flush=True)
+    except Exception as e: print("read-back skipped:", e)
+    return mid
 
 
 def post_graph(url, caption, ig):
