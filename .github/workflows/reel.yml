@@ -55,10 +55,10 @@ jobs:
         if: ${{ !inputs.dry_run }}
         env:
           COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
-          COMPOSIO_IG_ACCOUNT: ${{ secrets.COMPOSIO_IG_ACCOUNT }}
+          COMPOSIO_IG_ACCOUNT: ${{ vars.COMPOSIO_IG_ACCOUNT || secrets.COMPOSIO_IG_ACCOUNT }}
           COMPOSIO_USER_ID: ${{ secrets.COMPOSIO_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_USER_ID: ${{ vars.IG_USER_ID || secrets.IG_USER_ID }}
         run: |
           python post_reel.py ${{ steps.make.outputs.story }} "${{ steps.media.outputs.url }}"
           git add stories/*/posted.json && git commit -m "posted: ${{ steps.make.outputs.story }}" && (git pull --rebase -q; git push -q) || true
