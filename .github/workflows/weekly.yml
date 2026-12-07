@@ -2,6 +2,8 @@ name: weekly-compilation
 on:
   schedule:
     - cron: "30 14 * * 0"   # Sunday 20:00 IST, after the 18:00 reel
+    - cron: "30 15 * * 0"   # backups: GitHub sometimes drops a scheduled run; a done week is skipped
+    - cron: "30 17 * * 0"
   workflow_dispatch:
     inputs:
       week: {description: "week tag, e.g. week-2026-W50 (blank = this week)", required: false, default: ""}

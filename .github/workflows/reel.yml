@@ -1,8 +1,5 @@
 name: daily-reel
-on:
-  schedule:
-    - cron: "37 3 * * *"    # 09:07 IST -> renders, then posts at 11:00 IST
-    - cron: "37 10 * * *"   # 16:07 IST -> renders, then posts at 18:00 IST
+on:   # started by kick.yml (redundant crons, one run per slot) or by hand
   workflow_dispatch:
     inputs:
       story: {description: "backlog id (blank = next)", required: false, default: ""}

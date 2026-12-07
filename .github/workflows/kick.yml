@@ -1,0 +1,39 @@
+name: kick-reel
+# GitHub drops scheduled runs under load (both slots were skipped on 2026-12-07), so one cron per slot is not enough.
+# This fires 5 times per slot window and starts daily-reel only if no daily-reel run started for that slot yet.
+on:
+  schedule:
+    - cron: "37 3 * * *"    # 09:07 IST  -> 11:00 slot
+    - cron: "7 4 * * *"     # 09:37
+    - cron: "37 4 * * *"    # 10:07
+    - cron: "7 5 * * *"     # 10:37
+    - cron: "37 5 * * *"    # 11:07 (late but still posts right away)
+    - cron: "37 10 * * *"   # 16:07 IST  -> 18:00 slot
+    - cron: "7 11 * * *"    # 16:37
+    - cron: "37 11 * * *"   # 17:07
+    - cron: "7 12 * * *"    # 17:37
+    - cron: "37 12 * * *"   # 18:07
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+concurrency: {group: kick, cancel-in-progress: false}
+jobs:
+  kick:
+    if: github.event_name == 'workflow_dispatch' || vars.AUTOPOST == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: start the reel for this slot unless one already started
+        run: |
+          h=$(TZ=Asia/Kolkata date +%-H)
+          if [ "$h" -lt 14 ]; then start="09:00"; else start="16:00"; fi
+          since=$(TZ=Asia/Kolkata date -d "today $start" -u +%Y-%m-%dT%H:%M:%SZ)
+          n=$(gh run list -w daily-reel --created ">=$since" -L 20 --json databaseId --jq length)
+          echo "IST hour $h, slot window from $since UTC, daily-reel runs since then: $n"
+          if [ "$n" -gt 0 ]; then echo "already running/done for this slot"; exit 0; fi
+          gh workflow run reel.yml
+          echo "started daily-reel"
