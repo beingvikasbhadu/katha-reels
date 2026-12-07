@@ -30,6 +30,7 @@ TALK_GESTURES = ["ask", "rest", "offer", "ask"]
 
 def setup(ctx):
     _G["ctx"] = ctx
+    _G["beats"] = {}; _G["spec_cache"] = {}
     _G["specs"] = {cid: rig.make_spec(cv if isinstance(cv, dict) else {"preset": str(cv)}) for cid, cv in ctx["script"].get("cast", {}).items()}
 
 
@@ -104,20 +105,96 @@ def focus_of(name, li):
     return (x, hy + 260 / z, z)
 
 
+# ---------- motion v2: beats synced to the voice ----------
+BEAT = 1.7            # seconds between shot / gesture changes (cut on the nearest spoken word)
+ACTING = {"rest", "hold", "ask", "askL", "offer", "point", "pointL", "hips", "shrug", "stop", "bless", "heart", "think"}
+GEST = {"calm": ["ask", "offer", "askL", "heart", "hold", "shrug"], "serene": ["bless", "offer", "heart", "ask"],
+        "angry": ["point", "hips", "pointL", "stop", "point"], "stern": ["hips", "point", "stop", "askL"],
+        "sad": ["heart", "rest", "think", "askL"], "weary": ["think", "heart", "rest", "shrug"],
+        "fear": ["stop", "shrug", "heart", "ask"], "surprised": ["shrug", "stop", "ask", "offer"],
+        "laugh": ["offer", "ask", "shrug", "askL"], "happy": ["offer", "ask", "bless", "askL"]}
+
+
+def chars_in(name):
+    return [c["id"] for c in scene_cfg(name).get("chars", []) if c.get("id") in _G["specs"]]
+
+
+def actor_of(name, li):
+    """Who the story is about during line li: the speaker, else the line's focus, else characters take turns."""
+    ls = scene_lines(name); ids = chars_in(name)
+    if not ls or not ids: return None
+    l = ls[min(li, len(ls) - 1)]; sl = script_line(l)
+    if l.get("who") in ids: return l["who"]
+    if sl.get("focus") in ids: return sl["focus"]
+    return ids[li % len(ids)]
+
+
+def beats(name):
+    """[(time, line index, beat index in line, beat index in scene)] - a new beat every ~BEAT s, landing on a word onset."""
+    bc = _G.setdefault("beats", {})
+    if name in bc: return bc[name]
+    out = []
+    for li, l in enumerate(scene_lines(name)):
+        last = l["start"]; out.append((l["start"], li, 0, len(out)))
+        for w in l.get("words") or []:
+            if w["s"] - last >= BEAT and l["end"] - w["s"] > 0.9:
+                out.append((w["s"], li, out[-1][2] + 1, len(out))); last = w["s"]
+    bc[name] = out
+    return out
+
+
+def beat_at(name, t, lead=0.12):
+    bs = beats(name); k = 0
+    for i, b in enumerate(bs):
+        if b[0] - lead <= t: k = i
+    return k, bs
+
+
+def framing(name, kind, cid):
+    ch = next((c for c in scene_cfg(name).get("chars", []) if c.get("id") == cid), None)
+    if kind == "wide" or not ch: return (540, 960, 1.0)
+    x, feet, h, hy = place(cid, ch, 1460)
+    zm = {"close": 1.0, "medium": 1.25, "full": 1.6, "far": 1.9, "giant": 1.0}.get(ch.get("size", "medium"), 1.25)
+    if kind == "med": z = max(1.08, zm); return (x, hy + 300 / z, z)
+    z = min(2.0, max(1.35, zm * 1.4)); return (x, hy + 130 / z, z)   # close on the face
+
+
+def beat_shot(name, k):
+    """Camera framing for scene beat k: speakers alternate medium/close; narration cycles wide -> medium -> close."""
+    bs = beats(name)
+    if not bs: return (540, 960, 1.0)
+    _, li, b, n = bs[k]
+    ls = scene_lines(name); l = ls[li]; sl = script_line(l)
+    ids = chars_in(name); a = actor_of(name, li)
+    if not ids or sl.get("focus") == "wide": return framing(name, "wide", None)
+    if l.get("who") in ids: return framing(name, ("med", "close", "med", "wide")[b % 4] if len(ids) > 1 else ("med", "close")[b % 2], a)
+    return framing(name, ("wide", "med", "close", "med")[n % 4], a)
+
+
+def kb(n, u):
+    """Slow Ken-Burns drift inside a beat so the frame is never still."""
+    d = 1 if n % 2 else -1
+    return (d * 46 * (u - 0.5), -18 * u, 1 + 0.05 * u)
+
+
 def shot(name, lt, dur, t):
     ls = scene_lines(name)
-    evs = []
-    for li, l in enumerate(ls):
-        for pi, p in enumerate(l.get("ph", [l["start"]])):
-            evs.append((p - 0.12, li))
-    prev = act = None; at = 0.0
-    for tm, li in evs:
-        if tm <= t: prev, act, at = act, li, tm
-    cv = focus_of(name, act or 0); pv = focus_of(name, prev) if prev is not None else cv
-    u = ease((t - at) / 0.5)
-    x, y, z = (lerp(a, b, u) for a, b in zip(pv, cv))
-    z *= 1 + 0.06 * min(1.0, lt / max(dur, 0.1))
-    x += 14 * math.sin(t * 0.35)
+    k, bs = beat_at(name, t)
+    if bs:
+        bt = bs[k][0] - 0.12; nt = bs[k + 1][0] - 0.12 if k + 1 < len(bs) else bt + max(1.0, dur - lt + (t - bt))
+        u = clamp((t - bt) / max(nt - bt, 0.3))
+        cv, ck = beat_shot(name, k), kb(bs[k][3], u)
+        if k > 0:
+            pv, pk = beat_shot(name, k - 1), kb(bs[k - 1][3], 1.0)
+        else:
+            pv, pk = cv, ck
+        e = ease((t - bt) / 0.55)
+        x, y, z = (lerp(a, b_, e) for a, b_ in zip(pv, cv))
+        dx, dy, dz = (lerp(a, b_, e) for a, b_ in zip(pk, ck))
+        x += dx / z; y += dy / z; z *= dz
+    else:
+        x, y, z = 540, 960, 1 + 0.06 * min(1.0, lt / max(dur, 0.1))
+    x += 10 * math.sin(t * 0.35)
     sx = sy = 0.0
     for l in ls:
         if l["start"] - 0.05 > t: continue
@@ -148,10 +225,30 @@ def char_state(name, cid, ch, li, line, pi, t):
             e_ = (script_line(ls[j]).get("expr") or {}).get(cid)
             if e_: return e_
         return ch.get("expr", "calm")
-    cur_p = pose_at(li); prev_p = pose_at(li - 1) if line and t >= line["start"] - 0.12 else cur_p
-    u = ease((t - (line["start"] if line else 0) + 0.12) / 0.35)
+    def pose_beat(bk):
+        if bk < 0: return default
+        _, k, b, _n = bs[bk]
+        base = pose_at(k)
+        if b == 0 and k > 0 and actor_of(name, k) == cid and base in ACTING and not (script_line(ls[k]).get("pose") or {}).get(cid):
+            b = 1   # a narrated line still gets a fresh gesture at its start
+        if b == 0 or actor_of(name, k) != cid or base not in ACTING: return base
+        cyc = GEST.get(expr_at(k), GEST["calm"])
+        return cyc[(k * 2 + b + hash(cid)) % len(cyc)]
+    bk, bs = beat_at(name, t)
+    if not bs:
+        return pose_at(li), pose_at(li), expr_at(li)
+    cur_p, prev_p = pose_beat(bk), pose_beat(bk - 1)
+    u = ease((t - bs[bk][0] + 0.12) / 0.4)
     arms = rig.blend_arms(prev_p, cur_p, u) if prev_p != cur_p else cur_p
     return arms, cur_p, expr_at(li)
+
+
+def word_beat(line, t):
+    """0..1 accent that kicks on every spoken word, for nods and body bounce; also returns the word index."""
+    best, wi = 0.0, 0
+    for i, w in enumerate((line or {}).get("words") or []):
+        if w["s"] - 0.03 <= t: best, wi = math.exp(-(t - w["s"] + 0.03) * 7), i
+    return best, wi
 
 
 def draw_scene(name, lt, dur, t, ctx):
@@ -189,12 +286,20 @@ def draw_scene(name, lt, dur, t, ctx):
         if ent == "rise": feet += (1 - ue) * 700
         elif ent == "left": cx -= (1 - ue) * 800
         elif ent == "right": cx += (1 - ue) * 800
+        tilt = 0.0
+        if line and cid == actor_of(name, li) and pose_name in ACTING | {"namaste", "bless", "arms_up", "fight"}:
+            wb, wi = word_beat(line, t)   # nod + small dip on every word of the narration/dialogue
+            tilt = 0.045 * wb * (1 if wi % 2 else -1)
+            feet += 7 * wb * h / 1000
+            cx += 5 * math.sin(t * 1.1 + hash(cid) % 7)
+        else:
+            cx += 6 * math.sin(t * 0.7 + hash(cid) % 11)   # idle weight shift
         walk = None
         if ch.get("walk"):
             walk = t * 6.5; cx += lerp(-120, 120, clamp(lt / max(dur, 1)))
             arms = {1: (0.15 + 0.25 * math.sin(walk), -0.1, "relax", None), -1: (0.15 - 0.25 * math.sin(walk), -0.1, "relax", None)}
         rig.figure(c, sp, cx, feet, h, pose=pose_name, arms=arms, talk=talk, look=look, expr=expr, t=t, seed=hash(cid) % 97,
-                   back=bool(ch.get("back")), turn=turn if not ch.get("back") else 0.0, sit=bool(ch.get("sit")), walk=walk)
+                   back=bool(ch.get("back")), turn=turn if not ch.get("back") else 0.0, sit=bool(ch.get("sit")), walk=walk, tilt=tilt)
         if ent == "fade" and ue < 1:
             pass
     for f in fxs:
