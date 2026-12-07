@@ -1,0 +1,313 @@
+{
+ "title": "भीष्म प्रतिज्ञा का सच",
+ "source": "महाभारत, आदि पर्व",
+ "keywords": [
+  "भीष्म",
+  "प्रतिज्ञा",
+  "शांतनु",
+  "देवव्रत",
+  "महाभारत",
+  "इच्छा मृत्यु",
+  "त्याग"
+ ],
+ "cast": {
+  "devavrata": {
+   "preset": "prince",
+   "name": "देवव्रत"
+  },
+  "shantanu": {
+   "preset": "king",
+   "name": "राजा शांतनु"
+  },
+  "dasraj": {
+   "body": "man",
+   "skin": "wheat",
+   "head": "turban",
+   "dhoti": "brown",
+   "top": "none",
+   "beard": "black",
+   "mustache": true,
+   "jewelry": "simple",
+   "name": "दाशराज"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "palace",
+   "tod": "night",
+   "music": "epic",
+   "fx": [],
+   "chars": [
+    {
+     "id": "devavrata",
+     "at": "center",
+     "size": "close",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "river",
+   "tod": "day",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "shantanu",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "dasraj",
+     "at": "right",
+     "size": "medium",
+     "pose": "point",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "court",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [],
+   "chars": [
+    {
+     "id": "devavrata",
+     "at": "left",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "dasraj",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "mountain",
+   "tod": "storm",
+   "music": "anger",
+   "fx": [
+    "lightning"
+   ],
+   "chars": [
+    {
+     "id": "devavrata",
+     "at": "center",
+     "size": "full",
+     "pose": "arms_up",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "devlok",
+   "tod": "divine",
+   "music": "triumph",
+   "fx": [
+    "petals",
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "shantanu",
+     "at": "left",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "devavrata",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "एक ऐसा बेटा... | जिसने पिता की खुशी के लिए | अपना संपूर्ण भविष्य और सिंहासन त्याग दिया!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "यह कथा है देवव्रत की, | जिन्हें संसार भीष्म के नाम से जानता है।",
+   "pause": 250,
+   "cue": "rewind"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "राजा शांतनु सत्यवती से | विवाह करना चाहते थे।",
+   "pause": 250,
+   "focus": "shantanu"
+  },
+  {
+   "scene": "s2",
+   "who": "dasraj",
+   "text": "मेरी पुत्री का पुत्र ही | हस्तिनापुर का राजा बनेगा!",
+   "pause": 300,
+   "punch": true,
+   "pose": {
+    "dasraj": "point"
+   },
+   "expr": {
+    "dasraj": "stern"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "शांतनु दुखी होकर लौट आए, | क्योंकि देवव्रत ही असली उत्तराधिकारी थे।",
+   "pause": 250,
+   "focus": "shantanu",
+   "expr": {
+    "shantanu": "sad"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "पिता की उदासी देख | देवव्रत स्वयं दाशराज के पास पहुँचे।",
+   "pause": 250,
+   "focus": "devavrata"
+  },
+  {
+   "scene": "s3",
+   "who": "devavrata",
+   "text": "मैं राज्य त्यागता हूँ! | सत्यवती का पुत्र ही राजा बनेगा।",
+   "pause": 300,
+   "pose": {
+    "devavrata": "offer"
+   },
+   "expr": {
+    "devavrata": "calm"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "dasraj",
+   "text": "परंतु तुम्हारी संतान | मेरे नातियों से सिंहासन छीन सकती है!",
+   "pause": 300,
+   "pose": {
+    "dasraj": "ask"
+   },
+   "expr": {
+    "dasraj": "stern"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "तब देवव्रत ने आकाश की ओर देखकर | इतिहास की सबसे भीषण प्रतिज्ञा ली!",
+   "pause": 350,
+   "punch": true,
+   "fx": [
+    "lightning"
+   ]
+  },
+  {
+   "scene": "s4",
+   "who": "devavrata",
+   "text": "मैं आजन्म ब्रह्मचारी रहूँगा! | कभी विवाह नहीं करूँगा!",
+   "pause": 400,
+   "cue": "dhum",
+   "punch": true,
+   "pose": {
+    "devavrata": "arms_up"
+   },
+   "expr": {
+    "devavrata": "angry"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "देवताओं ने पुष्प बरसाए | और गूँज उठा — 'भीष्म!'",
+   "pause": 300,
+   "cue": "swell",
+   "fx": [
+    "petals"
+   ]
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "शांतनु ने भावुक होकर | पुत्र को इच्छा-मृत्यु का वरदान दिया।",
+   "pause": 250,
+   "focus": "shantanu"
+  },
+  {
+   "scene": "s5",
+   "who": "shantanu",
+   "text": "जब तक तुम स्वयं न चाहो, | काल भी तुम्हारा अंत नहीं कर पाएगा!",
+   "pause": 350,
+   "punch": true,
+   "pose": {
+    "shantanu": "bless"
+   },
+   "expr": {
+    "shantanu": "serene"
+   }
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "सच्चा त्याग पद से नहीं, | संकल्प और चरित्र से पहचान पाता है।",
+   "pause": 300,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "पिता की प्रसन्नता के लिए अपना संपूर्ण जीवन त्यागने वाले पितामह भीष्म की अमर प्रतिज्ञा! 🔥🚩\n\nसत्यवती के पिता दाशराज की कठिन शर्त सुनकर जब राजा शांतनु दुखी हुए, तब देवव्रत ने वो भीषण कसम खाई जिसने इतिहास बदल दिया — आजन्म ब्रह्मचर्य और राज्य त्याग!\n\n\"अद्य प्रभृति मे ब्रह्मचर्यं भविष्यति।\nअपुत्रस्यापि मे लोका भविष्यन्त्यक्षया दिवि॥\"\n— महाभारत, आदि पर्व\n\nक्या माता-पिता के लिए ऐसा त्याग आज के समय में संभव है? अपनी राय कमेंट्स में ज़रूर बताएं! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #bhishma #sanatandharma #hindumythology #kahani #storytime #reelsindia #krishna #bhisma #gatha #vedas #ancientindia #dharmik #epic",
+ "id": "bhishma-pratigya",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
