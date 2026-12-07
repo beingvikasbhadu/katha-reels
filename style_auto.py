@@ -153,7 +153,7 @@ def beat_at(name, t, lead=0.12):
 TENSE_EXPR = {"angry", "fear", "stern", "surprised"}
 TENSE_MUSIC = {"tense", "battle", "anger", "mystery"}
 HERO_MUSIC = {"epic", "triumph", "divine"}
-DUTCH = 5.0           # degrees of camera roll on tense beats
+DUTCH = 2.0           # degrees of camera roll on tense beats (user found 5 too much)
 
 
 def char_cfg(name, cid):
@@ -187,7 +187,7 @@ def plans(name):
         l = ls[li]; sl = script_line(l); a = actor_of(name, li)
         ch = char_cfg(name, a) or {}
         expr = (sl.get("expr") or {}).get(a) or ch.get("expr", "calm")
-        tense = expr in ("angry", "fear") or l.get("cue") in ("hit", "sting") or ((expr in TENSE_EXPR or music in TENSE_MUSIC) and n % 3 == 1)
+        tense = (expr in ("angry", "fear") or l.get("cue") in ("hit", "sting")) and b == 0   # only the strongest moments, one beat each
         hero = music in HERO_MUSIC or ch.get("size") == "giant"
         other = next((o for o in ids if o != a), None)
         if not ids or sl.get("focus") == "wide" or sl.get("prop") or sl.get("card"):   # props/cards sit centre-top: keep them in frame
@@ -236,7 +236,7 @@ def shot(name, lt, dur, t):
         x, y, z = (lerp(a, b_, e) for a, b_ in zip(pv, cv))
         dx, dy, dz = (lerp(a, b_, e) for a, b_ in zip(pk, ck))
         x += dx / z; y += dy / z; z *= dz
-        _G["roll"] = lerp(pp["dutch"], cp["dutch"], e) + (0.6 * math.sin(t * 0.9) if cp["dutch"] else 0.0)
+        _G["roll"] = lerp(pp["dutch"], cp["dutch"], e)
     else:
         x, y, z = 540, 960, 1 + 0.06 * min(1.0, lt / max(dur, 0.1))
     x += 10 * math.sin(t * 0.35)
