@@ -119,6 +119,17 @@ def main(story, url):
                 print("facebook attempt failed:", e, flush=True)
                 if attempt == 1: errors.append(f"facebook: {e}")
                 else: time.sleep(60)
+    if os.environ.get("COMPOSIO_YT_ACCOUNT") and not done.get("yt_short_id"):   # YouTube Short (vertical + under 3 min = Short)
+        import yt
+        title, desc, tags = yt.short_meta(post, os.environ.get("SERIES_NAME") or "अनसुनी कथाएँ")
+        for attempt in range(2):
+            try:
+                done["yt_short_id"] = yt.upload(url, title, desc, tags)
+                print("POSTED youtube short", done["yt_short_id"], flush=True); break
+            except Exception as e:
+                print("youtube attempt failed:", e, flush=True)
+                if attempt == 1: errors.append(f"youtube: {e}")
+                else: time.sleep(60)
     done.update({"url": url, "time": time.strftime("%Y-%m-%d %H:%M")})
     (story / "posted.json").write_text(json.dumps(done, indent=1), encoding="utf-8")
     if errors: raise RuntimeError(" | ".join(e[:300] for e in errors))

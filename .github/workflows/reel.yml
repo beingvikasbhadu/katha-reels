@@ -51,9 +51,14 @@ jobs:
         if: ${{ !inputs.dry_run }}
         env: {POST_NOW: "${{ inputs.post_now }}"}
         run: python wait_slot.py
-      - name: post to Instagram + Facebook
+      - name: archive the reel for the weekly YouTube compilation
+        if: ${{ !inputs.dry_run }}
+        env: {GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+        run: python archive_week.py ${{ steps.make.outputs.story }} || echo "archive failed (non-fatal)"
+      - name: post to Instagram + Facebook + YouTube Shorts
         if: ${{ !inputs.dry_run }}
         env:
+          COMPOSIO_YT_ACCOUNT: ${{ vars.COMPOSIO_YT_ACCOUNT }}
           COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
           COMPOSIO_IG_ACCOUNT: ${{ vars.COMPOSIO_IG_ACCOUNT || secrets.COMPOSIO_IG_ACCOUNT }}
           COMPOSIO_USER_ID: ${{ secrets.COMPOSIO_USER_ID }}
