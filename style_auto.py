@@ -11,7 +11,7 @@ script.json:
 import math
 from functools import lru_cache
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageFilter
 import common
 from common import W, H
 import puppet as P
@@ -30,7 +30,7 @@ TALK_GESTURES = ["ask", "rest", "offer", "ask"]
 
 def setup(ctx):
     _G["ctx"] = ctx
-    _G["beats"] = {}; _G["spec_cache"] = {}
+    _G["beats"] = {}; _G["spec_cache"] = {}; _G["plans"] = {}
     _G["specs"] = {cid: rig.make_spec(cv if isinstance(cv, dict) else {"preset": str(cv)}) for cid, cv in ctx["script"].get("cast", {}).items()}
 
 
@@ -150,29 +150,67 @@ def beat_at(name, t, lead=0.12):
     return k, bs
 
 
-def framing(name, kind, cid):
-    ch = next((c for c in scene_cfg(name).get("chars", []) if c.get("id") == cid), None)
-    if kind == "wide" or not ch: return (540, 960, 1.0)
+TENSE_EXPR = {"angry", "fear", "stern", "surprised"}
+TENSE_MUSIC = {"tense", "battle", "anger", "mystery"}
+HERO_MUSIC = {"epic", "triumph", "divine"}
+DUTCH = 5.0           # degrees of camera roll on tense beats
+
+
+def char_cfg(name, cid):
+    return next((c for c in scene_cfg(name).get("chars", []) if c.get("id") == cid), None)
+
+
+def framing(name, kind, cid, other=None, dutch=0.0):
+    ch = char_cfg(name, cid)
+    if kind in ("wide", "crane") or not ch: return (540, 960, 1.0)
     x, feet, h, hy = place(cid, ch, 1460)
     zm = {"close": 1.0, "medium": 1.25, "full": 1.6, "far": 1.9, "giant": 1.0}.get(ch.get("size", "medium"), 1.25)
-    if kind == "med": z = max(1.08, zm); return (x, hy + 300 / z, z)
-    z = min(2.0, max(1.35, zm * 1.4)); return (x, hy + 130 / z, z)   # close on the face
+    if kind == "med": z = max(1.08, zm); fr = (x, hy + 300 / z, z)
+    elif kind == "low": z = max(1.15, zm * 1.1); fr = (x, hy + 360 / z, z)
+    elif kind == "ots":   # speaker sits off-centre, the listener's shoulder fills the other side
+        z = min(1.9, max(1.35, zm * 1.25)); oc = char_cfg(name, other)
+        side = 1 if oc and place(other, oc, 1460)[0] >= x else -1
+        fr = (x + side * (W / z) * 0.17, hy + 200 / z, z)
+    else: z = min(2.0, max(1.35, zm * 1.4)); fr = (x, hy + 130 / z, z)   # close on the face
+    if dutch: fr = (fr[0], fr[1], max(fr[2], 1.2))   # a rolled frame needs spare canvas round the edges
+    return fr
 
 
-def beat_shot(name, k):
-    """Camera framing for scene beat k: speakers alternate medium/close; narration cycles wide -> medium -> close."""
-    bs = beats(name)
-    if not bs: return (540, 960, 1.0)
-    _, li, b, n = bs[k]
-    ls = scene_lines(name); l = ls[li]; sl = script_line(l)
-    ids = chars_in(name); a = actor_of(name, li)
-    if not ids or sl.get("focus") == "wide": return framing(name, "wide", None)
-    if l.get("who") in ids: return framing(name, ("med", "close", "med", "wide")[b % 4] if len(ids) > 1 else ("med", "close")[b % 2], a)
-    return framing(name, ("wide", "med", "close", "med")[n % 4], a)
+def plans(name):
+    """One shot per beat: {kind, cid, other, dutch, whip}. Narration cycles wide/med/close/low; dialogue uses
+    over-the-shoulder + close; scenes open with a crane-down; tense beats get a dutch roll; a change of subject whip-pans."""
+    pc = _G.setdefault("plans", {})
+    if name in pc: return pc[name]
+    sc = scene_cfg(name); ids = chars_in(name); ls = scene_lines(name); out = []
+    music = sc.get("music", "")
+    for k, (_, li, b, n) in enumerate(beats(name)):
+        l = ls[li]; sl = script_line(l); a = actor_of(name, li)
+        ch = char_cfg(name, a) or {}
+        expr = (sl.get("expr") or {}).get(a) or ch.get("expr", "calm")
+        tense = expr in ("angry", "fear") or l.get("cue") in ("hit", "sting") or ((expr in TENSE_EXPR or music in TENSE_MUSIC) and n % 3 == 1)
+        hero = music in HERO_MUSIC or ch.get("size") == "giant"
+        other = next((o for o in ids if o != a), None)
+        if not ids or sl.get("focus") == "wide" or sl.get("prop") or sl.get("card"):   # props/cards sit centre-top: keep them in frame
+            kind = "crane" if n == 0 and not (sl.get("prop") or sl.get("card")) else "wide"
+        elif l.get("who") in ids:
+            kind = ("ots", "close", "ots", "med")[b % 4] if other else ("med", "close", "low")[b % 3]
+        else:
+            kind = "crane" if n == 0 else ("wide", "med", "close", "low", "med", "close")[n % 6]
+            if kind == "low" and not hero and n % 12 != 3: kind = "med"
+        dutch = (DUTCH if n % 2 else -DUTCH) if tense and kind in ("close", "med", "low", "ots") else 0.0
+        prev = out[-1] if out else None
+        whip = bool(prev and prev["cid"] != a and kind not in ("wide", "crane") and prev["kind"] not in ("wide", "crane"))
+        out.append({"kind": kind, "cid": a, "other": other, "dutch": dutch, "whip": whip})
+    pc[name] = out
+    return out
 
 
-def kb(n, u):
-    """Slow Ken-Burns drift inside a beat so the frame is never still."""
+def kb(n, u, kind, el):
+    """Movement inside a beat so the frame is never still: drift, crane-down, or a low-angle tilt up to the face."""
+    if kind == "crane":
+        c = 1 - ease(el / 1.8); return (0.0, -420 * c, 1 + 0.28 * c)
+    if kind == "low":
+        e = ease(u); return (0.0, 380 * (1 - e), 1 + 0.06 * e)
     d = 1 if n % 2 else -1
     return (d * 46 * (u - 0.5), -18 * u, 1 + 0.05 * u)
 
@@ -180,18 +218,25 @@ def kb(n, u):
 def shot(name, lt, dur, t):
     ls = scene_lines(name)
     k, bs = beat_at(name, t)
+    _G["roll"] = _G["whip"] = 0.0; _G["plan"] = None
     if bs:
+        pl = plans(name); cp = pl[k]; _G["plan"] = cp
         bt = bs[k][0] - 0.12; nt = bs[k + 1][0] - 0.12 if k + 1 < len(bs) else bt + max(1.0, dur - lt + (t - bt))
         u = clamp((t - bt) / max(nt - bt, 0.3))
-        cv, ck = beat_shot(name, k), kb(bs[k][3], u)
+        cv = framing(name, cp["kind"], cp["cid"], cp["other"], cp["dutch"]); ck = kb(bs[k][3], u, cp["kind"], t - bt)
         if k > 0:
-            pv, pk = beat_shot(name, k - 1), kb(bs[k - 1][3], 1.0)
+            pp = pl[k - 1]; pu_dur = bt - (bs[k - 1][0] - 0.12)
+            pv = framing(name, pp["kind"], pp["cid"], pp["other"], pp["dutch"]); pk = kb(bs[k - 1][3], 1.0, pp["kind"], pu_dur)
         else:
-            pv, pk = cv, ck
-        e = ease((t - bt) / 0.55)
+            pp, pv, pk = cp, cv, ck
+        cut = "ots" in (cp["kind"], pp["kind"]) and k > 0   # the foreground shoulder must not slide in, so cut
+        tr = 0.24 if cp["whip"] else 0.55
+        e = 1.0 if cut else ease((t - bt) / tr)
+        if cp["whip"] and not cut and 0 < (t - bt) < tr: _G["whip"] = math.sin(math.pi * (t - bt) / tr) * (1 if cv[0] >= pv[0] else -1)
         x, y, z = (lerp(a, b_, e) for a, b_ in zip(pv, cv))
         dx, dy, dz = (lerp(a, b_, e) for a, b_ in zip(pk, ck))
         x += dx / z; y += dy / z; z *= dz
+        _G["roll"] = lerp(pp["dutch"], cp["dutch"], e) + (0.6 * math.sin(t * 0.9) if cp["dutch"] else 0.0)
     else:
         x, y, z = 540, 960, 1 + 0.06 * min(1.0, lt / max(dur, 0.1))
     x += 10 * math.sin(t * 0.35)
@@ -266,13 +311,20 @@ def draw_scene(name, lt, dur, t, ctx):
     fxs = list(dict.fromkeys((sc.get("fx") or []) + (sl.get("fx") or [])))
     for f in fxs:
         if f in BEHIND_FX: BG.fx(c, f, t)
+    pl = _G.get("plan")
+    dof = clamp((z - 1.3) / 0.5) if pl and pl["kind"] in ("close", "ots") else 0.0
+    if dof > 0.05:   # shallow depth of field: soften the background behind a close-up
+        bl = c.resize((CW // 4, CH // 4), Image.BILINEAR).filter(ImageFilter.GaussianBlur(2 + 3 * dof)).resize((CW, CH), Image.BILINEAR)
+        c = Image.blend(c, bl, min(1.0, 0.35 + 0.65 * dof))
     chars = [ch for ch in sc.get("chars", []) if ch.get("id") in _G["specs"]]
     chars.sort(key=lambda ch: DEPTH.get(ch.get("size", "medium"), 3))
     pos = {ch["id"]: place(ch["id"], ch, ground) for ch in chars}
     speaker = line.get("who") if line else None
     t0 = scene_lines(name)[0]["start"] - 0.2 if scene_lines(name) else t - lt
+    ots = pl["other"] if pl and pl["kind"] == "ots" and pl["other"] in pos else None
     for ch in chars:
         cid = ch["id"]; sp = spec_at(cid, line)
+        if cid == ots: continue   # drawn below as the foreground shoulder instead
         cx, feet, h, hy = pos[cid]
         arms, pose_name, expr = char_state(name, cid, ch, li, line, pi, t)
         talk = common.talk(ctx, cid, t)
@@ -302,6 +354,14 @@ def draw_scene(name, lt, dur, t, ctx):
                    back=bool(ch.get("back")), turn=turn if not ch.get("back") else 0.0, sit=bool(ch.get("sit")), walk=walk, tilt=tilt)
         if ent == "fade" and ue < 1:
             pass
+    if ots:   # over-the-shoulder: the listener, seen from behind, big and dark at the frame edge
+        sp_o = spec_at(ots, line); spk = pl["cid"]
+        side = 1 if pos[ots][0] >= pos[spk][0] else -1
+        hl = max(pos[spk][2] * 1.5, chh * 1.15)
+        hf = rig.head_y_frac(sp_o)
+        rig.figure(c, sp_o, x0 + cw * (0.5 + side * 0.43), y0 + chh * 0.6 + hf * hl, hl, pose="rest", t=t, seed=hash(ots) % 97,
+                   back=True, tint=((14, 10, 24), 0.5), shadow=False, halo=0.0, tilt=0.02 * math.sin(t * 0.8))
+    bokeh(c, sc, t, x0, y0, cw, chh)
     for f in fxs:
         if f not in BEHIND_FX: BG.fx(c, f, t)
     if sl.get("prop") and line and t > 4.4:
@@ -315,9 +375,45 @@ def draw_scene(name, lt, dur, t, ctx):
         vhs(c, t)
     if sc.get("chars") == [] and name == _G["ctx"]["segs"][-1]["scene"]:
         cta(c, lt, t)
-    img = c.resize((W, H), Image.BICUBIC, box=(x0 * S, y0 * S, (x0 + cw) * S, (y0 + chh) * S), reducing_gap=2.0)
-    a = np.asarray(img).astype(np.int16) + grains()[int(t * 30) % 4]
+    roll = _G.get("roll", 0.0)
+    if abs(roll) > 0.2:   # dutch angle: crop a larger box, rotate, centre-crop; shrink the roll if there is no spare canvas
+        ra = math.radians(abs(roll)); f = math.cos(ra) + (H / W) * math.sin(ra)
+        if z < f: roll *= max(0.0, (z - 1) / (f - 1)); ra = math.radians(abs(roll)); f = math.cos(ra) + (H / W) * math.sin(ra)
+    if abs(roll) > 0.2:
+        bw, bh = cw * f, chh * f
+        bx = min(max(x0 + cw / 2 - bw / 2, 0), W - bw); by = min(max(y0 + chh / 2 - bh / 2, 0), H - bh)
+        Wf, Hf = int(W * f) + 2, int(H * f) + 2
+        big = c.resize((Wf, Hf), Image.BICUBIC, box=(bx * S, by * S, (bx + bw) * S, (by + bh) * S), reducing_gap=2.0).rotate(roll, Image.BICUBIC)
+        img = big.crop(((Wf - W) // 2, (Hf - H) // 2, (Wf - W) // 2 + W, (Hf - H) // 2 + H))
+    else:
+        img = c.resize((W, H), Image.BICUBIC, box=(x0 * S, y0 * S, (x0 + cw) * S, (y0 + chh) * S), reducing_gap=2.0)
+    a = np.asarray(img).astype(np.int16)
+    wh = _G.get("whip", 0.0)
+    if abs(wh) > 0.05:   # whip-pan: horizontal motion blur while the camera swings between characters
+        sh = int(70 * abs(wh)); acc = a.astype(np.int32)
+        for s_ in (sh // 3, 2 * sh // 3, sh):
+            acc += np.roll(a, s_, axis=1) + np.roll(a, -s_, axis=1)
+        a = (acc // 7).astype(np.int16)
+    a = a + grains()[int(t * 30) % 4]
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), "RGB")
+
+
+BOKEH_BG = {"forest", "ashram", "river", "devlok", "cosmic", "palace", "court", "city", "lanka", "kailash", "night", "village"}
+BOKEH_TOD = {"sunset": (255, 190, 110), "dawn": (255, 205, 150), "night": (170, 195, 255), "divine": (255, 225, 150)}
+
+
+def bokeh(c, sc, t, x0, y0, cw, chh):
+    """Soft out-of-focus light specks drifting in front of the camera (they ride with the frame, so they read as foreground)."""
+    tod = sc.get("tod", "sunset")
+    if tod not in BOKEH_TOD and sc.get("bg") not in BOKEH_BG or tod in ("storm", "blood"): return
+    col = BOKEH_TOD.get(tod, (255, 215, 150))
+    for i in range(6):
+        sp = 0.012 + 0.01 * hrand(i, 3)
+        fx = (hrand(i, 1) + t * sp * (1 if i % 2 else -1)) % 1.2 - 0.1
+        fy = (hrand(i, 2) - t * sp * 0.6) % 1.2 - 0.1
+        r = cw * (0.035 + 0.05 * hrand(i, 4))
+        k = 0.16 + 0.12 * (0.5 + 0.5 * math.sin(t * (0.6 + hrand(i, 5)) + i))
+        P.glow(c, x0 + fx * cw, y0 + fy * chh, r, col, k)
 
 
 def vhs(c, t):
