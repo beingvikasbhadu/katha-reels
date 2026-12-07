@@ -44,11 +44,17 @@ def find(d, *keys):
 def post_composio(url, caption, ig):
     from composio_mcp import MCP
     mcp = MCP()
-    cap = caption.replace("#", "%23") if os.environ.get("CAPTION_HASH_ENCODE", "1") == "1" else caption
+    cap = caption.replace("#", "%23") if os.environ.get("CAPTION_HASH_ENCODE", "0") == "1" else caption   # plain '#' renders correctly (verified 2026-12-07)
     c = composio(mcp, "INSTAGRAM_POST_IG_USER_MEDIA", {"ig_user_id": ig, "media_type": "REELS", "video_url": url, "caption": cap, "share_to_feed": True})
     cid = find(c, "id", "creation_id"); print("container", cid, flush=True)
     if not cid: raise RuntimeError(f"no container id: {json.dumps(c)[:600]}")
-    p = composio(mcp, "INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH", {"ig_user_id": ig, "creation_id": str(cid), "max_wait_seconds": 600, "poll_interval_seconds": 10})
+    for i in range(3):   # Composio caps the wait at 300 s; a big video can need longer, so retry the same container
+        try:
+            p = composio(mcp, "INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH", {"ig_user_id": ig, "creation_id": str(cid), "max_wait_seconds": 300, "poll_interval_seconds": 10})
+            break
+        except RuntimeError as e:
+            print("publish try", i + 1, "failed:", str(e)[:300], flush=True)
+            if i == 2 or "processing failed" in str(e): raise   # a rejected file won't fix itself; only a slow one is worth waiting on
     mid = find(p, "id", "media_id")
     try:   # read it back: confirms the post and shows how the caption rendered
         g = composio(mcp, "INSTAGRAM_GET_IG_MEDIA", {"ig_media_id": str(mid), "fields": "id,caption,permalink"})
@@ -72,12 +78,14 @@ def post_graph(url, caption, ig):
 
 def main(story, url):
     post = json.loads((story / "post.json").read_text(encoding="utf-8"))
-    for _ in range(30):   # GitHub Pages needs a minute or two to serve a fresh push
+    for _ in range(40):   # GitHub Pages needs a minute or two to serve a fresh push
         try:
             with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=30) as r:
                 if r.status == 200: break
         except Exception: pass
         time.sleep(15)
+    else:
+        raise RuntimeError(f"video URL never became reachable: {url} (is GitHub Pages on for the gh-pages branch?)")
     ig = os.environ["IG_USER_ID"]
     caption = post["caption"][:2150]
     for attempt in range(3):

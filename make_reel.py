@@ -26,8 +26,10 @@ def main(story_id=None):
     run("music.py", d)
     out = common.render(d, "style_auto", "reel.mp4", workers=int(os.environ.get("RENDER_WORKERS", 4)))
     post = d / "reel_post.mp4"
-    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-v", "error", "-i", str(out), "-c:v", "libx264", "-preset", "slow", "-b:v", "8M",
-                    "-maxrate", "11M", "-bufsize", "16M", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(post)], check=True)
+    # Instagram Reels spec: H.264 High, closed 2 s GOP, AAC 128k/48k stereo. The earlier 8M + copied 200k audio was rejected by IG processing.
+    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-v", "error", "-i", str(out), "-c:v", "libx264", "-preset", "medium", "-profile:v", "high", "-level", "4.1",
+                    "-b:v", "6M", "-maxrate", "8M", "-bufsize", "12M", "-g", "60", "-keyint_min", "60", "-sc_threshold", "0", "-r", "30", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(post)], check=True)
     sc = json.loads((d / "script.json").read_text(encoding="utf-8"))
     (d / "post.json").write_text(json.dumps({"id": story["id"], "title": sc.get("title"), "caption": sc.get("caption", ""), "video": str(post.relative_to(ROOT)).replace("\\", "/")},
                                             ensure_ascii=False, indent=1), encoding="utf-8")
