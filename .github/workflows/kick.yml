@@ -29,11 +29,10 @@ jobs:
     steps:
       - name: start the reel for this slot unless one already started
         run: |
-          h=$(TZ=Asia/Kolkata date +%-H)
-          if [ "$h" -lt 14 ]; then start="09:00"; else start="16:00"; fi
-          since=$(TZ=Asia/Kolkata date -d "today $start" -u +%Y-%m-%dT%H:%M:%SZ)
-          n=$(gh run list -w daily-reel --created ">=$since" -L 20 --json databaseId --jq length)
-          echo "IST hour $h, slot window from $since UTC, daily-reel runs since then: $n"
+          hm=$(date -u +%H%M)                       # slot windows in UTC: 03:30 (09:00 IST) and 10:30 (16:00 IST)
+          if [ $((10#$hm)) -lt 830 ]; then since="$(date -u +%F)T03:30:00Z"; else since="$(date -u +%F)T10:30:00Z"; fi
+          n=$(gh run list -w daily-reel --created ">=$since" -L 20 --json conclusion --jq '[.[] | select(.conclusion != "cancelled")] | length')
+          echo "UTC $hm, slot window from $since, daily-reel runs since then: $n"
           if [ "$n" -gt 0 ]; then echo "already running/done for this slot"; exit 0; fi
           gh workflow run reel.yml
           echo "started daily-reel"
