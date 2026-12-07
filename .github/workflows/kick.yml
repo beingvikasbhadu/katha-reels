@@ -1,6 +1,6 @@
 name: kick-reel
 # GitHub drops scheduled runs under load (both slots were skipped on 2026-12-07), so one cron per slot is not enough.
-# This fires 5 times per slot window and starts daily-reel only if no daily-reel run started for that slot yet.
+# This fires 5 times per slot window (11:00, 18:00, 21:00 IST) and starts daily-reel only if no daily-reel run started for that slot yet.
 on:
   schedule:
     - cron: "37 3 * * *"    # 09:07 IST  -> 11:00 slot
@@ -13,6 +13,11 @@ on:
     - cron: "37 11 * * *"   # 17:07
     - cron: "7 12 * * *"    # 17:37
     - cron: "37 12 * * *"   # 18:07
+    - cron: "37 13 * * *"   # 19:07 IST  -> 21:00 slot
+    - cron: "7 14 * * *"    # 19:37
+    - cron: "37 14 * * *"   # 20:07
+    - cron: "7 15 * * *"    # 20:37
+    - cron: "37 15 * * *"   # 21:07
   workflow_dispatch:
 permissions:
   actions: write
@@ -29,10 +34,13 @@ jobs:
     steps:
       - name: start the reel for this slot unless one already started
         run: |
-          hm=$(date -u +%H%M)                       # slot windows in UTC: 03:30 (09:00 IST) and 10:30 (16:00 IST)
-          if [ $((10#$hm)) -lt 830 ]; then since="$(date -u +%F)T03:30:00Z"; else since="$(date -u +%F)T10:30:00Z"; fi
+          hm=$((10#$(date -u +%H%M)))              # slot windows in UTC: 03:30, 10:30, 13:30 (= 09:00, 16:00, 19:00 IST)
+          d=$(date -u +%F)
+          if   [ $hm -lt 830 ];  then since="${d}T03:30:00Z"; slot="11:00"
+          elif [ $hm -lt 1300 ]; then since="${d}T10:30:00Z"; slot="18:00"
+          else                        since="${d}T13:30:00Z"; slot="21:00"; fi
           n=$(gh run list -w daily-reel --created ">=$since" -L 20 --json conclusion --jq '[.[] | select(.conclusion != "cancelled")] | length')
-          echo "UTC $hm, slot window from $since, daily-reel runs since then: $n"
+          echo "UTC $hm, slot $slot IST, window from $since, daily-reel runs since then: $n"
           if [ "$n" -gt 0 ]; then echo "already running/done for this slot"; exit 0; fi
-          gh workflow run reel.yml
-          echo "started daily-reel"
+          gh workflow run reel.yml -f slot=$slot
+          echo "started daily-reel for $slot IST"

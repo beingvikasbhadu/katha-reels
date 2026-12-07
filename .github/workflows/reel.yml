@@ -5,6 +5,7 @@ on:   # started by kick.yml (redundant crons, one run per slot) or by hand
       story: {description: "backlog id (blank = next)", required: false, default: ""}
       post_now: {description: "post immediately instead of waiting for the slot", type: boolean, default: false}
       dry_run: {description: "render only, do not post", type: boolean, default: false}
+      slot: {description: "posting slot HH:MM IST (set by kick-reel; blank = nearest)", required: false, default: ""}
 permissions:
   contents: write
 concurrency: {group: reel, cancel-in-progress: false}
@@ -46,7 +47,7 @@ jobs:
         run: python publish_media.py ${{ steps.make.outputs.story }}
       - name: wait for the posting slot
         if: ${{ !inputs.dry_run }}
-        env: {POST_NOW: "${{ inputs.post_now }}"}
+        env: {POST_NOW: "${{ inputs.post_now }}", SLOT: "${{ inputs.slot }}"}
         run: python wait_slot.py
       - name: archive the reel for the weekly YouTube compilation
         if: ${{ !inputs.dry_run }}

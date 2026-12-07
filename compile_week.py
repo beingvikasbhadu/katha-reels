@@ -37,7 +37,7 @@ def panel(i, n, title, out):
         f = common.font(70); d.text((cx, y), ln, font=f, fill=(255, 255, 255), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0)); y += 96
     rx = 1920 - SIDE // 2
     f = common.font(64); d.text((rx, 470), SERIES, font=f, fill=(255, 214, 120), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
-    f = common.font(38, bold=False); d.text((rx, 560), "हर दिन 2 नई कथाएँ", font=f, fill=(255, 255, 255), anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0))
+    f = common.font(38, bold=False); d.text((rx, 560), "हर दिन 3 नई कथाएँ", font=f, fill=(255, 255, 255), anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0))
     f = common.font(34, bold=False); d.text((rx, 620), "Subscribe करें", font=f, fill=(255, 255, 255), anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0))
     im.save(out)
 
@@ -77,7 +77,7 @@ def main(tag=None, upload=True):
     if len(title) > 100: title = f"{len(reels)} अनसुनी पौराणिक कथाएँ | {titles[0]} और भी | {SERIES}"[:100]
     desc = (f"इस हफ्ते की {len(reels)} अनसुनी कथाएँ — वेद, पुराण, रामायण और महाभारत से। एक साथ, बिना रुके।\n\n"
             "⏱️ कथाएँ:\n" + "\n".join(chapters) +
-            f"\n\nहर दिन 2 नई कथाएँ — Subscribe करें 🔔\nInstagram: {HANDLE}\n\n"
+            f"\n\nहर दिन 3 नई कथाएँ — Subscribe करें 🔔\nInstagram: {HANDLE}\n\n"
             "#पौराणिककथा #hindimythology #mahabharat #ramayan #puranas #hindukahani #sanatandharma #kahani")
     tags = ["पौराणिक कथा", "hindi kahani", "mythology", "mahabharat", "ramayan", "puran", "sanatan dharma", "hindu stories"] + titles[:10]
     if not upload: print(title); print(desc); return out
