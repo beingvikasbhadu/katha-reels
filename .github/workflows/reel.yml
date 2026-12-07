@@ -45,7 +45,8 @@ jobs:
         if: ${{ !inputs.dry_run }}
         env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
         run: python publish_media.py ${{ steps.make.outputs.story }}
-      - name: wait for the posting slot
+      - name: work out the exact go-live time
+        id: slot
         if: ${{ !inputs.dry_run }}
         env: {POST_NOW: "${{ inputs.post_now }}", SLOT: "${{ inputs.slot }}"}
         run: python wait_slot.py
@@ -53,10 +54,12 @@ jobs:
         if: ${{ !inputs.dry_run }}
         env: {GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
         run: python archive_week.py ${{ steps.make.outputs.story }} || echo "archive failed (non-fatal)"
-      - name: post to Instagram + Facebook + YouTube Shorts
+      - name: upload everywhere, then go live at the exact slot second
         if: ${{ !inputs.dry_run }}
         env:
           COMPOSIO_YT_ACCOUNT: ${{ vars.COMPOSIO_YT_ACCOUNT }}
+          POST_AT: ${{ steps.slot.outputs.at }}
+          SERIES_NAME: ${{ vars.SERIES_NAME }}
           COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
           COMPOSIO_IG_ACCOUNT: ${{ vars.COMPOSIO_IG_ACCOUNT || secrets.COMPOSIO_IG_ACCOUNT }}
           COMPOSIO_USER_ID: ${{ secrets.COMPOSIO_USER_ID }}
