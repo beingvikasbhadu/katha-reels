@@ -1,0 +1,282 @@
+{
+ "title": "अभिमन्यु और चक्रव्यूह",
+ "source": "महाभारत, द्रोण पर्व",
+ "keywords": [
+  "अभिमन्यु",
+  "चक्रव्यूह",
+  "महाभारत",
+  "द्रोणाचार्य",
+  "अर्जुन",
+  "दुर्योधन",
+  "अधर्म"
+ ],
+ "cast": {
+  "abhimanyu": {
+   "preset": "prince",
+   "name": "अभिमन्यु"
+  },
+  "arjun": {
+   "preset": "arjun",
+   "name": "अर्जुन"
+  },
+  "drona": {
+   "preset": "drona",
+   "name": "गुरु द्रोण"
+  },
+  "duryodhana": {
+   "preset": "duryodhana",
+   "name": "दुर्योधन"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "battlefield",
+   "tod": "blood",
+   "music": "battle",
+   "fx": [
+    "fire",
+    "arrows"
+   ],
+   "chars": [
+    {
+     "id": "abhimanyu",
+     "at": "center",
+     "size": "close",
+     "pose": "archer",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "palace",
+   "tod": "day",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "center",
+     "size": "close",
+     "pose": "point",
+     "expr": "calm",
+     "sit": false,
+     "back": false,
+     "enter": "right"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "court",
+   "tod": "storm",
+   "music": "tense",
+   "fx": [
+    "lightning"
+   ],
+   "chars": [
+    {
+     "id": "drona",
+     "at": "center",
+     "size": "close",
+     "pose": "fight",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "plain",
+   "tod": "dawn",
+   "music": "epic",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "abhimanyu",
+     "at": "center",
+     "size": "close",
+     "pose": "archer",
+     "expr": "serene",
+     "sit": false,
+     "back": false,
+     "enter": "left"
+    }
+   ]
+  },
+  "s5": {
+   "bg": "battlefield",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "duryodhana",
+     "at": "left",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "evil",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "abhimanyu",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s6": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": []
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "16 वर्ष का अकेला बालक! | कौरव सेना थर-थर काँप रही थी!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "abhimanyu",
+   "prop": "bow"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "महाभारत के 13वें दिन | गुरु द्रोण ने अभेद्य चक्रव्यूह रचा।",
+   "pause": 350,
+   "punch": false,
+   "focus": "abhimanyu"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "अभिमन्यु ने माता के गर्भ में ही | व्यूह भेदना सीख लिया था।",
+   "pause": 350,
+   "cue": "rewind",
+   "punch": false,
+   "focus": "arjun"
+  },
+  {
+   "scene": "s2",
+   "who": "arjun",
+   "text": "चक्रव्यूह में प्रवेश तो आसान है, | पर बाहर आना अत्यंत कठिन!",
+   "pause": 400,
+   "punch": false,
+   "focus": "arjun"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "पर माता के सो जाने से | निकलने का ज्ञान अधूरा रह गया।",
+   "pause": 350,
+   "punch": false,
+   "focus": "arjun"
+  },
+  {
+   "scene": "s3",
+   "who": "drona",
+   "text": "अर्जुन युद्धभूमि से दूर है, | आज पांडवों का विनाश निश्चित है!",
+   "pause": 400,
+   "cue": "dhum",
+   "punch": true,
+   "focus": "drona"
+  },
+  {
+   "scene": "s4",
+   "who": "abhimanyu",
+   "text": "जेष्ठ पिताश्री, आप चिंता न करें, | व्यूह को आज मैं तोडूँगा!",
+   "pause": 400,
+   "punch": false,
+   "focus": "abhimanyu",
+   "prop": "bow"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "अभिमन्यु अकेले ही व्यूह भेदकर | कौरव सेना पर टूट पड़ा।",
+   "pause": 350,
+   "punch": false,
+   "focus": "abhimanyu"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "पर बाहर निकलने का मार्ग न पता होने से | वह अकेला घिर गया।",
+   "pause": 400,
+   "punch": false,
+   "focus": "abhimanyu"
+  },
+  {
+   "scene": "s5",
+   "who": "duryodhana",
+   "text": "इस बालक को अकेला हराना असंभव है! | सब एक साथ प्रहार करो!",
+   "pause": 400,
+   "cue": "hit",
+   "punch": true,
+   "focus": "duryodhana"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "सात महारथियों ने धर्म त्यागकर | निहत्थे बालक का वध कर दिया।",
+   "pause": 400,
+   "punch": false,
+   "focus": "wide"
+  },
+  {
+   "scene": "s5",
+   "who": "abhimanyu",
+   "text": "अधर्म से जीती यह बाज़ी | तुम्हारे विनाश की शुरुआत है!",
+   "pause": 450,
+   "cue": "riser",
+   "punch": true,
+   "focus": "abhimanyu"
+  },
+  {
+   "scene": "s6",
+   "who": "narrator",
+   "text": "युद्ध हारकर भी वह 16 वर्ष का वीर | इतिहास में अमर हो गया।",
+   "pause": 400,
+   "cue": "swell",
+   "punch": false,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "16 साल का वीर और कौरवों के 7 महारथी! ⚔️\n\nमहाभारत के 13वें दिन गुरु द्रोणाचार्य ने अभेद्य चक्रव्यूह रचा। अभिमन्यु ने अकेले ही चक्रव्यूह में प्रवेश कर कौरव सेना के छक्के छुड़ा दिए, पर अधर्म की नीतियों से 7 महारथियों ने मिलकर इस निहत्थे वीर का वध कर दिया।\n\n\"अधर्म से जीती बाज़ी भी इतिहास में हार कहलाती है।\"\n\nक्या अभिमन्यु वध कुरुक्षेत्र का सबसे बड़ा अधर्म था? कमेंट्स में अपनी राय लिखें! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #abhimanyu #krishna #arjun #dronacharya #chakravyuh #sanatandharma #hindumythology #kurukshetra #gita #kahani #reelsindia #viralreels #indianmythology",
+ "id": "abhimanyu-chakravyuh",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
