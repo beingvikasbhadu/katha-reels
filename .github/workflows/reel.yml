@@ -51,7 +51,7 @@ jobs:
         if: ${{ !inputs.dry_run }}
         env: {POST_NOW: "${{ inputs.post_now }}"}
         run: python wait_slot.py
-      - name: post to Instagram
+      - name: post to Instagram + Facebook
         if: ${{ !inputs.dry_run }}
         env:
           COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
@@ -59,6 +59,9 @@ jobs:
           COMPOSIO_USER_ID: ${{ secrets.COMPOSIO_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ vars.IG_USER_ID || secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+          COMPOSIO_FB_ACCOUNT: ${{ vars.COMPOSIO_FB_ACCOUNT }}
         run: |
-          python post_reel.py ${{ steps.make.outputs.story }} "${{ steps.media.outputs.url }}"
+          rc=0; python post_reel.py ${{ steps.make.outputs.story }} "${{ steps.media.outputs.url }}" || rc=$?
           git add stories/*/posted.json && git commit -m "posted: ${{ steps.make.outputs.story }}" && (git pull --rebase -q; git push -q) || true
+          exit $rc
