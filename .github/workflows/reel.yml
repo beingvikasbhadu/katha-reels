@@ -1,4 +1,5 @@
 name: daily-reel
+run-name: "reel slot ${{ inputs.slot || 'manual' }}"
 on:   # started by kick.yml (redundant crons, one run per slot) or by hand
   workflow_dispatch:
     inputs:

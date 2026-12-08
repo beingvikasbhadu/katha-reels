@@ -39,8 +39,9 @@ jobs:
           if   [ $hm -lt 830 ];  then since="${d}T03:30:00Z"; slot="11:00"
           elif [ $hm -lt 1300 ]; then since="${d}T10:30:00Z"; slot="18:00"
           else                        since="${d}T13:30:00Z"; slot="21:00"; fi
-          n=$(gh run list -w daily-reel --created ">=$since" -L 20 --json conclusion --jq '[.[] | select(.conclusion != "cancelled")] | length')
-          echo "UTC $hm, slot $slot IST, window from $since, daily-reel runs since then: $n"
+          # one reel per slot per day, whatever time GitHub fires the trigger: runs carry their slot in the run name
+          n=$(gh run list -w daily-reel --created ">=${d}T00:00:00Z" -L 50 --json displayTitle,conclusion --jq "[.[] | select(.conclusion != \"cancelled\" and .displayTitle == \"reel slot $slot\")] | length")
+          echo "UTC $hm, slot $slot IST, runs already started for this slot today: $n"
           if [ "$n" -gt 0 ]; then echo "already running/done for this slot"; exit 0; fi
           gh workflow run reel.yml -f slot=$slot
           echo "started daily-reel for $slot IST"
