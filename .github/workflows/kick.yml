@@ -34,11 +34,14 @@ jobs:
     steps:
       - name: start the reel for this slot unless one already started
         run: |
-          hm=$((10#$(date -u +%H%M)))              # slot windows in UTC: 03:30, 10:30, 13:30 (= 09:00, 16:00, 19:00 IST)
+          hm=$((10#$(date -u +%H%M)))              # UTC, e.g. 337 = 03:37
           d=$(date -u +%F)
-          if   [ $hm -lt 830 ];  then since="${d}T03:30:00Z"; slot="11:00"
-          elif [ $hm -lt 1300 ]; then since="${d}T10:30:00Z"; slot="18:00"
-          else                        since="${d}T13:30:00Z"; slot="21:00"; fi
+          # only act inside a slot window (UTC): 03:00-05:45 -> 11:00 IST, 10:00-12:45 -> 18:00, 13:00-15:45 -> 21:00.
+          # Anything else (a test ping, a very late trigger) does nothing, so a reel never posts at a random hour.
+          if   [ $hm -ge 300 ]  && [ $hm -lt 545 ];  then slot="11:00"
+          elif [ $hm -ge 1000 ] && [ $hm -lt 1245 ]; then slot="18:00"
+          elif [ $hm -ge 1300 ] && [ $hm -lt 1545 ]; then slot="21:00"
+          else echo "UTC $hm is outside the slot windows: nothing to do"; exit 0; fi
           # one reel per slot per day, whatever time GitHub fires the trigger: runs carry their slot in the run name
           n=$(gh run list -w daily-reel --created ">=${d}T00:00:00Z" -L 50 --json displayTitle,conclusion --jq "[.[] | select(.conclusion != \"cancelled\" and .displayTitle == \"reel slot $slot\")] | length")
           echo "UTC $hm, slot $slot IST, runs already started for this slot today: $n"
