@@ -1,0 +1,244 @@
+{
+ "title": "बाणों की शय्या",
+ "source": "महाभारत, भीष्म पर्व",
+ "keywords": [
+  "भीष्म",
+  "शरशय्या",
+  "इच्छा-मृत्यु",
+  "अर्जुन",
+  "उत्तरायण",
+  "गंगापुत्र",
+  "कुरुक्षेत्र"
+ ],
+ "cast": {
+  "bhishma": {
+   "preset": "bhishma",
+   "name": "भीष्म"
+  },
+  "arjun": {
+   "preset": "arjun",
+   "name": "अर्जुन"
+  },
+  "krishna": {
+   "preset": "krishna",
+   "name": "श्रीकृष्ण"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "battlefield",
+   "tod": "sunset",
+   "music": "battle",
+   "fx": [
+    "arrows"
+   ],
+   "chars": [
+    {
+     "id": "bhishma",
+     "at": "center",
+     "size": "close",
+     "pose": "rest",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "battlefield",
+   "tod": "blood",
+   "music": "sad",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "left",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "sad",
+     "sit": true,
+     "back": false,
+     "enter": "left"
+    },
+    {
+     "id": "bhishma",
+     "at": "right",
+     "size": "medium",
+     "pose": "dhyana",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "plain",
+   "tod": "night",
+   "music": "divine",
+   "fx": [
+    "fireflies"
+   ],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "left",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false,
+     "enter": "left"
+    },
+    {
+     "id": "bhishma",
+     "at": "right",
+     "size": "medium",
+     "pose": "dhyana",
+     "expr": "serene",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "मृत्यु जिसके आदेश की दासी थी, | वही योद्धा तीरों की शय्या पर सोया था!",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "bhishma"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "महाभारत के दसवें दिन, | अर्जुन के तीरों से गंगापुत्र भीष्म गिर पड़े।",
+   "pause": 300,
+   "cue": "dhum",
+   "focus": "bhishma"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "पितामह का शरीर तीरों पर था, | परंतु सिर बिना सहारे झूल रहा था।",
+   "pause": 250,
+   "cue": "sting",
+   "focus": "bhishma"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "राजाओं के लाए रेशमी तकिए ठुकराकर | भीष्म ने अर्जुन की ओर देखा।",
+   "pause": 250,
+   "focus": "bhishma",
+   "expr": {
+    "bhishma": "stern"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "bhishma",
+   "text": "पार्थ! | मुझे एक क्षत्रिय के योग्य सिराहना दो।",
+   "pause": 300,
+   "focus": "bhishma",
+   "expr": {
+    "bhishma": "weary"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "अर्जुन ने तीन बाण गाड़कर | उनके सिर का आधार बना दिया।",
+   "pause": 350,
+   "cue": "hit",
+   "punch": true,
+   "focus": "arjun",
+   "pose": {
+    "arjun": "knees"
+   },
+   "prop": "bow"
+  },
+  {
+   "scene": "s2",
+   "who": "bhishma",
+   "text": "शाबाश अर्जुन! | यही एक वीर का सच्चा आसन है।",
+   "pause": 250,
+   "focus": "bhishma",
+   "expr": {
+    "bhishma": "calm"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "फिर प्यास बुझाने के लिए अर्जुन ने | धरती चीरकर गंगा की जलधारा प्रकट की।",
+   "pause": 300,
+   "focus": "arjun"
+  },
+  {
+   "scene": "s3",
+   "who": "krishna",
+   "text": "पितामह! | इस असह्य कष्ट में भी आप अविचल कैसे हैं?",
+   "pause": 300,
+   "focus": "krishna",
+   "pose": {
+    "krishna": "bless"
+   },
+   "expr": {
+    "krishna": "serene"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "bhishma",
+   "text": "वासुदेव! | सूर्य के उत्तरायण होने तक | मैं देह त्याग नहीं करूँगा।",
+   "pause": 350,
+   "focus": "bhishma",
+   "expr": {
+    "bhishma": "serene"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "अट्ठावन दिनों तक तीरों पर रहकर | उन्होंने अपनी अंतिम प्रतिज्ञा निभाई।",
+   "pause": 300,
+   "cue": "swell",
+   "card": "58 दिन की प्रतीक्षा",
+   "punch": true,
+   "focus": "bhishma"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "भीष्म ने सिद्ध किया कि इच्छाशक्ति | शारीरिक वेदना से कहीं अधिक महान है।",
+   "pause": 350,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "मृत्यु भी जिनके संकल्प के आगे झुक गई! 🏹\n\nमहाभारत के दसवें दिन जब गंगापुत्र भीष्म तीरों की शय्या पर गिरे, तो उन्होंने कोमल तकियों को ठुकराकर अर्जुन के तीन बाणों का सिराहना स्वीकार किया। प्यास लगने पर अर्जुन ने धरती चीरकर माँ गंगा की पावन धारा उनके मुख तक पहुँचाई। भीष्म ने 58 दिनों तक शरशय्या पर रहकर सूर्य के उत्तरायण होने की प्रतीक्षा की।\n\nक्या भीष्म का यह कष्ट केवल शारीरिक था या हस्तिनापुर के पतन का आंतरिक संताप? कमेंट्स में अपने विचार बताएं!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #bhishma #krishna #arjun #kurukshetra #gangaputra #sanatandharma #hindumythology #reelsindia #itihas #kahani #storytime #bhishmapitama",
+ "id": "bhishma-shara-shayya",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
