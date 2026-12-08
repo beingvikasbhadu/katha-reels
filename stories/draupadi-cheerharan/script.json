@@ -1,0 +1,280 @@
+{
+ "title": "द्रौपदी का चीरहरण",
+ "source": "महाभारत, सभा पर्व",
+ "keywords": [
+  "चीरहरण",
+  "द्रौपदी",
+  "श्रीकृष्ण",
+  "महाभारत",
+  "सभा पर्व",
+  "अनंत वस्त्र",
+  "धर्म"
+ ],
+ "cast": {
+  "draupadi": {
+   "preset": "draupadi",
+   "name": "द्रौपदी"
+  },
+  "duryodhana": {
+   "preset": "duryodhana",
+   "name": "दुर्योधन"
+  },
+  "dushasana": {
+   "preset": "prince",
+   "name": "दुःशासन"
+  },
+  "krishna": {
+   "preset": "krishna",
+   "name": "श्रीकृष्ण"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "court",
+   "tod": "day",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "duryodhana",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "dushasana",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "evil",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "court",
+   "tod": "storm",
+   "music": "anger",
+   "fx": [
+    "red"
+   ],
+   "chars": [
+    {
+     "id": "draupadi",
+     "at": "left",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "sad",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "dushasana",
+     "at": "center",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "duryodhana",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "devlok",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "center",
+     "size": "close",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "s4": {
+   "bg": "court",
+   "tod": "divine",
+   "music": "triumph",
+   "fx": [
+    "divine_light",
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "draupadi",
+     "at": "left",
+     "size": "medium",
+     "pose": "arms_up",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "dushasana",
+     "at": "right",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "palace",
+   "tod": "night",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "draupadi",
+     "at": "center",
+     "size": "close",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "भरी सभा में जब द्रौपदी का वस्त्र खींचा गया, | तब इतिहास का सबसे बड़ा चमत्कार हुआ!",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true
+  },
+  {
+   "scene": "s1",
+   "who": "duryodhana",
+   "text": "दुःशासन! | द्रौपदी को खींचते हुए सभा में लाओ!",
+   "pause": 250,
+   "focus": "duryodhana",
+   "card": "सभा पर्व"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "दुःशासन द्रौपदी को बालों से घसीटकर | सभा में ले आया।",
+   "pause": 200,
+   "cue": "hit"
+  },
+  {
+   "scene": "s2",
+   "who": "draupadi",
+   "text": "क्या इस धर्म सभा में | ज्ञानी पुरुषों का धर्म मर चुका है?",
+   "pause": 300,
+   "focus": "draupadi",
+   "expr": {
+    "draupadi": "sad"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "duryodhana",
+   "text": "दुःशासन! | इसके वस्त्र छीन लो!",
+   "pause": 250,
+   "focus": "duryodhana"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "दुःशासन ने साड़ी खींचना शुरू किया। | द्रौपदी बेबस हो गई।",
+   "pause": 250,
+   "cue": "riser"
+  },
+  {
+   "scene": "s2",
+   "who": "draupadi",
+   "text": "हे द्वारकाधीश! हे गोविंद! | मेरी रक्षा करो!",
+   "pause": 350,
+   "focus": "draupadi",
+   "pose": {
+    "draupadi": "arms_up"
+   },
+   "cue": "swell"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "द्रौपदी ने दोनों हाथ उठाए, | और प्रभु श्रीकृष्ण ने पुकार सुन ली।",
+   "pause": 250
+  },
+  {
+   "scene": "s3",
+   "who": "krishna",
+   "text": "जो सच्चे मन से पुकारता है, | उसकी रक्षा स्वयं श्रीहरि करते हैं।",
+   "pause": 300,
+   "focus": "krishna",
+   "punch": true,
+   "prop": "chakra"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "अनंत वस्त्र प्रकट हुए! | साड़ी का कभी अंत ही नहीं हुआ।",
+   "pause": 250,
+   "punch": true,
+   "cue": "sting"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "दुःशासन थककर बेहोश होने लगा, | पर वस्त्र समाप्त न हुए!",
+   "pause": 200,
+   "expr": {
+    "dushasana": "weary"
+   }
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "जहाँ मनुष्य का अहंकार हारता है, | वहीं से प्रभु की कृपा शुरू होती है।",
+   "pause": 300,
+   "focus": "draupadi"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जब भरी सभा में धर्म का पतन होने लगा, तब द्रौपदी की अनन्य भक्ति ने रचा इतिहास! 👑✨\n\nमहाभारत के सभा पर्व में द्यूत क्रीडा के पश्चात् द्रौपदी के चीरहरण की घटना हमें सिखाती है कि पूर्ण समर्पण ही प्रभु कृपा का द्वार खोलता है।\n\n\"जहाँ मनुष्य का अहंकार हारता है, वहीं से प्रभु की कृपा शुरू होती है।\"\n\nक्या सभा में उपस्थित भीष्म और द्रोण का मौन रहना उचित था? कमेंट्स में अपनी राय दें! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #krishna #draupadi #hindumythology #sanatandharma #kahani #storytime #reelsindia #geeta #spiritual #mythology #sanatan #sabhaparva #shrikrishna",
+ "id": "draupadi-cheerharan",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
