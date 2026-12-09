@@ -1,14 +1,18 @@
-"""Procedural, copyright-free Indian devotional/suspense score synced to the narration.
+"""Score + sound effects synced to the narration.
 Usage: python music.py stories/<id>
-Reads timings.json + audio/narration.wav, writes audio/music.wav and audio/mix.wav (voice + ducked music).
+Reads timings.json + audio/narration.wav, writes audio/music.wav, audio/mix.wav (voice + ducked music) and audio/music_credits.json.
+MUSIC_VERSION (env, GitHub repo variable): "v2" (default) = real recorded tracks from music_tracks/ chosen by scene mood (see VERSIONS.md);
+"v1" = the original procedural score synthesised in code. The sound effects (booms, hits, risers, whooshes, wind, fire) are the same in both.
 """
-import json, sys, wave
+import hashlib, json, os, subprocess, sys, wave
 from pathlib import Path
 import numpy as np
 from scipy.signal import fftconvolve
 
 SR = 44100
 rng = np.random.default_rng(7)
+ROOT = Path(__file__).parent
+MUSIC_VERSION = (os.environ.get("MUSIC_VERSION") or "v2").strip().lower()
 
 
 def read_wav(p):
@@ -437,6 +441,64 @@ def score(segs, total, n):
     return bus
 
 
+# ================= v2: real recorded tracks (music_tracks/tracks.json) =================
+SCENE_MOOD = {"hook": "epic", "rewind": None, "yajna": "calm", "ask": "calm", "anger": "anger", "journey": "mystery", "wait": "tense",
+              "yama": "epic", "question": "tense", "tempt": "mystery", "refuse": "tense", "atman": "divine", "moral": "triumph", "cta": "triumph"}
+
+
+def mood_of(scene):
+    return SCENE_MOOD[scene] if scene in SCENE_MOOD else SCENE_MUSIC.get(scene, "calm")
+
+
+def decode(path):
+    """any audio file -> stereo float64 at SR (ffmpeg from imageio-ffmpeg, already a dependency)"""
+    import imageio_ffmpeg
+    r = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-i", str(path), "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True)
+    return np.frombuffer(r.stdout, np.float32).reshape(-1, 2).astype(np.float64)
+
+
+def real_score(segs, total, n, story_id, xfade=1.0, min_block=4.5, level=-20.0):
+    """Lay real tracks on the timeline: one track per mood (picked by story id, so each story gets its own mix of the pool),
+    a scene shorter than min_block seconds keeps the previous track, a track that comes back continues where it stopped,
+    1 s crossfades between tracks, every track brought to the same level. Returns (L, R, titles used)."""
+    T = json.loads((ROOT / "music_tracks" / "tracks.json").read_text(encoding="utf-8"))
+    by_mood = {}
+    for slug, m in T.items():
+        for md in m["moods"]: by_mood.setdefault(md, []).append(slug)
+    h = int(hashlib.md5(story_id.encode()).hexdigest(), 16)
+    pick = lambda md: (by_mood.get(md) or by_mood["calm"])[h % len(by_mood.get(md) or by_mood["calm"])] if md else None
+    blocks = []
+    for sg in segs:
+        slug = pick(mood_of(sg["scene"]))
+        if blocks and (blocks[-1]["slug"] == slug or (sg["end"] - sg["start"] < min_block and blocks[-1]["slug"] and slug)):
+            blocks[-1]["end"] = sg["end"]
+        else:
+            blocks.append({"slug": slug, "start": sg["start"], "end": sg["end"]})
+    L, R = np.zeros(n), np.zeros(n)
+    cache, cursor, used = {}, {}, []
+    for i, b in enumerate(blocks):
+        s = b["slug"]
+        if not s: continue                      # e.g. the "rewind" scene: no music, like v1
+        m = T[s]
+        if s not in cache: cache[s] = decode(ROOT / m["file"])
+        y = cache[s]
+        a0 = max(0.0, b["start"] - (xfade / 2 if i else 0)); a1 = min(total, b["end"] + (xfade / 2 if i + 1 < len(blocks) else 0))
+        need = int((a1 - a0) * SR); st = int(m.get("start", 0) * SR); off = int(cursor.get(s, m.get("start", 0)) * SR)
+        seg = y[off:off + need]
+        while len(seg) < need: seg = np.concatenate([seg, y[st:]])[:need]    # loop from its start point if the story outlasts the track
+        cursor[s] = (off + need) / SR
+        seg = seg * 10 ** ((level - m.get("level_db", level)) / 20)
+        f, f0 = int(xfade * SR), int(0.05 * SR)
+        if i and blocks[i - 1]["slug"]: seg[:f] *= np.linspace(0, 1, f)[:, None]
+        else: seg[:f0] *= np.linspace(0, 1, f0)[:, None]
+        if i + 1 < len(blocks): seg[-f:] *= np.linspace(1, 0, f)[:, None]
+        i0 = int(a0 * SR); k = min(len(seg), n - i0)
+        L[i0:i0 + k] += seg[:k, 0]; R[i0:i0 + k] += seg[:k, 1]
+        if m["title"] not in used: used.append(m["title"])
+        print(f"  music {b['start']:5.1f}-{b['end']:5.1f}s  {m['title']}", flush=True)
+    return L, R, used
+
+
 def segments(lines, total):
     segs = []
     for l in lines:
@@ -481,14 +543,21 @@ def main(story: Path):
     scn = script.get("scenes", {})
     SCENE_MUSIC.clear(); SCENE_MUSIC.update({k: v.get("music", "calm") for k, v in scn.items()})
     by = lambda pred: [s["scene"] for s in segs if pred(s["scene"], scn.get(s["scene"], {}))]
-    bus = score(segs, total, n)
-    # Indian colour + low drone under everything
-    tp = tanpura_bed(total)[:n] * gate_spans(n, span(by(lambda k, v: arr_for(k).get("tanpura"))), 1.0)
-    dr = drone(total)[:n]
-    bus.L += tp * 0.8 + dr * 0.7; bus.R += tp * 0.6 + dr * 0.7
+    v2 = MUSIC_VERSION != "v1"
+    credits = []
+    print("music version:", "v2 (real tracks)" if v2 else "v1 (synthesised score)", flush=True)
+    if v2:
+        mL, mR, credits = real_score(segs, total, n, story.name)
+    else:
+        bus = score(segs, total, n)
+        # Indian colour + low drone under everything
+        tp = tanpura_bed(total)[:n] * gate_spans(n, span(by(lambda k, v: arr_for(k).get("tanpura"))), 1.0)
+        dr = drone(total)[:n]
+        bus.L += tp * 0.8 + dr * 0.7; bus.R += tp * 0.6 + dr * 0.7
     # cues (mono, centre)
     m = np.zeros(n)
     for l in lines:
+        if v2: break   # v1's synthesised heartbeat drum under tense scenes; the real tracks carry the tension in v2
         if l["scene"] in ("journey", "wait", "question") or SCENE_MUSIC.get(l["scene"]) in ("tense", "mystery"):
             t = l["start"]
             while t < l["end"] + 0.3:
@@ -506,7 +575,10 @@ def main(story: Path):
             if k + 1 < len(lines): silences.append((l["end"] + 0.05, lines[k + 1]["start"] + 0.05))
     bell(lines[-1]["start"], m, 880, 0.2)
     bell(span(["atman"])[0][0] if span(["atman"]) else 0, m, 587.3, 0.18)
-    L, R = stereo_reverb(bus.L + m, bus.R + m)
+    if v2:   # real recordings already have their own room: only the effects go through the reverb
+        rL, rR = stereo_reverb(m, m); L, R = mL + rL, mR + rR
+    else:
+        L, R = stereo_reverb(bus.L + m, bus.R + m)
     for s_, e_ in silences:   # suspense: everything drops out before the big question
         i0, i1 = int(s_ * SR), int(e_ * SR); f = int(0.06 * SR)
         for ch in (L, R):
@@ -518,7 +590,8 @@ def main(story: Path):
     peak = max(np.abs(L).max(), np.abs(R).max()) + 1e-9
     for ch in (L, R):
         ch[:fi] *= np.linspace(0, 1, fi); ch[-fo:] *= np.linspace(1, 0, fo)
-    L, R = (np.tanh(ch / peak * 2.6) / np.tanh(2.6) for ch in (L, R))   # glue / soft-limit
+    drive = 1.2 if v2 else 2.6   # glue / soft-limit (gentle on real recordings, which are already mastered)
+    L, R = (np.tanh(ch / peak * drive) / np.tanh(drive) for ch in (L, R))
     fx = np.zeros(n)
     for s_ in segs[1:]: whoosh(s_["start"] + 0.1, fx)
     for l in lines:
@@ -534,13 +607,15 @@ def main(story: Path):
     v = np.pad(voice, (0, n - len(voice)))[:n]
     env = movavg(np.abs(v), int(0.05 * SR))
     env = movavg((env > 0.02).astype(float), int(0.25 * SR))
-    g = 0.5 - 0.31 * np.clip(env, 0, 1)
+    g = (0.55 - 0.43 * np.clip(env, 0, 1)) if v2 else (0.5 - 0.31 * np.clip(env, 0, 1))   # real music is denser: duck it ~12.5 dB under the voice (v1: ~8 dB)
     vv = v / (np.abs(v).max() + 1e-9) * 0.9
     mixL, mixR = vv + L * g, vv + R * g
     pk = max(np.abs(mixL).max(), np.abs(mixR).max())
     mixL /= max(1.0, pk / 0.97); mixR /= max(1.0, pk / 0.97)
     write_wav(story / "audio" / "music.wav", np.stack([L, R], 1) * 0.8)
     write_wav(story / "audio" / "mix.wav", np.stack([mixL, mixR], 1))
+    # titles of the CC BY tracks used: make_reel.py adds the required credit line to the caption
+    (story / "audio" / "music_credits.json").write_text(json.dumps(credits, ensure_ascii=False), encoding="utf-8")
     print(f"music + mix written: {n / SR:.1f}s")
 
 

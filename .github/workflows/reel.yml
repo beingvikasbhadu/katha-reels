@@ -19,6 +19,7 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       IG_HANDLE: ${{ vars.IG_HANDLE }}
       SERIES_NAME: ${{ vars.SERIES_NAME }}
+      MUSIC_VERSION: ${{ vars.MUSIC_VERSION }}   # v2 (default, real tracks) or v1 (original synthesised score) - see VERSIONS.md
       RENDER_WORKERS: "4"
       PYTHONIOENCODING: utf-8
     steps:

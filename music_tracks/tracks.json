@@ -1,0 +1,213 @@
+{
+ "dhaka": {
+  "title": "Dhaka",
+  "moods": [
+   "calm"
+  ],
+  "file": "music_tracks/dhaka.mp3",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File%3ADhaka_%28ISRC_USUAN1400003%29.mp3",
+  "start": 9.0,
+  "length": 248.2,
+  "level_db": -26.0
+ },
+ "teller_of_the_tales": {
+  "title": "Teller of the Tales",
+  "moods": [
+   "calm"
+  ],
+  "file": "music_tracks/teller_of_the_tales.mp3",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File%3ATeller_of_the_Tales_%28ISRC_USUAN1400020%29.mp3",
+  "start": 0.0,
+  "length": 212.3,
+  "level_db": -26.9
+ },
+ "eastern_thought": {
+  "title": "Eastern Thought",
+  "moods": [
+   "mystery"
+  ],
+  "file": "music_tracks/eastern_thought.mp3",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File%3AEastern_Thought_%28ISRC_USUAN1100682%29.mp3",
+  "start": 17.0,
+  "length": 261.8,
+  "level_db": -25.0
+ },
+ "temple_of_the_manes": {
+  "title": "Temple of the Manes",
+  "moods": [
+   "mystery"
+  ],
+  "file": "music_tracks/temple_of_the_manes.mp3",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File%3ATemple_of_the_Manes_%28ISRC_USUAN1100053%29.mp3",
+  "start": 6.0,
+  "length": 155.6,
+  "level_db": -21.9
+ },
+ "interloper": {
+  "title": "Interloper",
+  "moods": [
+   "tense"
+  ],
+  "file": "music_tracks/interloper.mp3",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File%3AInterloper_%28ISRC_USUAN1100401%29.mp3",
+  "start": 2.0,
+  "length": 262.6,
+  "level_db": -23.7
+ },
+ "himalayan_atmosphere": {
+  "title": "Himalayan Atmosphere",
+  "moods": [
+   "tense"
+  ],
+  "file": "music_tracks/himalayan_atmosphere.mp3",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File%3AHimalayan_Atmosphere_%28ISRC_USUAN1100204%29.mp3",
+  "start": 3.0,
+  "length": 229.5,
+  "level_db": -34.1
+ },
+ "indore": {
+  "title": "Indore",
+  "moods": [
+   "epic",
+   "anger"
+  ],
+  "file": "music_tracks/indore.mp3",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File%3AIndore_%28ISRC_USUAN1600041%29.mp3",
+  "start": 0.0,
+  "length": 225.2,
+  "level_db": -15.8
+ },
+ "clash_defiant": {
+  "title": "Clash Defiant",
+  "moods": [
+   "battle"
+  ],
+  "file": "music_tracks/clash_defiant.mp3",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File%3AClash_Defiant_%28ISRC_USUAN1600003%29.mp3",
+  "start": 0.0,
+  "length": 375.5,
+  "level_db": -13.6
+ },
+ "five_armies": {
+  "title": "Five Armies",
+  "moods": [
+   "battle"
+  ],
+  "file": "music_tracks/five_armies.mp3",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File%3AFive_Armies_%28ISRC_USUAN1100875%29.mp3",
+  "start": 14.0,
+  "length": 155.8,
+  "level_db": -16.3
+ },
+ "healing": {
+  "title": "Healing",
+  "moods": [
+   "divine"
+  ],
+  "file": "music_tracks/healing.mp3",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 3.0 us",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File%3AHealing_%28Kevin_MacLeod%29_%28ISRC_USUAN1200048%29.oga",
+  "start": 5.0,
+  "length": 240.0,
+  "level_db": -24.7
+ },
+ "heroic_age": {
+  "title": "Heroic Age",
+  "moods": [
+   "triumph"
+  ],
+  "file": "music_tracks/heroic_age.mp3",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File%3AHeroic_Age_%28ISRC_USUAN1100848%29.mp3",
+  "start": 4.0,
+  "length": 97.4,
+  "level_db": -18.3
+ },
+ "lamentation": {
+  "title": "Lamentation",
+  "moods": [
+   "sad"
+  ],
+  "file": "music_tracks/lamentation.mp3",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File%3ALamentation_%28ISRC_USUAN1100607%29.mp3",
+  "start": 0.0,
+  "length": 197.6,
+  "level_db": -26.0
+ },
+ "for_the_fallen": {
+  "title": "For the Fallen",
+  "moods": [
+   "sad"
+  ],
+  "file": "music_tracks/for_the_fallen.mp3",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File%3AFor_the_Fallen_%28ISRC_USUAN1100704%29.mp3",
+  "start": 4.0,
+  "length": 95.1,
+  "level_db": -21.2
+ },
+ "jalandhar": {
+  "title": "Jalandhar",
+  "moods": [
+   "playful"
+  ],
+  "file": "music_tracks/jalandhar.mp3",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File%3AJalandhar_%28ISRC_USUAN1400018%29.mp3",
+  "start": 0.0,
+  "length": 248.9,
+  "level_db": -16.3
+ },
+ "vadodora": {
+  "title": "Vadodora",
+  "moods": [
+   "playful"
+  ],
+  "file": "music_tracks/vadodora.mp3",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File%3AVadodora_%28ISRC_USUAN1400049%29.mp3",
+  "start": 2.0,
+  "length": 222.7,
+  "level_db": -14.1
+ }
+}

@@ -25,3 +25,4 @@ style_storybook.py
 stories/*/timings*.json
 stories/*/script_v*.json
 stories/*/scenes.json
+!music_tracks/*.mp3

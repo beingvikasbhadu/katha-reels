@@ -16,6 +16,20 @@ def run(*args):
     subprocess.run([PY, *map(str, args)], check=True, cwd=ROOT, env={**os.environ, "PYTHONIOENCODING": "utf-8"})
 
 
+def with_music_credit(caption, d):
+    """v2 music is CC BY 3.0: the credit must travel with the post (Instagram, Facebook, YouTube all use this caption).
+    It goes before the hashtags so the 2150-character cut in post_reel.py can never remove it."""
+    f = d / "audio" / "music_credits.json"
+    used = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+    if not used: return caption
+    credit = "🎵 Music: " + ", ".join(f'"{t}"' for t in used) + " by Kevin MacLeod (incompetech.com), licensed under CC BY 3.0 (creativecommons.org/licenses/by/3.0)"
+    lines = caption.rstrip().split("\n")
+    k = len(lines)
+    while k > 0 and (lines[k - 1].strip().startswith("#") or not lines[k - 1].strip()): k -= 1   # trailing hashtag block
+    if k == len(lines): return caption.rstrip() + "\n\n" + credit
+    return "\n".join(lines[:k]).rstrip() + "\n\n" + credit + "\n\n" + "\n".join(lines[k:]).strip()
+
+
 def main(story_id=None):
     t0 = time.time()
     story = story_writer.pick(story_id)
@@ -31,7 +45,7 @@ def main(story_id=None):
                     "-b:v", "6M", "-maxrate", "8M", "-bufsize", "12M", "-g", "60", "-keyint_min", "60", "-sc_threshold", "0", "-r", "30", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(post)], check=True)
     sc = json.loads((d / "script.json").read_text(encoding="utf-8"))
-    (d / "post.json").write_text(json.dumps({"id": story["id"], "title": sc.get("title"), "caption": sc.get("caption", ""), "video": str(post.relative_to(ROOT)).replace("\\", "/")},
+    (d / "post.json").write_text(json.dumps({"id": story["id"], "title": sc.get("title"), "caption": with_music_credit(sc.get("caption", ""), d), "video": str(post.relative_to(ROOT)).replace("\\", "/")},
                                             ensure_ascii=False, indent=1), encoding="utf-8")
     used = json.loads((ROOT / "used.json").read_text(encoding="utf-8")) if (ROOT / "used.json").exists() else {"used": []}
     if story["id"] not in used["used"]: used["used"].append(story["id"])

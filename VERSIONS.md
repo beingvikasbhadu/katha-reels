@@ -27,6 +27,19 @@ Every version is saved in git as a **tag** (a permanent bookmark of the exact co
 
 ---
 
-## v2 — real music (in progress)
+## v2 — real music (live from 9 Dec 2026, starting with the 21:00 reel)
 
-*Filled in when v2 goes live.* Planned change: only the music. The synthesised score is replaced by real, human-composed recorded tracks chosen per scene mood, and the music credit is added to every post automatically. Voice, picture, schedule and posting stay exactly as in v1.
+**Saved as:** git tag `v2`. **Only the music changed** — story, voice, picture, captions, schedule and posting are exactly as in v1.
+
+| Part | What changed |
+|---|---|
+| **Music** | The synthesised score is replaced by **15 real, human-composed recordings** by Kevin MacLeod (incompetech.com, CC BY 3.0), in `music_tracks/`. Each scene's mood picks a track: calm → *Dhaka* / *Teller of the Tales*, mystery → *Eastern Thought* / *Temple of the Manes*, tense → *Interloper* / *Himalayan Atmosphere*, epic & anger → *Indore*, battle → *Clash Defiant* / *Five Armies*, divine → *Healing*, triumph → *Heroic Age*, sad → *Lamentation* / *For the Fallen*, playful → *Jalandhar* / *Vadodora*. Tracks crossfade between scenes and are ducked a bit more under the voice than v1, so the narration stays clear. |
+| **Sound effects** | Same as v1 (booms, hits, risers, whooshes, wind, fire), except v1's synthesised heartbeat drum under tense scenes, which the real tracks replace. |
+| **Caption** | Every post now carries the credit the licence requires, just before the hashtags: *🎵 Music: "…" by Kevin MacLeod (incompetech.com), licensed under CC BY 3.0*. It goes to Instagram, Facebook and YouTube. |
+
+### Switch between v1 and v2 music
+GitHub → repo **katha-reels** → Settings → Secrets and variables → Actions → **Variables** → `MUSIC_VERSION`:
+- `v1` → the next reels use the original synthesised music (and no credit line).
+- `v2` or no variable → real music (default).
+
+No code change is needed; the setting applies from the next reel.
