@@ -28,8 +28,11 @@ L.forEach((l, i) => { for (const [id, patch] of Object.entries(l.set || {})) { i
   buildCharacter(pid, { ...R.cast[prev] || R.cast[id], ...patch }); R.cast[pid] = { ...(R.cast[prev] || R.cast[id]), ...patch }; LOOK[id].push([l.t0 + .2, pid]); } });
 const lookAt = (id, t) => { let p = id; for (const [t0, pid] of LOOK[id]) if (t >= t0) p = pid; return p; };
 buildSets(); const SV = buildStageV();
-const TITLE = plaque(980, 300, [{ text: R.title || '', font: '400 130px "Rozha One"', y: -14 }, { text: R.series || 'अनसुनी कथाएँ', font: '400 44px "Tiro Devanagari Hindi"', y: 100 }]);
-const CARDS = {}; for (const l of L) if (l.card && !CARDS[l.card]) CARDS[l.card] = plaque(Math.min(1000, 140 + 64 * [...l.card].length), 190, [{ text: l.card, font: '400 92px "Rozha One"', y: 4 }]);
+// plaques are sized to their text: measure it, shrink the font if a title is very long, then add the carved border
+const fit = (text, px, maxW) => { const g = canvas(4, 4)[1]; g.font = `400 ${px}px "Rozha One"`; let w = g.measureText(text).width; if (w > maxW) { px = Math.floor(px * maxW / w); w = maxW; } return [px, w]; };
+const [tPx, tW] = fit(R.title || '', 130, 1300);
+const TITLE = plaque(Math.max(760, tW + 170), 300, [{ text: R.title || '', font: `400 ${tPx}px "Rozha One"`, y: -14 }, { text: R.series || 'अनसुनी कथाएँ', font: '400 44px "Tiro Devanagari Hindi"', y: 100 }]);
+const CARDS = {}; for (const l of L) if (l.card && !CARDS[l.card]) { const [px, w] = fit(l.card, 92, 1200); CARDS[l.card] = plaque(Math.max(420, w + 150), 190, [{ text: l.card, font: `400 ${px}px "Rozha One"`, y: 4 }]); }
 
 // ================= helpers =================
 const fl = (t, k) => 1 + .06 * (vnoise(t * 7 + k * 13) - .5) * 2 + .03 * Math.sin(t * 23 + k);
@@ -365,7 +368,7 @@ function drawScreen(t, Cm) {
     const m = setLife(blocks[pk], t); if (m) drawSet(tr, Cm, blocks[pk].sc, m, t);
   }
   // title plaque after the hook line, cards on their lines
-  const tt0 = L[0].t1 - .1; if (t >= tt0 && t < tt0 + 3.2) { const m = t < tt0 + 2.5 ? pressOn(t, tt0) : liftOff(t, tt0 + 2.5); if (!m.gone) { const cm = camRaw(t); place(tr, Cm, TITLE, cm[0], cm[1] - 560 / cm[2] + 60, { s: Math.min(.62, 900 / (1040 * cm[2])) * m.s, alpha: m.alpha, blur: m.blur }); } }
+  const tt0 = L[0].t1 - .1; if (t >= tt0 && t < tt0 + 3.2) { const m = t < tt0 + 2.5 ? pressOn(t, tt0) : liftOff(t, tt0 + 2.5); if (!m.gone) { const cm = camRaw(t); place(tr, Cm, TITLE, cm[0], cm[1] - 560 / cm[2] + 60, { s: Math.min(.62, 900 / (TITLE.w * cm[2])) * m.s, alpha: m.alpha, blur: m.blur }); } }
   for (const c of CARDQ) if (t >= c.t0 && t < c.t1 + .6) { const m = t < c.t1 ? pressOn(t, c.t0) : liftOff(t, c.t1); if (!m.gone) { const cm = camRaw(t), cw = CARDS[c.text].w; place(tr, Cm, CARDS[c.text], cm[0], cm[1] - 470 / cm[2], { s: Math.min(.7 / (cm[2] / 1.4), 880 / (cw * cm[2])) * m.s, alpha: m.alpha, blur: m.blur }); } }
   // hanging pieces, lowered on strings
   for (const h of HANG) if (t >= h.t0 && t < h.t1 + .7) {
