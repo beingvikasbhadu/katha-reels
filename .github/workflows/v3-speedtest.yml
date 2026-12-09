@@ -1,0 +1,27 @@
+name: v3-speedtest
+run-name: "v3 shadow-puppet render speed test (${{ inputs.seconds }} s, ${{ inputs.workers }} workers)"
+on:   # by hand only: measures how fast GitHub's machines (no GPU) render the v3 shadow-puppet reel. Never posts anything.
+  workflow_dispatch:
+    inputs:
+      seconds: {description: "seconds of the Nachiketa prototype to render", required: false, default: "10"}
+      workers: {description: "parallel browsers", required: false, default: "4"}
+permissions:
+  contents: read
+jobs:
+  speed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: "20"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install imageio-ffmpeg && echo "FFMPEG=$(python -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')" >> $GITHUB_ENV
+      - run: cd shadow_v3 && npm install --no-audit --no-fund && node node_modules/playwright-core/cli.js install --with-deps chromium-headless-shell
+      - run: nproc && free -g
+      - name: render
+        env: {V3_ANGLE: swiftshader}
+        run: cd shadow_v3 && node render.mjs --page index.html --out out/speed.mp4 --from 40 --to $((40 + ${{ inputs.seconds }})) --workers ${{ inputs.workers }}
+      - uses: actions/upload-artifact@v4
+        with: {name: v3-speedtest, path: shadow_v3/out/speed.mp4, retention-days: 3}

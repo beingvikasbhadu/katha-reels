@@ -1,7 +1,7 @@
 // Carved scenery for "Nachiketa": ground strips, the sacrificial altar and its fire (swapped at 12 fps), Yama's gate, sun and moon, the three temptations,
 // the lacquer stage frame, audience heads, the title plaque with cut-out Devanagari, and the storyteller's subtitle placard.
 import { piece, drawPiece, fill, cut, cutLine, ink, within, smooth, poly, cloud, beads, beadLine, plum, lattice, coin, meander, flameTongue, cutTaper, scalesOpen, DYE } from './carve.js';
-import { mulberry } from '/core/lib.js';
+import { mulberry } from './lib.js';
 import { GROUND } from './story.js';
 
 const GB = 985;

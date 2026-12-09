@@ -1,7 +1,7 @@
 // Katha reel — shadow-puppet prototype (vertical 1080×1920, 30 fps). Same story, voice and music as the posted Nachiketa reel.
 import { makeGL } from './gl.js';
 import { canvas } from './carve.js';
-import { clamp, lerp, seg, ss, eio, eo, ei, back, vnoise } from '/core/lib.js';
+import { clamp, lerp, seg, ss, eio, eo, ei, back, vnoise } from './lib.js';
 import { buildPuppets, drawFigure, drawCow, drawRods, BOY_STAND, BOY_KNEEL, ADULT_STAND, COW_Y } from './puppets.js';
 import { buildScenery, place, groundY } from './scenery.js';
 import { buildStageV, drawFrameV, drawAudienceV, drawCaps, CLOTH } from './stage_v.js';

@@ -1,0 +1,7 @@
+{
+  "name": "katha-shadow-v3",
+  "private": true,
+  "type": "module",
+  "description": "Shadow-puppet reel renderer for katha-reels (v3)",
+  "dependencies": { "playwright-core": "1.63.0" }
+}
