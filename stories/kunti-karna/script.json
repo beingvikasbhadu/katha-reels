@@ -1,0 +1,309 @@
+{
+ "title": "कुंती और कर्ण का वचन",
+ "source": "महाभारत, उद्योग पर्व",
+ "keywords": [
+  "कर्ण",
+  "कुंती",
+  "महाभारत",
+  "सूर्यपुत्र",
+  "वचन",
+  "दानवीर",
+  "गंगा",
+  "पांडव"
+ ],
+ "cast": {
+  "karna": {
+   "preset": "karna",
+   "name": "कर्ण"
+  },
+  "kunti": {
+   "preset": "kunti",
+   "name": "माता कुंती"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "river",
+   "tod": "sunset",
+   "music": "epic",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "karna",
+     "at": "center",
+     "size": "close",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "river",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [],
+   "chars": [
+    {
+     "id": "karna",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "kunti",
+     "at": "right",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false,
+     "enter": "right"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "river",
+   "tod": "sunset",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "karna",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "kunti",
+     "at": "right",
+     "size": "medium",
+     "pose": "askL",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "river",
+   "tod": "sunset",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "karna",
+     "at": "left",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "kunti",
+     "at": "right",
+     "size": "medium",
+     "pose": "heart",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "एक माँ ने अपने ही बेटे से | बाकी बेटों की जान की भीख माँगी!",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "karna"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "युद्ध से पहले | कुंती गंगा तट पर | कर्ण के पास पहुँचीं।",
+   "pause": 200,
+   "punch": false,
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "kunti",
+   "text": "रोते हुए उन्होंने कहा, | 'कर्ण! तुम सूतपुत्र नहीं, | मेरे ज्येष्ठ पुत्र हो!'",
+   "pause": 300,
+   "cue": "sting",
+   "punch": true,
+   "pose": {
+    "kunti": "askL"
+   },
+   "expr": {
+    "karna": "surprised"
+   },
+   "focus": "kunti"
+  },
+  {
+   "scene": "s2",
+   "who": "kunti",
+   "text": "'दुर्योधन को छोड़ पांडवों में आओ, | सारा हस्तिनापुर तुम्हारा होगा!'",
+   "pause": 250,
+   "punch": false,
+   "pose": {
+    "kunti": "offer"
+   },
+   "expr": {
+    "kunti": "sad"
+   },
+   "focus": "kunti"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "कर्ण की आँखें भर आईं, | पर उनका संकल्प नहीं डोला।",
+   "pause": 200,
+   "punch": false,
+   "pose": {
+    "karna": "heart"
+   },
+   "expr": {
+    "karna": "sad"
+   },
+   "focus": "karna"
+  },
+  {
+   "scene": "s3",
+   "who": "karna",
+   "text": "'माता! जब पूरी दुनिया मुझे दुत्कारती थी, | तब सिर्फ़ दुर्योधन ने सहारा दिया।'",
+   "pause": 300,
+   "punch": false,
+   "pose": {
+    "karna": "stop"
+   },
+   "expr": {
+    "karna": "stern"
+   },
+   "focus": "karna"
+  },
+  {
+   "scene": "s3",
+   "who": "karna",
+   "text": "'आज युद्ध के समय | मैं अपने मित्र को | धोखा नहीं दे सकता!'",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "karna": "stop"
+   },
+   "expr": {
+    "karna": "stern"
+   },
+   "focus": "karna"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "फिर भी दानवीर कर्ण ने | माँ की झोली खाली नहीं रहने दी।",
+   "pause": 250,
+   "cue": "swell",
+   "punch": false,
+   "pose": {
+    "karna": "offer"
+   },
+   "expr": {
+    "karna": "serene"
+   },
+   "focus": "karna"
+  },
+  {
+   "scene": "s4",
+   "who": "karna",
+   "text": "'माता! मैं आपको वचन देता हूँ— | अर्जुन के सिवा | किसी पांडव पर वार नहीं करूँगा!'",
+   "pause": 350,
+   "cue": "riser",
+   "punch": true,
+   "pose": {
+    "karna": "bless"
+   },
+   "expr": {
+    "karna": "serene"
+   },
+   "focus": "karna"
+  },
+  {
+   "scene": "s4",
+   "who": "karna",
+   "text": "'अर्जुन मरे या मैं... | आपके पाँच पुत्र | सदा जीवित रहेंगे!'",
+   "pause": 350,
+   "cue": "boom",
+   "punch": true,
+   "pose": {
+    "karna": "bless"
+   },
+   "expr": {
+    "karna": "calm"
+   },
+   "focus": "karna"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "यह सुनकर कुंती काँप उठीं | और मौन रह गईं।",
+   "pause": 200,
+   "punch": false,
+   "pose": {
+    "kunti": "weep"
+   },
+   "expr": {
+    "kunti": "weary"
+   },
+   "focus": "kunti"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "कर्ण ने मित्रता भी निभाई | और दानवीरता का वचन भी अमर कर दिया।",
+   "pause": 300,
+   "cue": "swell",
+   "punch": false,
+   "expr": {
+    "karna": "serene"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "महाभारत का सबसे बड़ा धर्म-संकट! 🏹\n\nकुरुक्षेत्र युद्ध से पूर्व जब माता कुंती ने गंगा तट पर कर्ण को उसके जन्म का सत्य बताया, तब कर्ण ने मित्र-धर्म और मातृ-प्रेम के बीच एक अमर निर्णय लिया। उन्होंने वचन दिया कि कुंती के पाँच पुत्र सदा जीवित रहेंगे।\n\nक्या कर्ण का दुर्योधन के साथ खड़े रहना सही था या गलत? अपने विचार कमेंट्स में ज़रूर बताएं! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #karna #kunti #arjun #sanatandharma #hindumythology #kahani #storytime #reelsindia #radheya #duryodhan #viralreels",
+ "id": "kunti-karna",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
