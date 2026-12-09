@@ -73,7 +73,7 @@ export function drawAudienceV(g, a = 1, t = 0, W = 1080, H = 1920) {
 
 // Captions: one short chunk at a time at the top, each word lights up as it is spoken (keywords in gold). A small seal names the speaker.
 const WHO = { boy: 'नचिकेता', father: 'पिता', yama: 'यमराज' };
-export function drawCaps(g, caps, t, W = 1080) {
+export function drawCaps(g, caps, t, W = 1080, names = WHO) {
   const c = caps.find(c => t >= c.t0 - .05 && t < c.t1); if (!c) return null;
   const a = Math.min(1, (t - c.t0 + .05) / .12, (c.t1 - t) / .15);
   const F = '400 70px "Tiro Devanagari Hindi"', y = 300;
@@ -84,9 +84,9 @@ export function drawCaps(g, caps, t, W = 1080) {
   const gr = g.createLinearGradient(0, y - h / 2, 0, y + h / 2); gr.addColorStop(0, 'rgba(46,22,14,.9)'); gr.addColorStop(1, 'rgba(22,10,7,.9)');
   g.fillStyle = gr; rr(g, bx, y - h / 2, bw, h, 10); g.fill(); g.shadowColor = 'transparent';
   g.strokeStyle = 'rgba(168,129,63,.85)'; g.lineWidth = 2; rr(g, bx + 7, y - h / 2 + 7, bw - 14, h - 14, 6); g.stroke();
-  if (WHO[c.who]) {   // speaker seal above the bar
-    g.font = '400 34px "Rozha One"'; const sw = g.measureText(WHO[c.who]).width + 30, sx = W / 2 - sw / 2, sy = y - h / 2 - 50;
-    g.fillStyle = '#b3261b'; rr(g, sx, sy, sw, 46, 6); g.fill(); g.fillStyle = '#f6dcc0'; g.textAlign = 'center'; g.fillText(WHO[c.who], W / 2, sy + 25); g.textAlign = 'left'; g.font = F;
+  if (names[c.who]) {   // speaker seal above the bar
+    g.font = '400 34px "Rozha One"'; const sw = g.measureText(names[c.who]).width + 30, sx = W / 2 - sw / 2, sy = y - h / 2 - 50;
+    g.fillStyle = '#b3261b'; rr(g, sx, sy, sw, 46, 6); g.fill(); g.fillStyle = '#f6dcc0'; g.textAlign = 'center'; g.fillText(names[c.who], W / 2, sy + 25); g.textAlign = 'left'; g.font = F;
   }
   let x = W / 2 - tw / 2;
   c.words.forEach((wd, i) => {

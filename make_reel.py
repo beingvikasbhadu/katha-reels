@@ -9,6 +9,8 @@ import common, story_writer
 
 ROOT = Path(__file__).parent
 PY = sys.executable
+# Picture format (see VERSIONS.md): v2 = the coded-puppet picture posted since launch (default); v3 = the shadow-puppet theatre (shadow_v3/auto).
+REEL_VERSION = (os.environ.get("REEL_VERSION") or "v2").strip().lower()
 
 
 def run(*args):
@@ -30,6 +32,20 @@ def with_music_credit(caption, d):
     return "\n".join(lines[:k]).rstrip() + "\n\n" + credit + "\n\n" + "\n".join(lines[k:]).strip()
 
 
+def render_v3(d):
+    """v3 shadow-puppet picture: staging director (Gemini, optional) → reel.json → headless-browser render with the narration + music mix."""
+    try: run("shadow_v3/auto/director.py", d)
+    except subprocess.CalledProcessError as e: print("director failed, staging from the script only:", e, flush=True)
+    run("shadow_v3/auto/plan.py", d)
+    out = d / "reel.mp4"
+    env = {**os.environ, "FFMPEG": os.environ.get("FFMPEG") or imageio_ffmpeg.get_ffmpeg_exe()}
+    cmd = ["node", "shadow_v3/render.mjs", "--page", "auto/index.html", "--data", str(d / "build" / "v3" / "reel.json"), "--audio", str(d / "audio" / "mix.wav"),
+           "--out", str(out), "--fps", "30", "--workers", os.environ.get("RENDER_WORKERS", "4")]
+    print(">>", " ".join(cmd), flush=True)
+    subprocess.run(cmd, check=True, cwd=ROOT, env=env)
+    return out
+
+
 def main(story_id=None):
     t0 = time.time()
     story = story_writer.pick(story_id)
@@ -38,7 +54,9 @@ def main(story_id=None):
         story_writer.write(story)
     run("tts_gemini.py", d)
     run("music.py", d)
-    out = common.render(d, "style_auto", "reel.mp4", workers=int(os.environ.get("RENDER_WORKERS", 4)))
+    print(f"picture format: {REEL_VERSION}", flush=True)
+    if REEL_VERSION == "v3": out = render_v3(d)
+    else: out = common.render(d, "style_auto", "reel.mp4", workers=int(os.environ.get("RENDER_WORKERS", 4)))
     post = d / "reel_post.mp4"
     # Instagram Reels spec: H.264 High, closed 2 s GOP, AAC 128k/48k stereo. The earlier 8M + copied 200k audio was rejected by IG processing.
     subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-v", "error", "-i", str(out), "-c:v", "libx264", "-preset", "medium", "-profile:v", "high", "-level", "4.1",

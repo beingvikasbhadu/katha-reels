@@ -1,26 +1,36 @@
-# Reel format v3 — shadow-puppet theatre (prototype)
+# Reel format v3 — shadow-puppet theatre
 
-The approved look for v3 (9 Dec 2026): the story is played as a **shadow-puppet show** — carved, coloured hide puppets on sticks, pressed
-against a white cloth lit by oil lamps from behind. Made entirely in code (puppets, lamps, camera), vertical 1080×1920, 30 fps.
+Every story is played as a **shadow-puppet show**: carved, coloured hide puppets on sticks, pressed against a white cloth lit by oil lamps
+from behind. Made entirely in code, vertical 1080×1920, 30 fps. The look was approved on the Nachiketa prototype (9 Dec 2026);
+`auto/` stages **any** story the writer produces. Which format posts is chosen in `VERSIONS.md` (repo variable `REEL_VERSION`).
 
-**Prototype video:** `stories/nachiketa/reel_shadow_v3.mp4` on the PC (not in git — videos are too big). It is the same Nachiketa reel that was
-posted, with the same Gemini Fenrir voice and v2 real music; only the picture is new.
+## How an automatic v3 reel is made (`make_reel.py` with `REEL_VERSION=v3`)
+1. `story_writer.py`, `tts_gemini.py`, `music.py` — exactly as in v2 (script.json, the Fenrir voice with every word's time, real music).
+2. `auto/director.py` — one Gemini call: what each puppet does on which spoken word, which pieces hang on strings → `stories/<id>/stage.json`.
+   If it fails, the reel is staged from the script alone.
+3. `auto/plan.py` — script + word timings + stage → `stories/<id>/build/v3/reel.json` (puppet specs, acts as times, caption chunks).
+4. `render.mjs` — opens `auto/index.html` in headless Chrome, renders every frame (4 browsers in parallel), muxes the narration + music mix → `reel.mp4`.
 
-## What's in this folder
+## Files
 | File | What it does |
 |---|---|
-| `main.js` | the reel: lamps, puppet acting, camera, timed to the narration's words |
-| `puppets.js`, `scenery.js`, `stage_v.js` | the carved puppets (Nachiketa, father, Yama, cows), sets (altar, Yama's gate, sun/moon, temptations), the vertical stage, captions, follow plaque |
-| `carve.js`, `gl.js` | hide-carving toolkit and the lamp/cloth compositor, from the Lemo-Opuscar library (MIT, see `LICENSE-engine-MIT.txt`) |
-| `tools/plan_reel.py` | reads the reel's `timings.json` (from `tts_gemini.py`) → `timing.js`: every beat placed on a spoken word, caption chunks |
-| `fonts/` | Tiro Devanagari Hindi (captions) and Rozha One (plaques), SIL Open Font License |
+| `auto/main.js` | the player: entrances and exits, positions, facing, gestures and acts on words, scene changes (lamps dip, sets swap), camera, lamps, effects, props, captions, the closing pull-back |
+| `auto/puppet.js` | the puppet library: builds a jointed carved puppet from any character description (`rig.py` presets or custom: body, skin, headgear, clothes, items, halo, four arms, ten heads, tail, armour…) |
+| `auto/sets.js` | the 19 sets (one per background the writer can name), the sky piece per time of day, the lamp colour per time of day |
+| `auto/items.js` | carved props: bow, trident, mace, sword, chakra, conch, lotus, flute, kamandalu, staff, shield, axe, diya, kavach, crown; hanging sun, moon, cloud, star, lamp |
+| `auto/director.py`, `auto/plan.py` | staging (Gemini) and packing, see above |
+| `auto/sheet.html` | model sheet of every preset puppet (for checking the library) |
+| `render.mjs`, `package.json` | the renderer (needs Node and `npm install` here; GitHub installs the browser itself) |
+| `carve.js`, `gl.js`, `stage_v.js`, `scenery.js`, `lib.js` | hide-carving toolkit, lamp/cloth compositor, vertical stage, captions, plaques (`carve.js`/`gl.js` from the Lemo-Opuscar library, MIT, see `LICENSE-engine-MIT.txt`) |
+| `main.js`, `puppets.js`, `story.js`, `timing.js`, `index.html`, `tools/plan_reel.py`, `build.sh` | the hand-directed Nachiketa prototype (tag `v3`) |
+| `fonts/` | Tiro Devanagari Hindi (captions), Rozha One (plaques), SIL Open Font License |
 
-## Run it (on the PC)
-Needs the Lemo-Opuscar library at `C:\Thornbyte\lemo-opuscar` (headless-browser renderer) and ffmpeg:
-`sh shadow_v3/build.sh` → plans the timing, renders 2200 frames (~9 min), muxes with the narration + music mix.
-
-## Not automatic yet
-This prototype only knows the Nachiketa story. To post v3 reels automatically, still to build:
-1. a **puppet library** the story writer can pick from (sage, king, queen, warrior, child, demon, gods, animals);
-2. **set pieces** (palace, forest, river, battlefield, temple, …) and a scene "act" format in `script.json`;
-3. **rendering on GitHub Actions** (no graphics card there: needs a speed test).
+## Run it on the PC
+```
+cd shadow_v3 && npm install                       # once (browser: node node_modules/playwright-core/cli.js install chromium-headless-shell)
+python shadow_v3/auto/director.py stories/<id>    # optional (Gemini)
+python shadow_v3/auto/plan.py stories/<id>
+node shadow_v3/render.mjs --page auto/index.html --data stories/<id>/build/v3/reel.json --audio stories/<id>/audio/mix.wav --out stories/<id>/reel_v3.mp4
+node shadow_v3/render.mjs --page auto/index.html --data stories/<id>/build/v3/reel.json --stills 2,10,30 --stills-dir out/   # quick check frames
+```
+Speed: ~3.7 frames/s on the PC's Intel GPU (a reel in ~10 min); ~1.6 frames/s on GitHub's free machines with `V3_ANGLE=swiftshader` (~25 min).

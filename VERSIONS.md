@@ -5,13 +5,28 @@ Every version is saved in git as a **tag** (a permanent bookmark of the exact co
 
 ---
 
-## v3 — shadow-puppet theatre (approved prototype, NOT live yet)
+## v3 — shadow-puppet theatre (automatic, ready — NOT live yet)
 
-**Saved as:** git tag `v3`, code in `shadow_v3/` (see its README). **Prototype video:** `stories/nachiketa/reel_shadow_v3.mp4` on the PC.
-**Status:** the look is approved (9 Dec 2026), but the page still posts **v2** — the prototype can only make the Nachiketa story so far.
+**Saved as:** git tag `v3` (the approved Nachiketa prototype); the automatic version is in `shadow_v3/auto/` (see `shadow_v3/README.md`).
+**Videos on the PC:** `stories/nachiketa/reel_shadow_v3.mp4` (prototype, hand-directed) and `stories/karna-kavach/reel_v3_auto.mp4` (first fully automatic one).
+**Status:** built and tested, but the page still posts **v2** until the switch below is set.
 
 | Part | v3 compared with v2 |
 |---|---|
+| **Picture** | New: every story is played as a **shadow-puppet show** — carved, coloured hide puppets on sticks pressed against a white cloth, lit by oil lamps from behind. Any character the writer describes becomes a puppet (gods with halos and four arms, kings, queens, sages, warriors, boys, demons, Hanuman, ten-headed Ravana…), on one of 19 carved sets (palace, court, forest, river, ocean, battlefield, Kailash, Lanka, Yamlok…), lit by the time of day (dawn, day, sunset, night, storm, divine, blood). |
+| **Acting** | New: a staging step (one extra Gemini call, `shadow_v3/auto/director.py`) decides what each puppet does on which spoken word — enters, appears in a glow, points, kneels, gives the kavach, strikes, falls, blesses — and which pieces are lowered on strings (sun, moon, star, the object named). Scene changes dip the lamps and swap the set. Opens with a crash-in on the hook, ends by pulling back to the theatre with the "अनसुनी कथाएँ — फ़ॉलो करें" plaque. |
+| **Captions** | New: one short phrase at a time at the top, each word lights up as it is spoken, a small seal names the speaker. |
+| **Story, voice, music, posting** | Same as v2 (Gemini story, Fenrir storyteller, real music with credit, 3 posts a day). |
+| **Render time** | About 25 minutes per reel on GitHub's free machines (software graphics, 4 parallel browsers) — fits the schedule. |
+
+### Switch the picture between v2 and v3
+GitHub → repo **katha-reels** → Settings → Secrets and variables → Actions → **Variables** → `REEL_VERSION`:
+- `v3` → the next reels use the shadow-puppet theatre.
+- `v2` or no variable → the coded-puppet picture of v1/v2 (default).
+To try v3 once without changing what posts: Actions → *daily-reel* → Run workflow → `reel_version` = `v3`, `dry_run` ticked.
+The music switch (`MUSIC_VERSION`) works the same with either picture.
+
+---|---|
 | **Picture** | New: the story is a **shadow-puppet show** — carved, coloured hide puppets on sticks pressed against a white cloth, lit by oil lamps from behind. The lamps tell the story (the curse snuffs them, Yama puts them all out, the boy's inner flame relights them). Every action lands on a spoken word (the father points on "जा!", the gold appears on "सोना"). It opens on the climax as a hook, and ends by pulling back to the theatre with an "अनसुनी कथाएँ — फ़ॉलो करें" plaque. |
 | **Captions** | New: one short phrase at a time at the top (above Instagram's buttons), each word lights up as it is spoken, a small seal names the speaker (नचिकेता / पिता / यमराज). |
 | **Story, voice, music, posting** | Same as v2 (Gemini story, Fenrir storyteller, real music with credit, 3 posts a day). |
