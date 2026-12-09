@@ -19,6 +19,11 @@ Every version is saved in git as a **tag** (a permanent bookmark of the exact co
 | **Story, voice, music, posting** | Same as v2 (Gemini story, Fenrir storyteller, real music with credit, 3 posts a day). |
 | **Render time** | About 25 minutes per reel on GitHub's free machines (software graphics, 4 parallel browsers) — fits the schedule. |
 
+### Story choice update (10 Dec 2026)
+- **More unheard stories:** 51 little-known stories added to `backlog.json` and put first (e.g. why Ravana never touched Sita, the night the dead warriors rose from the Ganga, the sage who drank the ocean, when Arjuna almost killed Yudhishthira, Lakshmana's last sacrifice). The famous TV stories (Govardhan, Lanka Dahan, Sanjeevani…) moved to the end of the list.
+- **Scripts:** the writer now builds every reel around the least-known true detail of the story and teases it in the hook; famous stories are told from their lesser-known side. The editor pass rejects a script without a "ये तो मुझे पता ही नहीं था" moment.
+- **Go back:** the story list and writer from before this change are in tag `v3` (`git checkout v3 -- backlog.json story_writer.py`), or ask Claude.
+
 ### Switch the picture between v2 and v3
 GitHub → repo **katha-reels** → Settings → Secrets and variables → Actions → **Variables** → `REEL_VERSION`:
 - `v3` → the next reels use the shadow-puppet theatre.

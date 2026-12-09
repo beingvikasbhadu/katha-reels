@@ -61,34 +61,322 @@
    "hint": "before the war Kunti reveals to Karna he is her firstborn; Karna promises she will still have five sons"
   },
   {
+   "id": "nachiketa",
+   "title": "नचिकेता और यमराज",
+   "source": "कठोपनिषद",
+   "hint": "a boy asks Yama what happens after death"
+  },
+  {
+   "id": "kena-yaksha",
+   "title": "देवताओं का घमंड",
+   "source": "केन उपनिषद",
+   "hint": "After winning a war the gods grow proud; a mysterious Yaksha appears before them; Agni cannot burn a single blade of grass, Vayu cannot move it; when Indra approaches, the Yaksha vanishes and Uma Haimavati appears and tells him it was Brahman, the real power behind their victory"
+  },
+  {
+   "id": "ani-mandavya",
+   "title": "जब यमराज को श्राप मिला",
+   "source": "महाभारत, आदि पर्व",
+   "hint": "Sage Mandavya, silent in penance, is wrongly punished as a thief and put on a stake by the king's men; he survives and asks Yama why; Yama says as a child he pierced an insect with a blade of grass; Mandavya declares no child under 14 can sin knowingly and curses Yama to be born as a human, born as Vidura"
+  },
+  {
+   "id": "nalakubar",
+   "title": "रावण ने सीता को क्यों नहीं छुआ",
+   "source": "रामायण, उत्तर कांड",
+   "hint": "Ravana stops and dishonours the apsara Rambha who was going to meet Nalakubara, Kubera's son; Nalakubara curses Ravana that if he ever forces himself on an unwilling woman his head will burst into pieces; this is why Ravana never touched Sita in Lanka (keep it clean and dignified)"
+  },
+  {
+   "id": "ganga-raat",
+   "title": "जब मरे योद्धा लौट आए",
+   "source": "महाभारत, आश्रमवासिक पर्व",
+   "hint": "Fifteen years after the war, Gandhari, Kunti and Dhritarashtra long to see their dead sons; Vyasa makes all the fallen warriors of Kurukshetra rise from the Ganga for one night, free of all enmity, to meet their families; at dawn they return into the river"
+  },
+  {
+   "id": "agastya-samudra",
+   "title": "जब ऋषि ने समुद्र पी लिया",
+   "source": "महाभारत, वन पर्व",
+   "hint": "The Kalakeya demons hide in the ocean by day and kill sages by night; the gods ask sage Agastya for help; he drinks the entire ocean so the gods can find and defeat them; the ocean is later refilled when Bhagiratha brings the Ganga"
+  },
+  {
+   "id": "bhrigu-lat",
+   "title": "जब ऋषि ने भगवान को लात मारी",
+   "source": "भागवत पुराण, दशम स्कंध",
+   "hint": "The sages send Bhrigu to find out who is greatest of the three gods; Brahma and Shiva grow angry at his rudeness; Bhrigu kicks the sleeping Vishnu on the chest; Vishnu wakes, bows and asks whether his hard chest hurt the sage's foot; Bhrigu declares Vishnu the greatest (Brahma off screen)"
+  },
+  {
+   "id": "gandiv-haar",
+   "title": "जब गांडीव ने साथ छोड़ा",
+   "source": "महाभारत, मौसल पर्व",
+   "hint": "After Krishna leaves the world, Arjuna escorts the Yadava women from Dwarka; ordinary robbers with sticks attack; Arjuna can barely string the Gandiva, his divine weapons will not come to his mind, his arrows run out; Vyasa tells him his purpose is over and time takes back all power"
+  },
+  {
+   "id": "vali-ravana",
+   "title": "बाली की बगल में रावण",
+   "source": "रामायण, उत्तर कांड",
+   "hint": "Proud Ravana sneaks up behind Vali during his evening prayers by the sea; Vali catches him, tucks him under his arm and flies over the four oceans finishing his prayers; humbled Ravana asks Vali for friendship"
+  },
+  {
+   "id": "ambarish",
+   "title": "जब सुदर्शन ने दुर्वासा का पीछा किया",
+   "source": "भागवत पुराण, नवम स्कंध",
+   "hint": "King Ambarisha must end his Ekadashi fast at the right moment while sage Durvasa is late; he only sips water; furious Durvasa creates a demon to kill him; the Sudarshana chakra destroys it and chases Durvasa through all the worlds; even Shiva and Vishnu send him back to ask Ambarisha's forgiveness"
+  },
+  {
+   "id": "arjun-yudhishthir",
+   "title": "जब अर्जुन युधिष्ठिर को मारने चले",
+   "source": "महाभारत, कर्ण पर्व",
+   "hint": "Wounded Yudhishthira taunts Arjuna and tells him to give his Gandiva to someone else; Arjuna had secretly vowed to kill anyone who said that and draws his sword; Krishna explains that insulting an elder is like killing him; then Arjuna wants to kill himself, and Krishna says praising yourself is like suicide"
+  },
+  {
+   "id": "lakshman-tyag",
+   "title": "लक्ष्मण का अंतिम बलिदान",
+   "source": "रामायण, उत्तर कांड",
+   "hint": "Kala (Time) comes to meet Rama alone, on the condition that whoever interrupts must die; Lakshmana guards the door; sage Durvasa arrives and threatens to curse the whole dynasty if not let in; Lakshmana goes in to save everyone; Rama must give him up and Lakshmana gives up his life in the Sarayu"
+  },
+  {
+   "id": "paundrak",
+   "title": "नकली कृष्ण",
+   "source": "भागवत पुराण, दशम स्कंध",
+   "hint": "King Paundraka wears fake extra arms, a wooden chakra and conch and a peacock feather, calls himself the real Vasudeva and sends a message ordering Krishna to give up his symbols; Krishna comes to 'hand over' his chakra in battle and ends him"
+  },
+  {
+   "id": "nahusha",
+   "title": "स्वर्ग का राजा बना अजगर",
+   "source": "महाभारत, उद्योग पर्व / वन पर्व",
+   "hint": "King Nahusha is made king of heaven while Indra hides; he grows arrogant, makes the great sages carry his palanquin and kicks Agastya saying 'sarpa' (move); cursed to fall as a python; ages later he seizes Bhima in the forest and is freed when Yudhishthira answers his questions"
+  },
+  {
+   "id": "kartavirya-ravana",
+   "title": "जब रावण बंदी बना",
+   "source": "रामायण, उत्तर कांड",
+   "hint": "The thousand-armed king Kartavirya Arjuna holds back the Narmada with his arms while playing in its water; the flood washes away Ravana's Shiva worship; Ravana attacks and is captured and tied up like a prisoner; he is freed only when his grandfather Pulastya asks"
+  },
+  {
+   "id": "dharmavyadh",
+   "title": "कसाई ने ऋषि को सिखाया धर्म",
+   "source": "महाभारत, वन पर्व",
+   "hint": "Proud young brahmin Kaushika burns a crane with an angry glance; a housewife who made him wait while she served her husband already knows about the crane; she sends him to the butcher Dharmavyadha in Mithila, who teaches him that doing your own work honestly and serving your parents is the highest dharma"
+  },
+  {
+   "id": "vasu-shaap",
+   "title": "भीष्म पिछले जन्म में कौन थे",
+   "source": "महाभारत, आदि पर्व",
+   "hint": "The eight Vasus steal sage Vashishtha's wish-fulfilling cow Nandini for one of their wives; cursed to be born as humans; Ganga agrees to be their mother and frees seven by drowning them at birth; the eighth, the Vasu who led the theft, must live a long life on earth: Bhishma"
+  },
+  {
+   "id": "tripur",
+   "title": "तीन उड़ते नगर",
+   "source": "शिव पुराण",
+   "hint": "Three demon brothers get three flying cities of gold, silver and iron that can only be destroyed by a single arrow when all three line up once in a thousand years; the gods build Shiva a chariot of the earth with the sun and moon as wheels; Shiva burns all three with one arrow and becomes Tripurari"
+  },
+  {
+   "id": "arjun-babruvahan",
+   "title": "जब बेटे ने अर्जुन को मारा",
+   "source": "महाभारत, आश्वमेधिक पर्व",
+   "hint": "Following the Ashwamedha horse to Manipura, Arjuna is challenged by his own son Babruvahana, urged on by Ulupi; the son's arrow kills Arjuna; Chitrangada grieves; Ulupi revives Arjuna with a naga gem, explaining this freed him from the Vasus' curse for killing Bhishma"
+  },
+  {
+   "id": "hanuman-shaap",
+   "title": "हनुमान अपनी शक्ति क्यों भूले",
+   "source": "रामायण, उत्तर कांड / किष्किंधा कांड",
+   "hint": "Child Hanuman, strong from the gods' boons, keeps troubling the sages in the forest; they curse him to forget his powers until someone reminds him; years later at the ocean shore Jambavan reminds him and he grows huge to leap to Lanka"
+  },
+  {
+   "id": "yavakri",
+   "title": "रेत का बाँध",
+   "source": "महाभारत, वन पर्व",
+   "hint": "Yavakri does fierce penance to get the Vedas without studying under a guru; Indra appears as an old man throwing handfuls of sand into the Ganga to build a dam; Yavakri laughs at him; Indra says your shortcut is just as foolish"
+  },
+  {
+   "id": "rantidev",
+   "title": "48 दिन का भूखा राजा",
+   "source": "भागवत पुराण, नवम स्कंध",
+   "hint": "King Rantideva gave away everything and fasted for 48 days; when food and water finally come, he gives it to a hungry brahmin, then a poor man, then a man with his dogs, and the last water to a thirsty outcaste; the gods reveal themselves as those guests"
+  },
+  {
+   "id": "ruru",
+   "title": "आधी उम्र का दान",
+   "source": "महाभारत, आदि पर्व",
+   "hint": "Just before their wedding, Ruru's bride Pramadvara dies of a snakebite; a messenger of the gods says she can live if he gives her half his own life; Ruru gives it gladly and she lives"
+  },
+  {
+   "id": "krishna-jara",
+   "title": "श्रीकृष्ण का अंत",
+   "source": "महाभारत, मौसल पर्व",
+   "hint": "Gandhari's curse and the sages' curse come true: the Yadavas destroy each other with grass that turns into iron clubs; Krishna sits in yoga under a tree; the hunter Jara mistakes his foot for a deer and shoots; Krishna forgives him and leaves the world"
+  },
+  {
+   "id": "rishyashring",
+   "title": "जिसने कभी स्त्री नहीं देखी",
+   "source": "रामायण, बाल कांड",
+   "hint": "Rishyashringa grew up in the forest with his father and had never seen a woman; the kingdom of Anga has a long drought; the king sends women to bring him; when he enters Anga the rain falls; later he performs Dasharatha's yajna for sons"
+  },
+  {
+   "id": "sukanya",
+   "title": "चमकती दो आँखें",
+   "source": "महाभारत, वन पर्व",
+   "hint": "Princess Sukanya sees two glowing points in an anthill and pricks them with a thorn; they are the eyes of sage Chyavana deep in penance; to save her father's kingdom she marries the blind old sage; the Ashvini Kumaras test her loyalty and give him back his youth and sight"
+  },
+  {
+   "id": "jada-bharat",
+   "title": "हिरण बना राजा",
+   "source": "भागवत पुराण, पंचम स्कंध",
+   "hint": "Great king Bharata gives up his kingdom but becomes attached to an orphaned fawn and dies thinking of it, so he is reborn as a deer; in his next birth he acts dull and silent; forced to carry King Rahugana's palanquin, he teaches the king who he really is"
+  },
+  {
+   "id": "vatapi",
+   "title": "जिसे ऋषि पचा गए",
+   "source": "महाभारत, वन पर्व",
+   "hint": "Demon brothers Ilvala and Vatapi kill guests: Vatapi becomes a meal for the guest, then Ilvala calls his name and he bursts out, killing the guest; sage Agastya eats the meal and says 'Vatapi, be digested'; when Ilvala calls, nobody comes out"
+  },
+  {
+   "id": "parashuram-bhishma",
+   "title": "गुरु और शिष्य का युद्ध",
+   "source": "महाभारत, उद्योग पर्व",
+   "hint": "For Amba's sake Parashurama orders his disciple Bhishma to marry her; Bhishma refuses because of his vow; guru and disciple fight for 23 days at Kurukshetra; the sages, the ancestors and Ganga stop the battle; Parashurama admits he could not defeat Bhishma"
+  },
+  {
+   "id": "ajamil",
+   "title": "एक नाम ने बचाया",
+   "source": "भागवत पुराण, षष्ठ स्कंध",
+   "hint": "Ajamila, who had fallen into a sinful life, cries out at death to his youngest son named Narayana; Vishnu's messengers stop Yama's messengers from taking him; given another chance, Ajamila changes his life"
+  },
+  {
+   "id": "brahman-putra",
+   "title": "ब्रह्मांड के पार की यात्रा",
+   "source": "भागवत पुराण, दशम स्कंध",
+   "hint": "A Dwarka brahmin's newborn sons keep dying; Arjuna vows to protect the next one or enter fire; the baby vanishes; Krishna takes Arjuna beyond the universe to Maha-Vishnu, who had taken the children only to see Krishna and Arjuna; the sons are returned"
+  },
+  {
+   "id": "matang-shaap",
+   "title": "बाली ऋष्यमूक क्यों नहीं जाता था",
+   "source": "रामायण, किष्किंधा कांड",
+   "hint": "Vali kills the demon Dundubhi and throws the body far away; it lands near sage Matanga's ashram and pollutes it; Matanga curses Vali to die if he ever enters Rishyamuka mountain; that is why Sugriva could hide there safely"
+  },
+  {
+   "id": "mudgal",
+   "title": "स्वर्ग ठुकराने वाले ऋषि",
+   "source": "महाभारत, वन पर्व",
+   "hint": "Poor sage Mudgala lives on fallen grain and still feeds every guest, even Durvasa who eats everything again and again; a divine chariot comes to take him to heaven; he asks heaven's flaws, learns that merit runs out and you fall, and refuses heaven for liberation"
+  },
+  {
+   "id": "shyamantak",
+   "title": "कृष्ण पर चोरी का इल्ज़ाम",
+   "source": "भागवत पुराण, दशम स्कंध",
+   "hint": "Satrajit's Shyamantaka jewel disappears when his brother Prasena is killed in the forest; people blame Krishna; Krishna follows the trail into a cave and fights Jambavan for 28 days; he returns the jewel and clears his name"
+  },
+  {
+   "id": "yudhishthir-shaap",
+   "title": "युधिष्ठिर का स्त्रियों को श्राप",
+   "source": "महाभारत, शांति पर्व",
+   "hint": "After the war Kunti finally reveals that Karna was her firstborn son; heartbroken that he killed his own elder brother, Yudhishthira declares that from now on no woman will be able to keep a secret"
+  },
+  {
+   "id": "raikva",
+   "title": "गाड़ी वाला ज्ञानी",
+   "source": "छांदोग्य उपनिषद",
+   "hint": "King Janashruti, proud of his charity, overhears two swans saying his merit is nothing before Raikva's; he searches and finds Raikva, a poor man sitting under a cart; Raikva first refuses his gifts, then teaches him that all things merge into air and breath"
+  },
+  {
+   "id": "vindhya",
+   "title": "झुका हुआ पर्वत",
+   "source": "महाभारत, वन पर्व",
+   "hint": "The Vindhya mountain grows taller and taller to block the sun's path out of jealousy of Mount Meru; his guru Agastya asks him to bow down and stay low until he returns from the south; Agastya never returns, and Vindhya still waits"
+  },
+  {
+   "id": "ghatotkach",
+   "title": "घटोत्कच का बलिदान",
+   "source": "महाभारत, द्रोण पर्व",
+   "hint": "In the night battle Bhima's son Ghatotkacha destroys the Kaurava army with magic; Karna is forced to use Indra's one-time divine weapon, saved for Arjuna, to kill him; as he falls Ghatotkacha grows huge and crushes the enemy; Krishna is relieved because Arjuna is now safe"
+  },
+  {
+   "id": "saubhari",
+   "title": "पचास राजकुमारियों के ऋषि",
+   "source": "भागवत पुराण, नवम स्कंध",
+   "hint": "Sage Saubhari, meditating under water for years, sees fish living happily with families and wants a family; he asks King Mandhata for a daughter; he becomes young by his power and all fifty princesses choose him; much later he realises attachment only grows and returns to the forest"
+  },
+  {
+   "id": "ila",
+   "title": "जो राजा स्त्री बन गया",
+   "source": "भागवत पुराण, नवम स्कंध",
+   "hint": "King Sudyumna rides into a forest where Shiva had said any man who enters becomes a woman; he becomes Ila; by Shiva's grace he lives one month as a man and the next as a woman; his son Pururava starts the lunar dynasty"
+  },
+  {
+   "id": "nakul-ashwamedh",
+   "title": "आधा सुनहरा नेवला",
+   "source": "महाभारत, आश्वमेधिक पर्व",
+   "hint": "After Yudhishthira's grand Ashwamedha yajna, a mongoose with half its body golden says it was not equal to a poor brahmin family's gift: starving, they gave their last handful of flour to a hungry guest; rolling in that flour turned half his body gold (narrate the mongoose, show the family and Yudhishthira)"
+  },
+  {
+   "id": "jaratkaru",
+   "title": "उल्टे लटके पूर्वज",
+   "source": "महाभारत, आदि पर्व",
+   "hint": "Ascetic Jaratkaru sees his ancestors hanging upside down in a pit, held by one root, because he has no son to continue the line; he agrees to marry only a woman with his own name; their son Astika later stops King Janamejaya's great snake sacrifice"
+  },
+  {
+   "id": "pradyumn",
+   "title": "समुद्र में फेंका राजकुमार",
+   "source": "भागवत पुराण, दशम स्कंध",
+   "hint": "The demon Shambara steals Krishna's newborn son Pradyumna and throws him into the sea; a fish swallows him and is caught and brought to Shambara's own kitchen; Mayavati raises the child, tells him he is Kamadeva reborn, and he defeats Shambara"
+  },
+  {
+   "id": "vidur-ant",
+   "title": "विदुर का अंत",
+   "source": "महाभारत, आश्रमवासिक पर्व",
+   "hint": "In the forest Yudhishthira finds Vidura, thin from penance; Vidura fixes his gaze on him and by yoga his life enters Yudhishthira's body; both were born of Dharma; Yudhishthira feels stronger"
+  },
+  {
+   "id": "chitraketu",
+   "title": "हँसी की कीमत",
+   "source": "भागवत पुराण, षष्ठ स्कंध",
+   "hint": "King Chitraketu laughs at Shiva for sitting with Parvati on his lap in front of the sages; Parvati curses him to be born a demon; he bows and accepts without anger; he is reborn as Vritrasura, who prays to Vishnu even in battle with Indra"
+  },
+  {
+   "id": "urvashi-janm",
+   "title": "उर्वशी का जन्म",
+   "source": "भागवत पुराण, एकादश स्कंध",
+   "hint": "Indra fears the penance of the sages Nara and Narayana and sends apsaras to distract them; Narayana smiles and creates from his thigh a woman more beautiful than all of them, Urvashi, and gives her to the apsaras as a gift for heaven"
+  },
+  {
+   "id": "nikumbhila",
+   "title": "मेघनाद का अधूरा यज्ञ",
+   "source": "रामायण, युद्ध कांड",
+   "hint": "Indrajit goes to perform a secret yajna at Nikumbhila which would make him unbeatable; Vibhishana tells Rama; Lakshmana goes with Hanuman, interrupts the yajna before it is complete and defeats Indrajit"
+  },
+  {
+   "id": "parikshit-garbh",
+   "title": "गर्भ में बचाया गया राजा",
+   "source": "महाभारत, आश्वमेधिक पर्व",
+   "hint": "Ashwatthama turns his Brahmastra on the womb of Uttara to end the Pandava line; the baby is born lifeless; Krishna, by the power of his truth, brings him back to life; he becomes Parikshit, 'the one who was tested'"
+  },
+  {
+   "id": "yajnavalkya-ved",
+   "title": "उगला हुआ वेद",
+   "source": "विष्णु पुराण",
+   "hint": "Yajnavalkya argues with his guru Vaishampayana, who asks him to give back all he learned; Yajnavalkya brings up the Yajurveda; the other disciples become tittira birds and take it up, the Taittiriya; Yajnavalkya worships the Sun and receives a new Veda, the Shukla Yajurveda"
+  },
+  {
+   "id": "shuka",
+   "title": "शुकदेव और अप्सराएँ",
+   "source": "महाभारत, शांति पर्व",
+   "hint": "Young Shuka walks past apsaras bathing in a lake and they don't even notice; when old Vyasa follows, they cover themselves in shame; Vyasa asks why, and they say: your son sees no difference between man and woman, you still do"
+  },
+  {
+   "id": "dhritarashtra-van",
+   "title": "वन की आग",
+   "source": "महाभारत, आश्रमवासिक पर्व",
+   "hint": "Dhritarashtra, Gandhari and Kunti leave the palace to live as ascetics in the forest, Kunti choosing the forest over her sons' kingdom; a forest fire breaks out; they sit calmly in yoga and leave their bodies; Narada brings the news to Yudhishthira"
+  },
+  {
+   "id": "vyas-janm",
+   "title": "द्वीप पर जन्मा ऋषि",
+   "source": "महाभारत, आदि पर्व",
+   "hint": "Satyavati, a fisherman's daughter, ferries sage Parashara across the Yamuna; he blesses her with a divine fragrance; their son is born on an island in the river, grows up at once and leaves to do penance; he becomes Vyasa, who divides the Vedas and writes the Mahabharata"
+  },
+  {
    "id": "barbarik-sheesh",
    "title": "बर्बरीक का शीश दान",
    "source": "स्कंद पुराण",
    "hint": "a warrior who could end the war with three arrows; Krishna asks for his head in charity"
-  },
-  {
-   "id": "vishwaroop",
-   "title": "विश्वरूप दर्शन",
-   "source": "भगवद्गीता, अध्याय 11",
-   "hint": "on the battlefield Krishna shows Arjun his cosmic form"
-  },
-  {
-   "id": "shakuni-dice",
-   "title": "शकुनि के पासे",
-   "source": "महाभारत, सभा पर्व",
-   "hint": "the dice game where Yudhishthira loses everything including his brothers and Draupadi"
-  },
-  {
-   "id": "maya-sabha",
-   "title": "मय सभा का अपमान",
-   "source": "महाभारत, सभा पर्व",
-   "hint": "Duryodhana mistakes water for floor in the illusion palace and is laughed at; seed of the war"
-  },
-  {
-   "id": "jayadratha-vadh",
-   "title": "जयद्रथ वध",
-   "source": "महाभारत, द्रोण पर्व",
-   "hint": "Arjun vows to kill Jayadratha before sunset or burn himself; Krishna covers the sun"
   },
   {
    "id": "ashwatthama-shaap",
@@ -103,30 +391,6 @@
    "hint": "proud Bhima cannot lift an old monkey's tail; it is Hanuman, his brother"
   },
   {
-   "id": "shishupal-100",
-   "title": "शिशुपाल की सौ गलतियाँ",
-   "source": "महाभारत, सभा पर्व",
-   "hint": "Krishna promised to forgive 100 insults; the 101st brings the Sudarshan chakra"
-  },
-  {
-   "id": "ashwatthama-hato",
-   "title": "अश्वत्थामा हतो",
-   "source": "महाभारत, द्रोण पर्व",
-   "hint": "to stop Drona, Yudhishthira speaks a half-truth about an elephant named Ashwatthama"
-  },
-  {
-   "id": "karna-rath-pahiya",
-   "title": "कर्ण के रथ का पहिया",
-   "source": "महाभारत, कर्ण पर्व",
-   "hint": "Karna's chariot wheel sinks and he forgets his mantra because of old curses"
-  },
-  {
-   "id": "gandhari-patti",
-   "title": "गांधारी की पट्टी",
-   "source": "महाभारत, आदि पर्व",
-   "hint": "princess learns her husband is blind and blindfolds herself for life"
-  },
-  {
    "id": "gandhari-shaap",
    "title": "गांधारी का कृष्ण को श्राप",
    "source": "महाभारत, स्त्री पर्व",
@@ -137,12 +401,6 @@
    "title": "विदुर ने धनुष तोड़ा",
    "source": "महाभारत, उद्योग पर्व",
    "hint": "insulted by Duryodhana, Vidura breaks his bow and refuses to fight"
-  },
-  {
-   "id": "savitri-yama",
-   "title": "सावित्री और यमराज",
-   "source": "महाभारत, वन पर्व",
-   "hint": "Savitri follows Yama who takes her husband's life and wins him back with wisdom"
   },
   {
    "id": "shikhandi",
@@ -175,36 +433,6 @@
    "hint": "a hunter fights Arjun and wins; it is Shiva, who gives him the Pashupatastra"
   },
   {
-   "id": "bakasura",
-   "title": "भीम और बकासुर",
-   "source": "महाभारत, आदि पर्व",
-   "hint": "a village must send one person daily to a demon; Bhima goes with the cart of food"
-  },
-  {
-   "id": "lakshagriha",
-   "title": "लाक्षागृह",
-   "source": "महाभारत, आदि पर्व",
-   "hint": "palace made of lac to burn the Pandavas alive; Vidura's coded warning saves them"
-  },
-  {
-   "id": "yashoda-brahmand",
-   "title": "यशोदा ने देखा ब्रह्मांड",
-   "source": "भागवत पुराण, दशम स्कंध",
-   "hint": "little Krishna eats mud; Yashoda opens his mouth and sees the entire universe"
-  },
-  {
-   "id": "govardhan",
-   "title": "गोवर्धन पर्वत",
-   "source": "भागवत पुराण, दशम स्कंध",
-   "hint": "Indra's rain floods Vrindavan; Krishna lifts Govardhan on a finger for seven days"
-  },
-  {
-   "id": "kansa-vadh",
-   "title": "कंस वध",
-   "source": "भागवत पुराण, दशम स्कंध",
-   "hint": "prophecy that Devaki's eighth son will kill Kansa; Krishna returns to Mathura"
-  },
-  {
    "id": "akshay-patra",
    "title": "अक्षय पात्र और दुर्वासा",
    "source": "महाभारत, वन पर्व",
@@ -229,12 +457,6 @@
    "hint": "King Shantanu marries Ganga on a condition; she drowns seven sons; the eighth is Bhishma"
   },
   {
-   "id": "drona-drupad",
-   "title": "द्रोण और द्रुपद",
-   "source": "महाभारत, आदि पर्व",
-   "hint": "childhood friend king insults poor Drona; years later Drona's students bring Drupad in chains"
-  },
-  {
    "id": "loha-bhima",
    "title": "लोहे का भीम",
    "source": "महाभारत, स्त्री पर्व",
@@ -247,76 +469,10 @@
    "hint": "Vyasa gives Sanjay divine sight to narrate the war to the blind king"
   },
   {
-   "id": "krishna-shanti-doot",
-   "title": "कृष्ण शांति दूत",
-   "source": "महाभारत, उद्योग पर्व",
-   "hint": "Krishna asks only five villages for the Pandavas; Duryodhana tries to arrest him and sees his cosmic form"
-  },
-  {
-   "id": "gada-yuddh",
-   "title": "भीम-दुर्योधन गदा युद्ध",
-   "source": "महाभारत, शल्य पर्व",
-   "hint": "Gandhari's gaze made Duryodhana's body iron except his thighs; the final mace duel"
-  },
-  {
-   "id": "bhima-vish",
-   "title": "भीम को विष",
-   "source": "महाभारत, आदि पर्व",
-   "hint": "Duryodhana poisons Bhima and throws him in the river; the nagas give him the strength of ten thousand elephants"
-  },
-  {
-   "id": "kunti-mantra",
-   "title": "कुंती का मंत्र",
-   "source": "महाभारत, आदि पर्व",
-   "hint": "young Kunti tests Durvasa's mantra and Surya appears; Karna is born and set afloat"
-  },
-  {
    "id": "kalyavan",
    "title": "कालयवन और मुचुकुंद",
    "source": "भागवत पुराण, दशम स्कंध",
    "hint": "Krishna runs from battle and leads Kalyavan into a cave where King Muchukund sleeps"
-  },
-  {
-   "id": "jarasandh",
-   "title": "जरासंध वध",
-   "source": "महाभारत, सभा पर्व",
-   "hint": "a king born in two halves; Bhima tears him apart, Krishna shows how to stop him rejoining"
-  },
-  {
-   "id": "shabari",
-   "title": "शबरी के बेर",
-   "source": "रामायण, अरण्य कांड",
-   "hint": "an old tribal woman waits her whole life for Ram and offers him berries she tasted first"
-  },
-  {
-   "id": "hanuman-chhalang",
-   "title": "हनुमान की समुद्र छलांग",
-   "source": "रामायण, सुंदर कांड",
-   "hint": "Jambavan reminds Hanuman of his forgotten power; he leaps 100 yojanas to Lanka"
-  },
-  {
-   "id": "sanjeevani",
-   "title": "संजीवनी पर्वत",
-   "source": "रामायण, युद्ध कांड",
-   "hint": "Lakshman falls; Hanuman cannot identify the herb and carries the whole mountain before sunrise"
-  },
-  {
-   "id": "lanka-dahan",
-   "title": "लंका दहन",
-   "source": "रामायण, सुंदर कांड",
-   "hint": "Ravana sets Hanuman's tail on fire; Hanuman burns golden Lanka"
-  },
-  {
-   "id": "shiv-dhanush",
-   "title": "शिव धनुष",
-   "source": "रामायण, बाल कांड",
-   "hint": "kings cannot lift Shiva's bow at Sita's swayamvar; Ram breaks it"
-  },
-  {
-   "id": "lakshman-rekha",
-   "title": "लक्ष्मण रेखा",
-   "source": "रामायण, अरण्य कांड",
-   "hint": "a line drawn to protect Sita; Ravana comes as a sage"
   },
   {
    "id": "kumbhakarna",
@@ -325,64 +481,10 @@
    "hint": "Kumbhakarna meant to ask for Indra's throne but Saraswati twists his tongue and he asks for endless sleep"
   },
   {
-   "id": "vibhishan",
-   "title": "विभीषण की शरण",
-   "source": "रामायण, युद्ध कांड",
-   "hint": "Ravana's brother is kicked out for telling the truth; Ram accepts him and crowns him before the war"
-  },
-  {
-   "id": "ram-setu",
-   "title": "राम सेतु के पत्थर",
-   "source": "रामायण, युद्ध कांड",
-   "hint": "stones with Ram's name float; the stone Ram himself throws sinks"
-  },
-  {
    "id": "ravana-kailash",
    "title": "रावण और कैलाश",
    "source": "शिव पुराण / उत्तर कांड",
    "hint": "Ravana tries to lift Kailash; Shiva presses with a toe; Ravana sings the Shiv Tandav Stotram"
-  },
-  {
-   "id": "bharat-paduka",
-   "title": "भरत और खड़ाऊँ",
-   "source": "रामायण, अयोध्या कांड",
-   "hint": "Bharat refuses the throne and rules 14 years with Ram's sandals on it"
-  },
-  {
-   "id": "kaikeyi-vardan",
-   "title": "कैकेयी के दो वरदान",
-   "source": "रामायण, अयोध्या कांड",
-   "hint": "on the eve of the coronation Kaikeyi asks for two old boons: Bharat's crown and Ram's exile"
-  },
-  {
-   "id": "shravan-kumar",
-   "title": "श्रवण कुमार",
-   "source": "रामायण, अयोध्या कांड",
-   "hint": "Dasharatha's arrow kills Shravan; the blind parents curse him to die in grief for his son"
-  },
-  {
-   "id": "ahalya",
-   "title": "अहल्या उद्धार",
-   "source": "रामायण, बाल कांड",
-   "hint": "cursed to be stone for ages, Ahalya is freed by the touch of Ram's feet"
-  },
-  {
-   "id": "hanuman-seena",
-   "title": "हनुमान ने सीना चीरा",
-   "source": "लोक कथा / रामायण परंपरा",
-   "hint": "mocked for biting pearls from Sita's necklace, Hanuman tears open his chest to show Ram and Sita"
-  },
-  {
-   "id": "bal-hanuman-surya",
-   "title": "बाल हनुमान और सूर्य",
-   "source": "वाल्मीकि रामायण, किष्किंधा कांड",
-   "hint": "baby Hanuman mistakes the sun for a fruit and leaps to eat it; Indra strikes him"
-  },
-  {
-   "id": "ravana-sikh",
-   "title": "रावण की अंतिम सीख",
-   "source": "लोक परंपरा",
-   "hint": "Ram sends Lakshman to learn from the dying Ravana; he must stand at his feet"
   },
   {
    "id": "bali-vardan",
@@ -391,40 +493,10 @@
    "hint": "anyone who faces Bali loses half his strength to him; Ram shoots from behind a tree"
   },
   {
-   "id": "angad-pair",
-   "title": "अंगद का पैर",
-   "source": "रामचरितमानस, लंका कांड",
-   "hint": "Angad plants his foot in Ravana's court and no warrior can move it"
-  },
-  {
-   "id": "kevat",
-   "title": "केवट की नाव",
-   "source": "रामचरितमानस, अयोध्या कांड",
-   "hint": "boatman refuses to ferry Ram until he washes his feet, fearing the boat turns into a woman"
-  },
-  {
    "id": "valmiki",
    "title": "डाकू रत्नाकर",
    "source": "स्कंद पुराण / अध्यात्म रामायण",
    "hint": "a robber learns his family won't share his sins; chanting 'mara mara' he becomes Valmiki"
-  },
-  {
-   "id": "neelkanth",
-   "title": "नीलकंठ",
-   "source": "शिव पुराण / भागवत पुराण",
-   "hint": "the ocean churning produces halahal poison; Shiva drinks it and Parvati holds his throat"
-  },
-  {
-   "id": "mohini",
-   "title": "मोहिनी अवतार",
-   "source": "भागवत पुराण",
-   "hint": "asuras steal the nectar; Vishnu becomes Mohini and serves it only to the devas"
-  },
-  {
-   "id": "ganga-avtaran",
-   "title": "गंगा अवतरण",
-   "source": "रामायण, बाल कांड",
-   "hint": "Bhagirath's tapasya brings Ganga down; Shiva catches her in his matted hair"
   },
   {
    "id": "markandeya",
@@ -433,52 +505,10 @@
    "hint": "boy destined to die at 16 hugs the Shivling; Shiva stops Yama"
   },
   {
-   "id": "sati-daksha",
-   "title": "सती और दक्ष यज्ञ",
-   "source": "शिव पुराण",
-   "hint": "Daksha insults Shiva at his yajna; Sati gives up her body; Shiva's fury"
-  },
-  {
-   "id": "parvati-tapasya",
-   "title": "पार्वती की तपस्या",
-   "source": "शिव पुराण",
-   "hint": "Parvati fasts for years; Shiva tests her disguised as an old brahmin insulting himself"
-  },
-  {
-   "id": "dhruva",
-   "title": "ध्रुव तारा",
-   "source": "भागवत पुराण",
-   "hint": "5-year-old Dhruva pushed off his father's lap does tapasya; Vishnu makes him the pole star"
-  },
-  {
-   "id": "prahlad",
-   "title": "प्रह्लाद और होलिका",
-   "source": "भागवत पुराण",
-   "hint": "Holika with a fireproof boon sits in fire with Prahlad; she burns, he survives"
-  },
-  {
-   "id": "vaman",
-   "title": "वामन के तीन पग",
-   "source": "भागवत पुराण",
-   "hint": "dwarf brahmin asks King Bali for three steps of land and measures the universe"
-  },
-  {
    "id": "narad-moh",
    "title": "नारद का घमंड",
    "source": "शिव पुराण",
    "hint": "Narada boasts of conquering desire; Vishnu's maya makes him fall in love at a swayamvar with a monkey face"
-  },
-  {
-   "id": "kamdev-bhasm",
-   "title": "कामदेव भस्म",
-   "source": "शिव पुराण",
-   "hint": "Kamadeva shoots Shiva to break his meditation; the third eye turns him to ash"
-  },
-  {
-   "id": "bhasmasura",
-   "title": "भस्मासुर",
-   "source": "लोक परंपरा / पुराण",
-   "hint": "a demon gets the boon to burn anyone by touching their head and chases Shiva; Mohini tricks him"
   },
   {
    "id": "harishchandra",
@@ -499,28 +529,10 @@
    "hint": "the gods need a weapon to kill Vritra; sage Dadhichi gives his bones to make the vajra"
   },
   {
-   "id": "shakuntala",
-   "title": "शकुंतला और अंगूठी",
-   "source": "महाभारत, आदि पर्व / अभिज्ञान शाकुंतलम्",
-   "hint": "Durvasa curses that Dushyant will forget her; the ring is lost in a river"
-  },
-  {
    "id": "yayati",
    "title": "ययाति की जवानी",
    "source": "महाभारत, आदि पर्व",
    "hint": "cursed with old age, King Yayati borrows his son's youth and learns desire never ends"
-  },
-  {
-   "id": "mahishasur",
-   "title": "महिषासुर मर्दिनी",
-   "source": "मार्कंडेय पुराण, देवी महात्म्य",
-   "hint": "a demon no man or god can kill; the gods' combined energies create Durga"
-  },
-  {
-   "id": "raktabeej",
-   "title": "रक्तबीज",
-   "source": "देवी महात्म्य",
-   "hint": "every drop of his blood creates a new demon; the goddess drinks it before it falls"
   },
   {
    "id": "vritrasur",
@@ -595,16 +607,322 @@
    "hint": "a king wants to enter heaven with his body; Vishwamitra creates a new heaven"
   },
   {
-   "id": "menaka",
-   "title": "मेनका और विश्वामित्र",
-   "source": "महाभारत, आदि पर्व",
-   "hint": "Indra sends Menaka to break Vishwamitra's tapasya"
-  },
-  {
    "id": "ravana-vedavati",
    "title": "वेदवती का श्राप",
    "source": "रामायण, उत्तर कांड",
    "hint": "Vedavati curses Ravana that she will be reborn as the cause of his death"
+  },
+  {
+   "id": "uttanka",
+   "title": "उत्तंक की गुरु दक्षिणा",
+   "source": "महाभारत, आश्वमेधिक पर्व",
+   "hint": "a student goes to fetch a queen's earrings as dakshina; a serpent steals them"
+  },
+  {
+   "id": "vishwaroop",
+   "title": "विश्वरूप दर्शन",
+   "source": "भगवद्गीता, अध्याय 11",
+   "hint": "on the battlefield Krishna shows Arjun his cosmic form"
+  },
+  {
+   "id": "shakuni-dice",
+   "title": "शकुनि के पासे",
+   "source": "महाभारत, सभा पर्व",
+   "hint": "the dice game where Yudhishthira loses everything including his brothers and Draupadi"
+  },
+  {
+   "id": "maya-sabha",
+   "title": "मय सभा का अपमान",
+   "source": "महाभारत, सभा पर्व",
+   "hint": "Duryodhana mistakes water for floor in the illusion palace and is laughed at; seed of the war"
+  },
+  {
+   "id": "jayadratha-vadh",
+   "title": "जयद्रथ वध",
+   "source": "महाभारत, द्रोण पर्व",
+   "hint": "Arjun vows to kill Jayadratha before sunset or burn himself; Krishna covers the sun"
+  },
+  {
+   "id": "shishupal-100",
+   "title": "शिशुपाल की सौ गलतियाँ",
+   "source": "महाभारत, सभा पर्व",
+   "hint": "Krishna promised to forgive 100 insults; the 101st brings the Sudarshan chakra"
+  },
+  {
+   "id": "ashwatthama-hato",
+   "title": "अश्वत्थामा हतो",
+   "source": "महाभारत, द्रोण पर्व",
+   "hint": "to stop Drona, Yudhishthira speaks a half-truth about an elephant named Ashwatthama"
+  },
+  {
+   "id": "karna-rath-pahiya",
+   "title": "कर्ण के रथ का पहिया",
+   "source": "महाभारत, कर्ण पर्व",
+   "hint": "Karna's chariot wheel sinks and he forgets his mantra because of old curses"
+  },
+  {
+   "id": "gandhari-patti",
+   "title": "गांधारी की पट्टी",
+   "source": "महाभारत, आदि पर्व",
+   "hint": "princess learns her husband is blind and blindfolds herself for life"
+  },
+  {
+   "id": "savitri-yama",
+   "title": "सावित्री और यमराज",
+   "source": "महाभारत, वन पर्व",
+   "hint": "Savitri follows Yama who takes her husband's life and wins him back with wisdom"
+  },
+  {
+   "id": "bakasura",
+   "title": "भीम और बकासुर",
+   "source": "महाभारत, आदि पर्व",
+   "hint": "a village must send one person daily to a demon; Bhima goes with the cart of food"
+  },
+  {
+   "id": "lakshagriha",
+   "title": "लाक्षागृह",
+   "source": "महाभारत, आदि पर्व",
+   "hint": "palace made of lac to burn the Pandavas alive; Vidura's coded warning saves them"
+  },
+  {
+   "id": "yashoda-brahmand",
+   "title": "यशोदा ने देखा ब्रह्मांड",
+   "source": "भागवत पुराण, दशम स्कंध",
+   "hint": "little Krishna eats mud; Yashoda opens his mouth and sees the entire universe"
+  },
+  {
+   "id": "govardhan",
+   "title": "गोवर्धन पर्वत",
+   "source": "भागवत पुराण, दशम स्कंध",
+   "hint": "Indra's rain floods Vrindavan; Krishna lifts Govardhan on a finger for seven days"
+  },
+  {
+   "id": "kansa-vadh",
+   "title": "कंस वध",
+   "source": "भागवत पुराण, दशम स्कंध",
+   "hint": "prophecy that Devaki's eighth son will kill Kansa; Krishna returns to Mathura"
+  },
+  {
+   "id": "drona-drupad",
+   "title": "द्रोण और द्रुपद",
+   "source": "महाभारत, आदि पर्व",
+   "hint": "childhood friend king insults poor Drona; years later Drona's students bring Drupad in chains"
+  },
+  {
+   "id": "krishna-shanti-doot",
+   "title": "कृष्ण शांति दूत",
+   "source": "महाभारत, उद्योग पर्व",
+   "hint": "Krishna asks only five villages for the Pandavas; Duryodhana tries to arrest him and sees his cosmic form"
+  },
+  {
+   "id": "gada-yuddh",
+   "title": "भीम-दुर्योधन गदा युद्ध",
+   "source": "महाभारत, शल्य पर्व",
+   "hint": "Gandhari's gaze made Duryodhana's body iron except his thighs; the final mace duel"
+  },
+  {
+   "id": "bhima-vish",
+   "title": "भीम को विष",
+   "source": "महाभारत, आदि पर्व",
+   "hint": "Duryodhana poisons Bhima and throws him in the river; the nagas give him the strength of ten thousand elephants"
+  },
+  {
+   "id": "kunti-mantra",
+   "title": "कुंती का मंत्र",
+   "source": "महाभारत, आदि पर्व",
+   "hint": "young Kunti tests Durvasa's mantra and Surya appears; Karna is born and set afloat"
+  },
+  {
+   "id": "jarasandh",
+   "title": "जरासंध वध",
+   "source": "महाभारत, सभा पर्व",
+   "hint": "a king born in two halves; Bhima tears him apart, Krishna shows how to stop him rejoining"
+  },
+  {
+   "id": "shabari",
+   "title": "शबरी के बेर",
+   "source": "रामायण, अरण्य कांड",
+   "hint": "an old tribal woman waits her whole life for Ram and offers him berries she tasted first"
+  },
+  {
+   "id": "hanuman-chhalang",
+   "title": "हनुमान की समुद्र छलांग",
+   "source": "रामायण, सुंदर कांड",
+   "hint": "Jambavan reminds Hanuman of his forgotten power; he leaps 100 yojanas to Lanka"
+  },
+  {
+   "id": "sanjeevani",
+   "title": "संजीवनी पर्वत",
+   "source": "रामायण, युद्ध कांड",
+   "hint": "Lakshman falls; Hanuman cannot identify the herb and carries the whole mountain before sunrise"
+  },
+  {
+   "id": "lanka-dahan",
+   "title": "लंका दहन",
+   "source": "रामायण, सुंदर कांड",
+   "hint": "Ravana sets Hanuman's tail on fire; Hanuman burns golden Lanka"
+  },
+  {
+   "id": "shiv-dhanush",
+   "title": "शिव धनुष",
+   "source": "रामायण, बाल कांड",
+   "hint": "kings cannot lift Shiva's bow at Sita's swayamvar; Ram breaks it"
+  },
+  {
+   "id": "lakshman-rekha",
+   "title": "लक्ष्मण रेखा",
+   "source": "रामायण, अरण्य कांड",
+   "hint": "a line drawn to protect Sita; Ravana comes as a sage"
+  },
+  {
+   "id": "vibhishan",
+   "title": "विभीषण की शरण",
+   "source": "रामायण, युद्ध कांड",
+   "hint": "Ravana's brother is kicked out for telling the truth; Ram accepts him and crowns him before the war"
+  },
+  {
+   "id": "ram-setu",
+   "title": "राम सेतु के पत्थर",
+   "source": "रामायण, युद्ध कांड",
+   "hint": "stones with Ram's name float; the stone Ram himself throws sinks"
+  },
+  {
+   "id": "bharat-paduka",
+   "title": "भरत और खड़ाऊँ",
+   "source": "रामायण, अयोध्या कांड",
+   "hint": "Bharat refuses the throne and rules 14 years with Ram's sandals on it"
+  },
+  {
+   "id": "kaikeyi-vardan",
+   "title": "कैकेयी के दो वरदान",
+   "source": "रामायण, अयोध्या कांड",
+   "hint": "on the eve of the coronation Kaikeyi asks for two old boons: Bharat's crown and Ram's exile"
+  },
+  {
+   "id": "shravan-kumar",
+   "title": "श्रवण कुमार",
+   "source": "रामायण, अयोध्या कांड",
+   "hint": "Dasharatha's arrow kills Shravan; the blind parents curse him to die in grief for his son"
+  },
+  {
+   "id": "ahalya",
+   "title": "अहल्या उद्धार",
+   "source": "रामायण, बाल कांड",
+   "hint": "cursed to be stone for ages, Ahalya is freed by the touch of Ram's feet"
+  },
+  {
+   "id": "hanuman-seena",
+   "title": "हनुमान ने सीना चीरा",
+   "source": "लोक कथा / रामायण परंपरा",
+   "hint": "mocked for biting pearls from Sita's necklace, Hanuman tears open his chest to show Ram and Sita"
+  },
+  {
+   "id": "bal-hanuman-surya",
+   "title": "बाल हनुमान और सूर्य",
+   "source": "वाल्मीकि रामायण, किष्किंधा कांड",
+   "hint": "baby Hanuman mistakes the sun for a fruit and leaps to eat it; Indra strikes him"
+  },
+  {
+   "id": "ravana-sikh",
+   "title": "रावण की अंतिम सीख",
+   "source": "लोक परंपरा",
+   "hint": "Ram sends Lakshman to learn from the dying Ravana; he must stand at his feet"
+  },
+  {
+   "id": "angad-pair",
+   "title": "अंगद का पैर",
+   "source": "रामचरितमानस, लंका कांड",
+   "hint": "Angad plants his foot in Ravana's court and no warrior can move it"
+  },
+  {
+   "id": "kevat",
+   "title": "केवट की नाव",
+   "source": "रामचरितमानस, अयोध्या कांड",
+   "hint": "boatman refuses to ferry Ram until he washes his feet, fearing the boat turns into a woman"
+  },
+  {
+   "id": "neelkanth",
+   "title": "नीलकंठ",
+   "source": "शिव पुराण / भागवत पुराण",
+   "hint": "the ocean churning produces halahal poison; Shiva drinks it and Parvati holds his throat"
+  },
+  {
+   "id": "mohini",
+   "title": "मोहिनी अवतार",
+   "source": "भागवत पुराण",
+   "hint": "asuras steal the nectar; Vishnu becomes Mohini and serves it only to the devas"
+  },
+  {
+   "id": "ganga-avtaran",
+   "title": "गंगा अवतरण",
+   "source": "रामायण, बाल कांड",
+   "hint": "Bhagirath's tapasya brings Ganga down; Shiva catches her in his matted hair"
+  },
+  {
+   "id": "sati-daksha",
+   "title": "सती और दक्ष यज्ञ",
+   "source": "शिव पुराण",
+   "hint": "Daksha insults Shiva at his yajna; Sati gives up her body; Shiva's fury"
+  },
+  {
+   "id": "parvati-tapasya",
+   "title": "पार्वती की तपस्या",
+   "source": "शिव पुराण",
+   "hint": "Parvati fasts for years; Shiva tests her disguised as an old brahmin insulting himself"
+  },
+  {
+   "id": "dhruva",
+   "title": "ध्रुव तारा",
+   "source": "भागवत पुराण",
+   "hint": "5-year-old Dhruva pushed off his father's lap does tapasya; Vishnu makes him the pole star"
+  },
+  {
+   "id": "prahlad",
+   "title": "प्रह्लाद और होलिका",
+   "source": "भागवत पुराण",
+   "hint": "Holika with a fireproof boon sits in fire with Prahlad; she burns, he survives"
+  },
+  {
+   "id": "vaman",
+   "title": "वामन के तीन पग",
+   "source": "भागवत पुराण",
+   "hint": "dwarf brahmin asks King Bali for three steps of land and measures the universe"
+  },
+  {
+   "id": "kamdev-bhasm",
+   "title": "कामदेव भस्म",
+   "source": "शिव पुराण",
+   "hint": "Kamadeva shoots Shiva to break his meditation; the third eye turns him to ash"
+  },
+  {
+   "id": "bhasmasura",
+   "title": "भस्मासुर",
+   "source": "लोक परंपरा / पुराण",
+   "hint": "a demon gets the boon to burn anyone by touching their head and chases Shiva; Mohini tricks him"
+  },
+  {
+   "id": "shakuntala",
+   "title": "शकुंतला और अंगूठी",
+   "source": "महाभारत, आदि पर्व / अभिज्ञान शाकुंतलम्",
+   "hint": "Durvasa curses that Dushyant will forget her; the ring is lost in a river"
+  },
+  {
+   "id": "mahishasur",
+   "title": "महिषासुर मर्दिनी",
+   "source": "मार्कंडेय पुराण, देवी महात्म्य",
+   "hint": "a demon no man or god can kill; the gods' combined energies create Durga"
+  },
+  {
+   "id": "raktabeej",
+   "title": "रक्तबीज",
+   "source": "देवी महात्म्य",
+   "hint": "every drop of his blood creates a new demon; the goddess drinks it before it falls"
+  },
+  {
+   "id": "menaka",
+   "title": "मेनका और विश्वामित्र",
+   "source": "महाभारत, आदि पर्व",
+   "hint": "Indra sends Menaka to break Vishwamitra's tapasya"
   },
   {
    "id": "rameshwaram",
@@ -629,12 +947,6 @@
    "title": "लक्ष्मण शक्ति",
    "source": "रामायण, युद्ध कांड",
    "hint": "Meghnad's weapon strikes Lakshman; the night Ram weeps"
-  },
-  {
-   "id": "nachiketa",
-   "title": "नचिकेता और यमराज",
-   "source": "कठोपनिषद",
-   "hint": "a boy asks Yama what happens after death"
   },
   {
    "id": "ram-van-gaman",
@@ -683,12 +995,6 @@
    "title": "नारद और वाल्मीकि",
    "source": "रामायण, बाल कांड",
    "hint": "Narada tells Valmiki the story of the ideal man, and Valmiki composes the first shloka"
-  },
-  {
-   "id": "uttanka",
-   "title": "उत्तंक की गुरु दक्षिणा",
-   "source": "महाभारत, आश्वमेधिक पर्व",
-   "hint": "a student goes to fetch a queen's earrings as dakshina; a serpent steals them"
   }
  ]
 }

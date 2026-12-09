@@ -78,6 +78,11 @@ You are the head writer of India's most viral Hindi mythology Instagram page. Wr
 
 STORY: "{{title}}" — source: {{source}}. Core: {{hint}}
 
+THIS PAGE IS "अनसुनी कथाएँ" (UNHEARD STORIES): viewers think they already know Indian mythology. Surprise them.
+- Build the reel around the least-known TRUE detail of this story (a hidden reason, a curse behind an event, a forgotten character, an unexpected consequence) and tease it in the hook.
+- If the story is famous, tell it from its lesser-known side; never just retell the version everyone saw on TV.
+- Give the viewer at least one "ये तो मुझे पता ही नहीं था" moment, always faithful to the source. The title must make people curious (a question or a surprising claim).
+
 VIRAL RULES (follow exactly):
 1. Line 1 = HOOK, spoken in under 4 seconds: a shocking claim, a paradox or a question that makes people stop scrolling
    (e.g. "इस योद्धा को भगवान भी नहीं हरा सकते थे…", "महाभारत का सबसे बड़ा धोखा एक इंसान ने नहीं, भगवान ने किया था।"). Never start with "एक बार की बात है".
@@ -116,6 +121,7 @@ Improve it and return the FULL corrected JSON (same schema, same allowed values)
 5. The final line must be exactly "{cta}" in the last scene (bg cosmic, no chars).
 6. Remove any Sanskrit quote in the caption whose exact wording you cannot verify.
 7. Check every value is from the allowed lists given before: presets, bg, tod, pose, expr, fx, item, music, cue.
+Also: the reel must reveal at least one true detail most viewers have never heard, and the hook must tease it; if it does not, rewrite the hook and the twist.
 Return JSON only."""
 
 
