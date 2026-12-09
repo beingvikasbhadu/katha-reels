@@ -5,6 +5,22 @@ Every version is saved in git as a **tag** (a permanent bookmark of the exact co
 
 ---
 
+## v3 — shadow-puppet theatre (approved prototype, NOT live yet)
+
+**Saved as:** git tag `v3`, code in `shadow_v3/` (see its README). **Prototype video:** `stories/nachiketa/reel_shadow_v3.mp4` on the PC.
+**Status:** the look is approved (9 Dec 2026), but the page still posts **v2** — the prototype can only make the Nachiketa story so far.
+
+| Part | v3 compared with v2 |
+|---|---|
+| **Picture** | New: the story is a **shadow-puppet show** — carved, coloured hide puppets on sticks pressed against a white cloth, lit by oil lamps from behind. The lamps tell the story (the curse snuffs them, Yama puts them all out, the boy's inner flame relights them). Every action lands on a spoken word (the father points on "जा!", the gold appears on "सोना"). It opens on the climax as a hook, and ends by pulling back to the theatre with an "अनसुनी कथाएँ — फ़ॉलो करें" plaque. |
+| **Captions** | New: one short phrase at a time at the top (above Instagram's buttons), each word lights up as it is spoken, a small seal names the speaker (नचिकेता / पिता / यमराज). |
+| **Story, voice, music, posting** | Same as v2 (Gemini story, Fenrir storyteller, real music with credit, 3 posts a day). |
+
+**To make v3 the posting format:** build the automatic version first (a puppet library, set pieces, and rendering on GitHub — see `shadow_v3/README.md`).
+Then v3 replaces `style_auto` in `make_reel.py`, and v2 stays available as the fallback.
+
+---
+
 ## v1 — the original format (live from 7 Dec 2026 to 9 Dec 2026)
 
 **Saved as:** git tag `v1` → commit `e028c0a` (9 Dec 2026, right after the *Sudama* reel was posted).

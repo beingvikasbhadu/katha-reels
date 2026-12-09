@@ -26,3 +26,4 @@ stories/*/timings*.json
 stories/*/script_v*.json
 stories/*/scenes.json
 !music_tracks/*.mp3
+!shadow_v3/fonts/
