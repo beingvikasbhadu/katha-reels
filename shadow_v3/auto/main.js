@@ -342,8 +342,8 @@ function drawFx(t, Cm, z) {
     if (f.fx === 'arrows') { tr.save(); tr.setTransform(1, 0, 0, 1, 0, 0); tr.globalCompositeOperation = 'multiply'; tr.globalAlpha = a;
       for (let k = 0; k < 7; k++) { const per = 1.4 + r(), u = ((t + r() * 5) % per) / per, y0 = 200 + r() * 800, dir = r() > .5 ? 1 : -1; tr.save(); tr.translate(dir > 0 ? -150 + u * (W + 300) : W + 150 - u * (W + 300), y0 + u * 160 - 80 * Math.sin(Math.PI * u)); tr.rotate((dir > 0 ? 0 : Math.PI) + (u - .5) * .5 * dir); tr.drawImage(ARROW, -70, -12); tr.restore(); } tr.restore(); }
     if (f.fx === 'smoke' || f.fx === 'dust') { tr.save(); tr.setTransform(1, 0, 0, 1, 0, 0); tr.globalCompositeOperation = 'multiply';
-      for (let k = 0; k < 7; k++) { const x = (r() * W + t * (f.fx === 'dust' ? 30 : 8) * (r() - .3)) % (W + 400) - 200, y = H * (.35 + r() * .5) - (f.fx === 'smoke' ? (t * 25 + r() * 400) % 500 : 0), R0 = 160 + r() * 160;
-        const gr = tr.createRadialGradient(x, y, 0, x, y, R0); const col = f.fx === 'dust' ? '150,110,70' : '90,80,80'; gr.addColorStop(0, `rgba(${col},${.35 * a})`); gr.addColorStop(1, `rgba(${col},0)`); tr.fillStyle = gr; tr.fillRect(x - R0, y - R0, R0 * 2, R0 * 2); } tr.restore(); }
+      for (let k = 0; k < (f.fx === 'dust' ? 4 : 7); k++) { const x = (r() * W + t * (f.fx === 'dust' ? 30 : 8) * (r() - .3)) % (W + 400) - 200, y = H * (.35 + r() * .5) - (f.fx === 'smoke' ? (t * 25 + r() * 400) % 500 : 0), R0 = 160 + r() * 160;
+        const gr = tr.createRadialGradient(x, y, 0, x, y, R0); const col = f.fx === 'dust' ? '150,110,70' : '90,80,80'; gr.addColorStop(0, `rgba(${col},${(f.fx === 'dust' ? .16 : .3) * a})`); gr.addColorStop(1, `rgba(${col},0)`); tr.fillStyle = gr; tr.fillRect(x - R0, y - R0, R0 * 2, R0 * 2); } tr.restore(); }
     if (f.fx === 'fire') { for (const x of [600, 1320]) place(tr, Cm, pc('fire', (Math.floor(t * 12) + (x > 900 ? 1 : 0)) % 3), x, groundY(x) + 6, { s: .55 * a + .001, alpha: a }); }
     if (f.fx === 'embers' || f.fx === 'fireflies') { fr.save(); fr.setTransform(1, 0, 0, 1, 0, 0); fr.globalCompositeOperation = 'lighter';
       for (let k = 0; k < 40; k++) { const x = (r() * W + 30 * Math.sin(t * (.6 + r()) + k)) % W, y = f.fx === 'embers' ? H - ((r() * H + t * (60 + r() * 80)) % H) : H * (.3 + .5 * r()) + 20 * Math.sin(t + k), tw = f.fx === 'fireflies' ? .5 + .5 * Math.sin(t * 3 + k * 1.7) : 1;
@@ -366,7 +366,7 @@ function drawScreen(t, Cm) {
   }
   // title plaque after the hook line, cards on their lines
   const tt0 = L[0].t1 - .1; if (t >= tt0 && t < tt0 + 3.2) { const m = t < tt0 + 2.5 ? pressOn(t, tt0) : liftOff(t, tt0 + 2.5); if (!m.gone) { const cm = camRaw(t); place(tr, Cm, TITLE, cm[0], cm[1] - 560 / cm[2] + 60, { s: Math.min(.62, 900 / (1040 * cm[2])) * m.s, alpha: m.alpha, blur: m.blur }); } }
-  for (const c of CARDQ) if (t >= c.t0 && t < c.t1 + .6) { const m = t < c.t1 ? pressOn(t, c.t0) : liftOff(t, c.t1); if (!m.gone) { const cm = camRaw(t), cw = CARDS[c.text].w; place(tr, Cm, CARDS[c.text], cm[0], cm[1] - 330 / cm[2], { s: Math.min(.7 / (cm[2] / 1.4), 880 / (cw * cm[2])) * m.s, alpha: m.alpha, blur: m.blur }); } }
+  for (const c of CARDQ) if (t >= c.t0 && t < c.t1 + .6) { const m = t < c.t1 ? pressOn(t, c.t0) : liftOff(t, c.t1); if (!m.gone) { const cm = camRaw(t), cw = CARDS[c.text].w; place(tr, Cm, CARDS[c.text], cm[0], cm[1] - 470 / cm[2], { s: Math.min(.7 / (cm[2] / 1.4), 880 / (cw * cm[2])) * m.s, alpha: m.alpha, blur: m.blur }); } }
   // hanging pieces, lowered on strings
   for (const h of HANG) if (t >= h.t0 && t < h.t1 + .7) {
     const pz = item(h.item); if (!pz) continue; const cm = camRaw(t), x = cm[0] + (h.n > 1 ? (h.j - (h.n - 1) / 2) * 190 : 120), drop = back(seg(t, h.t0, h.t0 + .7), 1.4), up = ei(seg(t, h.t1, h.t1 + .6));
