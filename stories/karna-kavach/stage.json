@@ -1,0 +1,181 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "hips",
+     "word": 12
+    }
+   ],
+   "hang": [
+    {
+     "item": "kavach",
+     "word": 1
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "lift",
+     "word": 7
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "meditate",
+     "word": 2
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 0
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "pray",
+     "word": 2
+    },
+    {
+     "id": "brahmin",
+     "act": "walk",
+     "word": 11
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "brahmin",
+     "act": "ask",
+     "word": 6
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "offer",
+     "word": 0
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "brahmin",
+     "act": "point",
+     "word": 5,
+     "target": "karna"
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "think",
+     "word": 12
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 11
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "heart",
+     "word": 7
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "bow",
+     "word": 7
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "give",
+     "word": 14,
+     "target": "brahmin"
+    }
+   ],
+   "hang": [
+    {
+     "item": "kavach",
+     "word": 8
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "kneel",
+     "word": 1
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "bow",
+     "word": 4
+    }
+   ]
+  },
+  "13": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "bow",
+     "word": 11
+    }
+   ]
+  },
+  "14": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "bless",
+     "word": 10,
+     "target": "karna"
+    }
+   ]
+  },
+  "15": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "heart",
+     "word": 9
+    }
+   ]
+  }
+ },
+ "model": "gemini-flash-latest"
+}
