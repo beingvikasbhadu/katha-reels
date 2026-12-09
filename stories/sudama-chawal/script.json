@@ -1,0 +1,358 @@
+{
+ "title": "सुदामा के चावल",
+ "source": "श्रीमद्भागवत पुराण, दशम स्कंध",
+ "keywords": [
+  "सुदामा",
+  "श्रीकृष्ण",
+  "चावल",
+  "द्वारका",
+  "रुक्मिणी",
+  "वैभव",
+  "प्रेम",
+  "भक्ति"
+ ],
+ "cast": {
+  "krishna": {
+   "preset": "krishna",
+   "name": "श्री कृष्ण"
+  },
+  "sudama": {
+   "body": "elder",
+   "skin": "wheat",
+   "head": "shikha",
+   "dhoti": "grey",
+   "top": "none",
+   "beard": "white",
+   "mustache": true,
+   "jewelry": "none",
+   "name": "सुदामा"
+  },
+  "rukmini": {
+   "preset": "queen",
+   "name": "रुक्मिणी"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "palace",
+   "tod": "day",
+   "music": "epic",
+   "fx": [
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "sudama",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "krishna",
+     "at": "right",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "village",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "sudama",
+     "at": "center",
+     "size": "close",
+     "pose": "think",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "court",
+   "tod": "day",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "sudama",
+     "at": "left",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "krishna",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "court",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "sudama",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "krishna",
+     "at": "center",
+     "size": "medium",
+     "pose": "hold",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "rukmini",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "palace",
+   "tod": "dawn",
+   "music": "triumph",
+   "fx": [
+    "coins"
+   ],
+   "chars": [
+    {
+     "id": "sudama",
+     "at": "center",
+     "size": "close",
+     "pose": "arms_up",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "दो मुट्ठी चावल के बदले | कृष्ण ने दोनों लोक लुटा दिए!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "wide",
+   "card": "मित्र-प्रेम"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "दरिद्र सुदामा के घर अन्न न था, | पत्नी ने माँगकर चिड़वे बाँधे।",
+   "pause": 250,
+   "cue": "rewind",
+   "pose": {
+    "sudama": "weep"
+   },
+   "expr": {
+    "sudama": "sad"
+   },
+   "focus": "sudama"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "द्वारका पहुँचकर | संकोच में सुदामा वो पोटली छिपाने लगे।",
+   "pause": 250,
+   "pose": {
+    "sudama": "ask"
+   },
+   "expr": {
+    "sudama": "weary"
+   },
+   "focus": "sudama"
+  },
+  {
+   "scene": "s3",
+   "who": "sudama",
+   "text": "मन में सोचा— | 'त्रिलोकीनाथ को यह तुच्छ भेंट कैसे दूँ?'",
+   "pause": 250,
+   "pose": {
+    "sudama": "think"
+   },
+   "expr": {
+    "sudama": "fear"
+   },
+   "focus": "sudama"
+  },
+  {
+   "scene": "s3",
+   "who": "krishna",
+   "text": "कान्हा मुस्कुराए— | 'सखा! भाभी का भेजा उपहार क्यों छिपा रहे हो?'",
+   "pause": 250,
+   "pose": {
+    "krishna": "point"
+   },
+   "expr": {
+    "krishna": "smile"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "कृष्ण ने पोटली छीनी | और प्रेम से एक मुट्ठी चावल खाए!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "krishna": "hold",
+    "sudama": "namaste"
+   },
+   "expr": {
+    "krishna": "smile",
+    "sudama": "surprised"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "पहली मुट्ठी पर | धरती का सारा वैभव सौंप दिया...",
+   "pause": 250,
+   "pose": {
+    "krishna": "bless"
+   },
+   "expr": {
+    "krishna": "smile"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "...और दूसरी मुट्ठी पर | पूरा स्वर्ग उनके नाम कर दिया!",
+   "pause": 250,
+   "pose": {
+    "krishna": "heart"
+   },
+   "expr": {
+    "krishna": "serene"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "जैसे ही तीसरी मुट्ठी उठाई, | रुक्मिणी ने प्रभु का हाथ थाम लिया!",
+   "pause": 300,
+   "cue": "riser",
+   "punch": true,
+   "pose": {
+    "rukmini": "stop",
+    "krishna": "hold"
+   },
+   "expr": {
+    "rukmini": "surprised",
+    "krishna": "smile"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "क्योंकि तीसरा दाना खाते ही | भगवान खुद सुदामा के हो जाते!",
+   "pause": 350,
+   "cue": "swell",
+   "punch": true,
+   "pose": {
+    "krishna": "bless",
+    "rukmini": "rest"
+   },
+   "expr": {
+    "krishna": "serene",
+    "rukmini": "smile"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "बिना कुछ माँगे लौटे सुदामा, | तो झोपड़ी की जगह सोने का महल था!",
+   "pause": 300,
+   "cue": "dhum",
+   "punch": true,
+   "pose": {
+    "sudama": "arms_up"
+   },
+   "expr": {
+    "sudama": "surprised"
+   },
+   "focus": "sudama",
+   "card": "अकूत ऐश्वर्य"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "ईश्वर वस्तु नहीं, | केवल भक्त के हृदय का भाव देखते हैं।",
+   "pause": 300,
+   "pose": {
+    "sudama": "namaste"
+   },
+   "expr": {
+    "sudama": "serene"
+   },
+   "focus": "sudama"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जब दो मुट्ठी चावल के बदले कन्हैया ने स्वर्ग लुटा दिया! ✨🙏\n\nदरिद्र सुदामा जब कान्हा से मिलने द्वारका पहुँचे, तो भेंट के नाम पर केवल फटे कपड़े में बँधे थोड़े सूखे चिड़वे थे। अंतर्यामी श्रीकृष्ण ने अपने बाल-सखा के प्रेम को स्वीकार किया और बिना कुछ माँगे उन्हें दोनों लोकों का अकूत वैभव प्रदान कर दिया।\n\n\"पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति।\nतदहं भक्त्युपहृतमश्नामि प्रयतात्मनः॥\"\n— श्रीमद्भगवद्गीता (९.२६)\n\nसच्ची मित्रता में धन और स्थिति का कोई मोल नहीं होता—क्या आप इस बात से सहमत हैं? अपने विचार कमेंट्स में ज़रूर बताएं! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#krishna #sudama #shrikrishna #dwarka #bhagavatam #hindumythology #sanatandharma #friendshipgoals #mythologyreels #kahani #devotional #reelsindia #radhakrishna",
+ "id": "sudama-chawal",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
