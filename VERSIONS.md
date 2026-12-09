@@ -5,11 +5,11 @@ Every version is saved in git as a **tag** (a permanent bookmark of the exact co
 
 ---
 
-## v3 — shadow-puppet theatre (automatic, ready — NOT live yet)
+## v3 — shadow-puppet theatre (LIVE from 10 Dec 2026, starting with the 11:00 reel)
 
-**Saved as:** git tag `v3` (the approved Nachiketa prototype); the automatic version is in `shadow_v3/auto/` (see `shadow_v3/README.md`).
+**Saved as:** git tag `v3` (the automatic version, code in `shadow_v3/auto/`, see `shadow_v3/README.md`). The hand-made Nachiketa prototype that the look was approved on is tag `v3-prototype`.
 **Videos on the PC:** `stories/nachiketa/reel_shadow_v3.mp4` (prototype, hand-directed) and `stories/karna-kavach/reel_v3_auto.mp4` (first fully automatic one).
-**Status:** built and tested, but the page still posts **v2** until the switch below is set.
+**Status:** live — repo variable `REEL_VERSION` = `v3` (set 10 Dec 2026, 00:50 IST). To go back, set it to `v2` (see below).
 
 | Part | v3 compared with v2 |
 |---|---|
