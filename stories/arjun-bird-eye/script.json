@@ -1,0 +1,301 @@
+{
+ "title": "चिड़िया की आँख",
+ "source": "महाभारत, आदि पर्व",
+ "keywords": [
+  "द्रोणाचार्य",
+  "अर्जुन",
+  "युधिष्ठिर",
+  "धनुर्विद्या",
+  "एकाग्रता",
+  "लक्ष्य"
+ ],
+ "cast": {
+  "drona": {
+   "preset": "drona",
+   "name": "द्रोणाचार्य"
+  },
+  "yudhishthira": {
+   "preset": "yudhishthira",
+   "name": "युधिष्ठिर"
+  },
+  "arjun": {
+   "preset": "arjun",
+   "name": "अर्जुन"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "forest",
+   "tod": "sunset",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "drona",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "arjun",
+     "at": "right",
+     "size": "medium",
+     "pose": "archer",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "forest",
+   "tod": "day",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "drona",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "yudhishthira",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "forest",
+   "tod": "day",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "drona",
+     "at": "center",
+     "size": "close",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "forest",
+   "tod": "sunset",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "drona",
+     "at": "left",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "arjun",
+     "at": "right",
+     "size": "medium",
+     "pose": "archer",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "forest",
+   "tod": "divine",
+   "music": "triumph",
+   "fx": [
+    "arrows",
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "drona",
+     "at": "left",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "arjun",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "सैकड़ों राजकुमार परीक्षा में उतरे, | पर गुरु द्रोण ने किसी को बाण नहीं चलाने दिया!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "drona"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "गुरु द्रोणाचार्य ने पेड़ पर | एक बनावटी चिड़िया रखी थी।",
+   "pause": 250,
+   "cue": "rewind",
+   "focus": "drona"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "सबसे पहले युधिष्ठिर ने | धनुष पर बाण साधा।",
+   "pause": 200,
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s2",
+   "who": "drona",
+   "text": "युधिष्ठिर! | तुम्हें सामने क्या दिखाई दे रहा है?",
+   "pause": 250,
+   "focus": "drona"
+  },
+  {
+   "scene": "s2",
+   "who": "yudhishthira",
+   "text": "गुरुदेव! | मुझे आप, वृक्ष, भाई | और चिड़िया... सब दिख रहे हैं।",
+   "pause": 300,
+   "focus": "yudhishthira",
+   "pose": {
+    "yudhishthira": "ask"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "drona",
+   "text": "धनुष नीचे रखो, | तुम लक्ष्य नहीं भेद सकते!",
+   "pause": 250,
+   "cue": "hit",
+   "focus": "drona",
+   "pose": {
+    "drona": "stop"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "दुर्योधन समेत सभी राजकुमारों ने | यही उत्तर दिया और पीछे हटे।",
+   "pause": 250,
+   "focus": "drona"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "अंत में धनुर्धर अर्जुन | परीक्षा के लिए आगे आए।",
+   "pause": 250,
+   "cue": "dhum",
+   "focus": "arjun",
+   "prop": "bow"
+  },
+  {
+   "scene": "s4",
+   "who": "drona",
+   "text": "पार्थ! | क्या तुम्हें मैं और वृक्ष दिख रहे हैं?",
+   "pause": 250,
+   "focus": "drona"
+  },
+  {
+   "scene": "s4",
+   "who": "arjun",
+   "text": "नहीं गुरुदेव! | मुझे न वृक्ष दिख रहा है, न आप।",
+   "pause": 250,
+   "focus": "arjun"
+  },
+  {
+   "scene": "s4",
+   "who": "drona",
+   "text": "तो फिर क्या दिख रहा है अर्जुन?",
+   "pause": 250,
+   "focus": "drona"
+  },
+  {
+   "scene": "s4",
+   "who": "arjun",
+   "text": "मुझे केवल और केवल | उस चिड़िया की आँख दिख रही है!",
+   "pause": 300,
+   "punch": true,
+   "focus": "arjun"
+  },
+  {
+   "scene": "s4",
+   "who": "drona",
+   "text": "बाण चलाओ वत्स!",
+   "pause": 200,
+   "cue": "hit",
+   "focus": "drona",
+   "expr": {
+    "drona": "smile"
+   }
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "क्षण भर में तीर सनसनाता निकला | और चिड़िया को भेद दिया!",
+   "pause": 300,
+   "punch": true,
+   "focus": "wide",
+   "fx": [
+    "arrows"
+   ]
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "जिसे लक्ष्य के सिवा कुछ नहीं दिखता, | विजय उसी की होती है।",
+   "pause": 350,
+   "focus": "drona"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "अर्जुन को केवल चिड़िया की आँख ही क्यों दिखी? 🎯🏹\n\nमहाभारत के आदि पर्व में गुरु द्रोणाचार्य ने कौरवों और पांडवों की एकाग्रता की परीक्षा ली। सबने पेड़, पत्ते और गुरु को देखा, लेकिन केवल अर्जुन का ध्यान अपने लक्ष्य पर अडिग था।\n\n\"जिसे लक्ष्य के सिवा कुछ नहीं दिखता, विजय उसी की होती है।\"\n\nक्या आज के दौर में भटकता मन ही हमारी सबसे बड़ी असफलता का कारण है? कमेंट्स में अपनी राय बताएं! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #arjun #dronacharya #hindumythology #sanatandharma #focus #kahani #reelsindia #storytime #motivation #ancientwisdom #indianculture",
+ "id": "arjun-bird-eye",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
