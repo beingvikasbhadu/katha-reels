@@ -19,7 +19,7 @@ const GL = makeGL(document.getElementById('gl'));
 const sample = (R.title || '') + Object.values(R.cast).map(c => c.name || '').join('') + 'अनसुनी कथाएँ';
 await document.fonts.load('400 70px "Tiro Devanagari Hindi"', sample);
 await document.fonts.load('400 120px "Rozha One"', sample);
-const L = R.lines, DUR = R.dur, CTA = R.cta ?? L[L.length - 1].t0;
+const L = R.lines, DUR = R.dur, CTA = R.cta ?? L[L.length - 1].t0, PULL = Math.max(L[Math.max(0, L.length - 2)].t1 - .6, CTA - 2.4);
 
 // ================= puppets (one per look: a line's "set" makes a second puppet from that moment) =================
 const LOOK = {};    // id → [[t, puppetId]]
@@ -188,7 +188,7 @@ L.forEach((l, k) => {
 });
 if (!camKeys.length) camKeys.push([0, [960, 500, 1.3], .1, L[0]]);
 function camRaw(t) {
-  if (t >= CTA - .3) { const v = eio(seg(t, CTA - .3, CTA + 3.2)), c0 = camRaw(CTA - .31); return [lerp(c0[0], 960, v), lerp(c0[1], 300, v), lerp(c0[2], .52, v)]; }
+  if (t >= PULL) { const v = eio(seg(t, PULL, CTA + 1.2)), c0 = camRaw(PULL - .01); return [lerp(c0[0], 960, v), lerp(c0[1], 300, v), lerp(c0[2], .52, v)]; }
   let cur = camKeys[0][1].slice(), k0 = 0;
   for (let i = 0; i < camKeys.length; i++) { const [t0, s, d] = camKeys[i]; if (t < t0) break; k0 = i; const u = eio((t - t0) / d); cur = [lerp(cur[0], s[0], u), lerp(cur[1], s[1], u), lerp(cur[2], s[2], u)]; }
   const [t0, , , l] = camKeys[k0], tEnd = camKeys[k0 + 1] ? camKeys[k0 + 1][0] : CTA;
@@ -278,7 +278,7 @@ function poseOf(id, t) {
   if (l && l.who === id && t < l.t1 + .1) { let n = 0; for (const w of l.words) if (t >= w.s && t < w.s + .3) n = Math.max(n, Math.sin(Math.PI * (t - w.s) / .3)); p.head -= .05 * n; p.y -= 2 * n; }
   // one-shot moves
   for (const s of c.shots) {
-    if (s.kind === 'bow') { const u = Math.sin(Math.PI * seg(t, s.t, s.t + s.d)); p.rot += .35 * u; p.head += .2 * u; }
+    if (s.kind === 'bow') { const u = Math.sin(Math.PI * seg(t, s.t, s.t + s.d)); p.rot += .18 * u * (p.face >= 0 ? 1 : -1); p.head += .16 * u; }
     if (s.kind === 'jolt') { const u = seg(t, s.t - .05, s.t + .25); if (u > 0 && u < 1) p.y -= 14 * Math.sin(Math.PI * u); }
     if (s.kind === 'hit') { const u = seg(t, s.t, s.t + .5); if (u > 0 && u < 1) { p.x -= 26 * p.face * Math.sin(Math.PI * u); p.rot -= .12 * p.face * Math.sin(Math.PI * u); } }
     if (s.kind === 'lunge') { const u = seg(t, s.t - .05, s.t + .7); if (u > 0 && u < 1) { const k = u < .3 ? eo(u / .3) : 1 - ss((u - .3) / .7); p.x += 70 * p.face * k; p.rot += .1 * p.face * k; } }
@@ -301,7 +301,7 @@ function rods(g, r, k, face) {   // soft bamboo rods (no blur filter: cheap on m
 function setLife(b, t) {   // how much of block b's set is on the cloth: pressed on at its start, lifted off when the next block swaps
   const k = blocks.indexOf(b), nx = blocks.slice(k + 1).find(q => q.swap);
   let pk = k; while (pk > 0 && !blocks[pk].swap) pk--;
-  const t0 = blocks[pk].t0, t1 = nx ? nx.t0 : CTA - .2;
+  const t0 = blocks[pk].t0, t1 = nx ? nx.t0 : DUR + 5;
   if (t < t0 - .01) return null;
   if (t >= t1) { const l = liftOff(t, t1 - .25, .55); return l.gone ? null : l; }
   return pk === 0 && t0 < .3 ? { s: 1, blur: 0, alpha: 1 } : pressOn(t, t0 + .05, .55);
@@ -312,15 +312,15 @@ function drawSet(g, Cm, sc, m, t) {
   at(960 * (1 - m.s), 940 * (1 - m.s), { s: m.s, alpha: m.alpha, blur: m.blur });
   const sky = SKY[sc.tod]; if (sky && sc.bg !== 'cosmic') { const [n, x, y, s] = sky, pz = item(n); place(g, Cm, pz, x + 6 * Math.sin(t * .4), y + 4 * Math.sin(t * .9), { s: s * m.s, alpha: m.alpha * .9, blur: m.blur, r: n === 'sun' ? t * .03 : -.1 }); }
   for (const [name, x, y0, s, depth, mode] of S.items) {
-    let p = name === 'fire' ? pc('fire', Math.floor(t * 12) % 3) : pc(name), y = y0 == null ? groundY(x) + 4 : (depth === 'top' ? y0 : groundY(x) + 4 + y0), r = 0, ss_ = s;
+    let p = name === 'fire' ? pc('fire', Math.floor(t * 12) % 3) : pc(name), y = y0 == null ? groundY(x) + 4 : (depth === 'top' || depth === 'sky' ? y0 : groundY(x) + 4 + y0), r = 0, ss_ = s;
     if (mode === 'bob') y += 6 * Math.sin(t * 1.6 + x);
     if (mode === 'roll') y += 8 * Math.sin(t * 1.3 + x * .01);
     if (mode === 'spin') r = t * .08;
     if (mode === 'fire') ss_ = s * (1 + .05 * Math.sin(Math.floor(t * 12) * 1.7));
     if (mode === 'twinkle') ss_ = s * (1 + .02 * Math.sin(t * 2));
     if (depth === 'top') y += 4 * Math.sin(t * 1.1 + x * .01);
-    const a = depth === 'far' ? .55 : 1;
-    place(g, Cm, p, x + (960 - x) * (1 - m.s) * .0, y, { s: ss_ * m.s, alpha: m.alpha * a, blur: m.blur + (depth === 'far' ? 1.2 : 0), r });
+    const a = depth === 'far' || depth === 'sky' ? .55 : 1;
+    place(g, Cm, p, x + (960 - x) * (1 - m.s) * .0, y, { s: ss_ * m.s, alpha: m.alpha * a, blur: m.blur, r });
   }
 }
 const PETAL = (() => { const [c, g] = canvas(40, 40); g.translate(20, 20); g.fillStyle = '#d0607a'; for (let k = 0; k < 5; k++) { g.rotate(Math.PI * 2 / 5); g.beginPath(); g.ellipse(0, -8, 5, 9, 0, 0, 7); g.fill(); } g.fillStyle = '#e0a51e'; g.beginPath(); g.arc(0, 0, 4, 0, 7); g.fill(); return c; })();
@@ -365,8 +365,8 @@ function drawScreen(t, Cm) {
     const m = setLife(blocks[pk], t); if (m) drawSet(tr, Cm, blocks[pk].sc, m, t);
   }
   // title plaque after the hook line, cards on their lines
-  const tt0 = L[0].t1 - .1; if (t >= tt0 && t < tt0 + 3.2) { const m = t < tt0 + 2.5 ? pressOn(t, tt0) : liftOff(t, tt0 + 2.5); if (!m.gone) place(tr, Cm, TITLE, 960, camRaw(t)[1] - 560 / camRaw(t)[2] + 80, { s: .62 * m.s / Math.max(.8, camRaw(t)[2] / 1.4), alpha: m.alpha, blur: m.blur }); }
-  for (const c of CARDQ) if (t >= c.t0 && t < c.t1 + .6) { const m = t < c.t1 ? pressOn(t, c.t0) : liftOff(t, c.t1); if (!m.gone) { const cm = camRaw(t); place(tr, Cm, CARDS[c.text], cm[0], cm[1] - 330 / cm[2], { s: .7 * m.s / (cm[2] / 1.4), alpha: m.alpha, blur: m.blur }); } }
+  const tt0 = L[0].t1 - .1; if (t >= tt0 && t < tt0 + 3.2) { const m = t < tt0 + 2.5 ? pressOn(t, tt0) : liftOff(t, tt0 + 2.5); if (!m.gone) { const cm = camRaw(t); place(tr, Cm, TITLE, cm[0], cm[1] - 560 / cm[2] + 60, { s: Math.min(.62, 900 / (1040 * cm[2])) * m.s, alpha: m.alpha, blur: m.blur }); } }
+  for (const c of CARDQ) if (t >= c.t0 && t < c.t1 + .6) { const m = t < c.t1 ? pressOn(t, c.t0) : liftOff(t, c.t1); if (!m.gone) { const cm = camRaw(t), cw = CARDS[c.text].w; place(tr, Cm, CARDS[c.text], cm[0], cm[1] - 330 / cm[2], { s: Math.min(.7 / (cm[2] / 1.4), 880 / (cw * cm[2])) * m.s, alpha: m.alpha, blur: m.blur }); } }
   // hanging pieces, lowered on strings
   for (const h of HANG) if (t >= h.t0 && t < h.t1 + .7) {
     const pz = item(h.item); if (!pz) continue; const cm = camRaw(t), x = cm[0] + (h.n > 1 ? (h.j - (h.n - 1) / 2) * 190 : 120), drop = back(seg(t, h.t0, h.t0 + .7), 1.4), up = ei(seg(t, h.t1, h.t1 + .6));
@@ -396,7 +396,7 @@ function drawScreen(t, Cm) {
     else { const pz = item(f.item); if (pz) { tr.translate(x, y); tr.rotate(u * 6.28 * .25); tr.scale(k * .75, k * .75); tr.drawImage(pz.c, pz.x0, pz.y0, pz.w, pz.h); } }
     tr.restore();
   }
-  if (t >= CTA - .3) { const m = pressOn(t, CTA); place(tr, Cm, SV.follow, 960, -80, { s: m.s, alpha: m.alpha, blur: m.blur }); }
+  if (t >= CTA + .5) { const m = pressOn(t, CTA + .5, .6); place(tr, Cm, SV.follow, 960, -80, { s: m.s, alpha: m.alpha, blur: m.blur }); }
   drawFx(t, Cm, k);
   return anchors;
 }
@@ -408,8 +408,8 @@ function render(t) {
   const lamps = LP.map(([x, y], k) => [x, y - 10, I * fl(t, k) * (k > 6 ? .7 : 1), .5]);
   for (const id of Object.keys(anchors)) { const gw = glowOf(id, t); if (gw > .01 && lamps.length < 10) { const h = anchors[id].head, wx = cam[0] + (h[0] - W / 2) / cam[2], wy = cam[1] + (h[1] - H / 2) / cam[2]; lamps.push([wx, wy - 20, .09 * gw * I, 16]); } }
   const nEff = lamps.reduce((a, l) => a + l[2], 0);
-  if (cam[2] < .95) { drawFrameV(fr, Cm, clamp(nEff, .2, 3) / 1.5); drawAudienceV(fr, ss(seg(t, CTA + 1.2, CTA + 3.2)) * .92, t); }
-  if (!qs.get('nocap')) drawCaps(fr, R.caps, t, W, NAMES);
+  if (cam[2] < .95) { drawFrameV(fr, Cm, clamp(nEff, .2, 3) / 1.5); drawAudienceV(fr, ss(seg(t, CTA + .4, CTA + 1.8)) * .92, t); }
+  if (!qs.get('nocap') && t < CTA - .05) drawCaps(fr, R.caps, t, W, NAMES);
   const fade = t > DUR - .5 ? ss(seg(t, DUR - .5, DUR - .03)) : 0;
   GL.render(trc, frc, { lamps, cam, rect: CLOTH, sigB: 700, sigC: 120, amb: .3, time: t, expo: .9 / Math.sqrt(Math.max(1, nEff)) * lt.ex, lcol: lt.lcol, hotcol: lt.hot,
     vign: .45, sat: 1.1, contrast: .15, bloom: .3 + .15 * clamp((nEff - 4) / 4, 0, 1), fade, fadeCol: [0, 0, 0],

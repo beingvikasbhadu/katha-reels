@@ -187,7 +187,7 @@ const P = {
 const PC = {}; export const pc = (n, v) => { const k = v == null ? n : n + v; return PC[k] || (PC[k] = v == null ? P[n]() : P[n](v)); };
 
 // ——————————— the sets ———————————
-// each item: [piece, x, y (0 = on the ground at x), scale, depth: 'near' | 'far' (faint, behind) | 'top' (hung from above), extra]
+// each item: [piece, x, y (null = on the ground; a number = offset from the ground), scale, depth: 'near' | 'far' (faint, behind) | 'top' (hung from above, y absolute) | 'sky' (faint, y absolute), extra]
 const ON = null;
 export const SETS = {
   palace: { ground: 'stone', items: [['palace', 960, ON, 1.25, 'far'], ['pillar', 560, ON, 1, 'near'], ['pillar', 1360, ON, 1, 'near'], ['torana', 960, 210, 1, 'top']] },
@@ -204,10 +204,10 @@ export const SETS = {
   cave: { ground: 'stone', items: [['rockarch', 960, ON, 1, 'near'], ['fire', 1220, 0, .45, 'near', 'fire']] },
   battlefield: { ground: 'battle', items: [['chariot', 1300, ON, .8, 'near'], ['banner', 600, ON, .9, 'near'], ['banner', 1150, ON, .7, 'far'], ['arrows', 820, ON, .9, 'near'], ['arrows', 1400, ON, .7, 'near']] },
   yamlok: { ground: 'dark', items: [['yamagate', 560, ON, .9, 'near'], ['fire', 1380, 0, .5, 'near', 'fire']] },
-  devlok: { ground: 'cloud', items: [['palace', 960, -120, 1.1, 'far'], ['mandala', 960, 360, .9, 'far', 'spin'], ['pillar', 570, ON, .95, 'near'], ['pillar', 1350, ON, .95, 'near']] },
+  devlok: { ground: 'cloud', items: [['palace', 960, -120, 1.1, 'far'], ['mandala', 960, 360, .9, 'sky', 'spin'], ['pillar', 570, ON, .95, 'near'], ['pillar', 1350, ON, .95, 'near']] },
   lanka: { ground: 'sand', items: [['towers', 960, ON, 1.05, 'far'], ['palm', 600, ON, .9, 'near'], ['palm', 1340, ON, .85, 'near']] },
-  cosmic: { ground: 'cloud', items: [['stars', 960, 380, 1.2, 'far', 'twinkle'], ['mandala', 960, 420, 1, 'far', 'spin']] },
-  night: { ground: 'grass', items: [['tree', 600, ON, 1, 'near'], ['tree', 1360, ON, .9, 'near'], ['stars', 960, 300, 1, 'far', 'twinkle']] },
+  cosmic: { ground: 'cloud', items: [['stars', 960, 380, 1.2, 'sky', 'twinkle'], ['mandala', 960, 420, 1, 'sky', 'spin']] },
+  night: { ground: 'grass', items: [['tree', 600, ON, 1, 'near'], ['tree', 1360, ON, .9, 'near'], ['stars', 960, 300, 1, 'sky', 'twinkle']] },
   plain: { ground: 'grass', items: [['tree', 1340, ON, .8, 'far'], ['reeds', 620, ON, .7, 'near']] }
 };
 // sky piece by time of day: [item name, x, y, scale]
