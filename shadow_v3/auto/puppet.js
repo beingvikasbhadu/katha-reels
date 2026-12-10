@@ -17,7 +17,8 @@ const hex = ([r, g, b]) => '#' + [r, g, b].map(v => Math.round(Math.max(0, Math.
 const SKIN = { fair: [214, 158, 104], wheat: [204, 140, 84], brown: [184, 118, 68], dark: [140, 88, 54], blue: [74, 122, 196], lightblue: [112, 164, 214], shiva: [148, 176, 204],
   yama: [62, 92, 128], green: [86, 130, 84], purple: [110, 70, 124], red: [176, 70, 56], gold: [232, 176, 80], orange: [210, 112, 50], grey: [124, 122, 126] };
 const CLOTH = { black: '#3a2626', blue: '#2a5690', brown: '#6b3a1c', cream: '#e6d2a0', gold: '#c98a26', green: '#236e3a', grey: '#7a7470', maroon: '#7e1a14', orange: '#d9541c',
-  pink: '#cc5c78', purple: '#6a3a7a', red: '#b8211a', saffron: '#d65a12', teal: '#22647e', tiger: '#d9861c', white: '#ece0c2', yellow: '#dc9d1e' };
+  pink: '#cc5c78', purple: '#6a3a7a', red: '#b8211a', saffron: '#d65a12', teal: '#22647e', tiger: '#d9861c', white: '#ece0c2', yellow: '#dc9d1e',
+  orpiment: '#e3b94a' };   // orpiment: v5's matte yellow (gold-dyed clothes stay pigment, gold leaf is kept for ornaments)
 const VERM = '#b8211a', GOLD = DYE.gold, INK = DYE.ink;
 const dark = (h, k = .78) => { const n = parseInt(h.slice(1), 16); return hex([(n >> 16) * k, ((n >> 8) & 255) * k, (n & 255) * k]); };
 

@@ -5,6 +5,25 @@ Every version is saved in git as a **tag** (a permanent bookmark of the exact co
 
 ---
 
+## v5 — pure Gilded Illumination (BUILT, not live yet — waiting for approval)
+
+**Code:** `shadow_v3/illum/` (see `shadow_v3/README.md`). Will be saved as git tag `v5` when it goes live.
+**Test video on the PC:** `stories/karna-kavach/reel_v5_test.mp4`.
+**Status:** not posting. The bot still posts v3 until `REEL_VERSION` is set to `v5`.
+
+| Part | v5 compared with v4 |
+|---|---|
+| **Picture** | The whole frame is one gilded miniature painting, as in the gallery style: a **patterned border** (vermilion and ultramarine panels with a white zigzag, gold fillets and corner blocks) always around the frame; a **painted world** behind every scene — granular ultramarine sky with gold stars and scalloped clouds, clusters of stepped leaning rock spires, rolling hills with white-lead flowers, round trees with gold fruit, little pavilions, a river, sea or cloud bank depending on the background; a gold sun with rays, a crescent moon; heaven scenes on a punched gold ground. |
+| **Figures** | Painted as one body with one ink outline (no puppet joints), white-lead pearls on hems and jewellery, gold-dyed clothes turned to matte yellow; gods carry a **gold roundel** ringed with vermilion and pearls behind them. |
+| **Gold** | Kept for halos, crowns, ornaments, the sun, stars and the border; it shines only when a band of light crosses it or near a god. |
+| **Camera** | Stands further back, so figures live inside the painted world. |
+| **Captions, ending, story, voice, music, acting** | Same as v4 (scroll captions, pull-back with the follow board). |
+
+### Switch
+`REEL_VERSION` = `v5`. Try once without posting: Actions → *daily-reel* → Run workflow → `reel_version` = `v5`, `dry_run` ticked.
+
+---
+
 ## v4 — gold painting, first take (SAVED, never posted)
 
 **Saved as:** git tag `v4` (commit `7f64e75`). Code: `shadow_v3/gilded/` (see `shadow_v3/README.md`).

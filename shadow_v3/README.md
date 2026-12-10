@@ -45,3 +45,13 @@ The same story engine (`plan.py`, `director.py`, `build/v3/reel.json`, acting, c
 - `gilded/main.js` is generated: `python shadow_v3/gilded/build.py` (takes `auto/main.js` and swaps in the painted parts). Rebuild after editing either.
 - Stills: `node shadow_v3/render.mjs --page gilded/index.html --data stories/<id>/build/v3/reel.json --stills 5,20,40 --stills-dir shadow_v3/out/g4`
 - Model sheet: `--page gilded/sheet.html --data shadow_v3/out/presets.json --stills 0,1,2,3`
+
+## v5 — pure Gilded Illumination (`shadow_v3/illum/`, `REEL_VERSION=v5`)
+Same story engine again; the picture follows the gallery's Gilded Illumination rules:
+- `illum/paint.js` (imported first): painted pieces; slits → ink, small round holes → white-lead pearls, larger cuts → the pigment's dark,
+  plaque lettering → gold. While a character is built (`MODE.figure`), pieces get no outline: the player outlines the whole figure per frame.
+- `illum/world.js`: the painted world per background (`LAND`) and sky per time of day (`SKYG`, `SUN`), and the screen border.
+- `illum/render_part.js`: brush-laid scene changes, made-things-only set pieces, `drawFigure` (one body, rim, white lead, one outline),
+  gold-light pass, scroll captions. `illum/build.py` generates `illum/main.js` from `auto/main.js` (also: roundel halos, matte yellow clothes,
+  wider camera, higher closing frame).
+- Stills: `node shadow_v3/render.mjs --page illum/index.html --data stories/<id>/build/v3/reel.json --stills 5,20,40 --stills-dir shadow_v3/out/g5`
