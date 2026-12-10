@@ -1,0 +1,161 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "yama",
+     "act": "point",
+     "word": 0
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "yama",
+     "act": "think",
+     "word": 5
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "mandavya",
+     "act": "meditate",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "diya",
+     "word": 3
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "mandavya",
+     "act": "think",
+     "word": 1
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "soldier",
+     "act": "strike",
+     "word": 0,
+     "target": "mandavya"
+    },
+    {
+     "id": "mandavya",
+     "act": "fall",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "sword",
+     "word": 8
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "mandavya",
+     "act": "walk",
+     "word": 11
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "mandavya",
+     "act": "ask",
+     "word": 0,
+     "target": "yama"
+    },
+    {
+     "id": "mandavya",
+     "act": "weep",
+     "word": 11
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "yama",
+     "act": "point",
+     "word": 0,
+     "target": "mandavya"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "mandavya",
+     "act": "stop",
+     "word": 8,
+     "target": "yama"
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 1
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "mandavya",
+     "act": "lift",
+     "word": 6
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "mandavya",
+     "act": "point",
+     "word": 3,
+     "target": "yama"
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "vidura",
+     "act": "pray",
+     "word": 6
+    }
+   ],
+   "hang": [
+    {
+     "item": "crown",
+     "word": 7
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "vidura",
+     "act": "think",
+     "word": 4
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.6-flash"
+}

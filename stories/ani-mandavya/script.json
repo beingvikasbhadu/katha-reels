@@ -1,0 +1,295 @@
+{
+ "title": "यमराज को ऋषि श्राप",
+ "source": "महाभारत, आदि पर्व",
+ "keywords": [
+  "यमराज",
+  "माण्डव्य",
+  "श्राप",
+  "विदुर",
+  "महाभारत",
+  "धर्मराज",
+  "दंड",
+  "अधर्म"
+ ],
+ "cast": {
+  "mandavya": {
+   "preset": "sage",
+   "name": "महर्षि माण्डव्य"
+  },
+  "yama": {
+   "preset": "yama",
+   "name": "यमराज"
+  },
+  "soldier": {
+   "preset": "soldier",
+   "name": "सैनिक"
+  },
+  "vidura": {
+   "preset": "brahma_sage",
+   "name": "महात्मा विदुर"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "yamlok",
+   "tod": "night",
+   "music": "epic",
+   "fx": [
+    "fire"
+   ],
+   "chars": [
+    {
+     "id": "yama",
+     "at": "center",
+     "size": "close",
+     "pose": "rest",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "ashram",
+   "tod": "day",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "mandavya",
+     "at": "center",
+     "size": "close",
+     "pose": "dhyana",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "forest",
+   "tod": "storm",
+   "music": "tense",
+   "fx": [
+    "lightning"
+   ],
+   "chars": [
+    {
+     "id": "mandavya",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "soldier",
+     "at": "right",
+     "size": "medium",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false,
+     "enter": "right"
+    }
+   ]
+  },
+  "s4": {
+   "bg": "yamlok",
+   "tod": "divine",
+   "music": "anger",
+   "fx": [
+    "fire"
+   ],
+   "chars": [
+    {
+     "id": "mandavya",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "yama",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "palace",
+   "tod": "day",
+   "music": "triumph",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "vidura",
+     "at": "center",
+     "size": "close",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "यमराज को एक मनुष्य का श्राप क्यों सहना पड़ा?",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "yama"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "महाभारत का यह सच | आपका होश उड़ा देगा!",
+   "pause": 250,
+   "focus": "yama"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "महर्षि माण्डव्य | अपने आश्रम में | मौन व्रत में लीन थे।",
+   "pause": 250,
+   "cue": "rewind",
+   "focus": "mandavya"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "तभी चोरों ने | चोरी का माल | उनके आश्रम में छिपा दिया।",
+   "pause": 250,
+   "focus": "mandavya"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "सैनिकों ने | निरपराध ऋषि को ही चोर समझकर | शूल पर चढ़ा दिया!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "focus": "soldier"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "योगबल से जीवित रहकर | माण्डव्य ऋषि | सीधे धर्मराज यमराज के पास पहुंचे।",
+   "pause": 300,
+   "cue": "dhum",
+   "focus": "mandavya"
+  },
+  {
+   "scene": "s4",
+   "who": "mandavya",
+   "text": "धर्मराज! | मैंने ऐसा कौन सा पाप किया | जो मुझे यह क्रूर दंड मिला?",
+   "pause": 300,
+   "pose": {
+    "mandavya": "point"
+   },
+   "expr": {
+    "mandavya": "angry"
+   },
+   "focus": "mandavya"
+  },
+  {
+   "scene": "s4",
+   "who": "yama",
+   "text": "ऋषिवर! | आपने बचपन में | एक छोटे कीड़े को तिनका चुभोया था।",
+   "pause": 350,
+   "pose": {
+    "yama": "stop"
+   },
+   "expr": {
+    "yama": "stern"
+   },
+   "focus": "yama"
+  },
+  {
+   "scene": "s4",
+   "who": "mandavya",
+   "text": "बारह वर्ष से कम आयु का बालक | अज्ञानी होता है!",
+   "pause": 300,
+   "pose": {
+    "mandavya": "ask"
+   },
+   "expr": {
+    "mandavya": "angry"
+   },
+   "focus": "mandavya"
+  },
+  {
+   "scene": "s4",
+   "who": "mandavya",
+   "text": "छोटी सी भूल की इतनी बड़ी सजा? | यह धर्म नहीं, अधर्म है!",
+   "pause": 350,
+   "cue": "riser",
+   "pose": {
+    "mandavya": "arms_up"
+   },
+   "focus": "mandavya"
+  },
+  {
+   "scene": "s4",
+   "who": "mandavya",
+   "text": "मैं तुम्हें श्राप देता हूँ, | तुम्हें धरती पर | एक शूद्र स्त्री के गर्भ से जन्म लेना होगा!",
+   "pause": 400,
+   "cue": "sting",
+   "punch": true,
+   "pose": {
+    "mandavya": "point"
+   },
+   "focus": "mandavya"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "इसी श्राप के कारण | यमराज को | महात्मा विदुर के रूप में जन्म लेना पड़ा।",
+   "pause": 350,
+   "cue": "swell",
+   "focus": "vidura"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "अनजाने में किया गया अति-दंड भी | पाप बन जाता है।",
+   "pause": 300,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "क्या आप जानते हैं कि महाभारत के परम ज्ञानी विदुर वास्तव में यमराज का अवतार थे? 😱\n\nमहर्षि माण्डव्य की तपस्या और यमराज के श्राप की यह अद्भुत कथा महाभारत के आदि पर्व में आती है। जब सैनिकों ने भूलवश ऋषि को शूल पर चढ़ा दिया, तब ऋषि यमलोक पहुँचे। यमराज ने बताया कि बचपन में एक कीड़े को तिनका चुभोने के कारण उन्हें यह कठोर दंड मिला। अज्ञानता में किए छोटे से अपराध की इतनी बड़ी सजा देखकर ऋषि ने यमराज को धरती पर शूद्र योनि में जन्म लेने का श्राप दे दिया!\n\nक्या बचपन की अनजानी गलती की इतनी बड़ी सजा न्यायसंगत थी? अपनी राय कमेंट्स में बताएं! 👇\n\nऐसी ही अनसुनी पौराणिक कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #yamraj #vidura #sanatandharma #hindumythology #storytime #kahani #reelsindia #sanatan #unheardstories #mythology #indianmythology #puran #vedas",
+ "id": "ani-mandavya",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
