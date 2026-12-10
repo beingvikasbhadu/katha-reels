@@ -5,11 +5,11 @@ Every version is saved in git as a **tag** (a permanent bookmark of the exact co
 
 ---
 
-## v4 — gold painting (BUILT, not live yet — waiting for approval)
+## v4 — gold painting, first take (SAVED, never posted)
 
-**Code:** `shadow_v3/gilded/` (see `shadow_v3/README.md`). Will be saved as git tag `v4` when it goes live.
+**Saved as:** git tag `v4` (commit `7f64e75`). Code: `shadow_v3/gilded/` (see `shadow_v3/README.md`).
 **Test video on the PC:** `stories/karna-kavach/reel_v4_test.mp4`.
-**Status:** not posting. The bot still posts v3 until the repo variable `REEL_VERSION` is set to `v4`.
+**Status:** saved on 10 Dec 2026, not posting. It only partly follows the Gilded Illumination style (painted v3 puppets and sets on flat skies, lots of gold), so v5 rebuilds the picture as a pure Gilded Illumination painting. v4 can still be used: `REEL_VERSION` = `v4`.
 
 | Part | v4 compared with v3 |
 |---|---|
