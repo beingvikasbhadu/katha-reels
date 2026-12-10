@@ -52,8 +52,8 @@ rep("tr.globalCompositeOperation = 'multiply'", "tr.globalCompositeOperation = '
 rep("  tr.setTransform(1, 0, 0, 1, 0, 0); tr.fillStyle = '#fff'; tr.fillRect(0, 0, W, H);\n  const k = Cm[0];\n  place(tr, Cm, SV.base, 0, 0);\n",
     "  const k = Cm[0];\n  drawSky(t, Cm);\n")
 # the camera stands back: the figure lives inside the painted world (as in the gallery's pictures)
-rep("z = clamp(1.95 / Math.sqrt(hh / 460), 1.3, 2.25) * (l.punch ? 1.08 : 1)", "z = clamp(1.4 / Math.sqrt(hh / 460), 1.0, 1.5) * (l.punch ? 1.08 : 1)")
-rep("z = clamp(Math.min(1080 / span, 1250 / tall), 1.12, on.length === 1 ? 1.75 : 1.6)", "z = clamp(Math.min(1080 / span, 1250 / tall), .95, on.length === 1 ? 1.25 : 1.15)")
+rep("z = clamp(1.95 / Math.sqrt(hh / 460), 1.3, 2.25) * (l.punch ? 1.08 : 1)", "z = clamp(1.2 / Math.sqrt(hh / 460), .86, 1.28) * (l.punch ? 1.08 : 1)")
+rep("z = clamp(Math.min(1080 / span, 1250 / tall), 1.12, on.length === 1 ? 1.75 : 1.6)", "z = clamp(Math.min(1080 / span, 1250 / tall), .82, on.length === 1 ? 1.05 : 1)")
 rep("return [lerp(c0[0], 960, v), lerp(c0[1], 300, v), lerp(c0[2], .52, v)];", "return [lerp(c0[0], 960, v), lerp(c0[1], -60, v), lerp(c0[2], .56, v)];")
 rep("function drawSet(g, Cm, sc, m, t) {", "function drawSet_v3(g, Cm, sc, m, t) {")
 i = src.index("const NAMES = Object.fromEntries")

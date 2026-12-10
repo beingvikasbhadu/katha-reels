@@ -56,7 +56,8 @@ function lightField(t, anchors, I) {
     const [hx, hy] = anchors[id].head, R0 = 380 * anchors[id].k, gr = lf.createRadialGradient(hx, hy, 0, hx, hy, R0);
     gr.addColorStop(0, `rgba(255,255,255,${Math.min(1, gw * 1.1)})`); gr.addColorStop(1, 'rgba(255,255,255,0)'); lf.fillStyle = gr; lf.fillRect(hx - R0, hy - R0, 2 * R0, 2 * R0); }
   if (I > 1.02) { any = true; lf.fillStyle = `rgba(255,255,255,${clamp((I - 1) * 1.2, 0, 1)})`; lf.fillRect(0, 0, W, H); }
-  return any;
+  lf.fillStyle = `rgba(255,255,255,${(.34 * (1 - NOWDIM)).toFixed(3)})`; lf.fillRect(0, 0, W, H);   // the resting light on the leaf
+  return true;
 }
 const LITC = (() => { const c = canvas(64, 64)[0], q = c.getContext('2d'), gr = q.createLinearGradient(0, 0, 64, 64); gr.addColorStop(0, '#fff0b0'); gr.addColorStop(.5, '#f2c860'); gr.addColorStop(1, '#ffe49a'); q.fillStyle = gr; q.fillRect(0, 0, 64, 64); return c; })();
 function glintPass(t, anchors, I, lit) {   // lit gold: the leaf under the light rises toward a warm gold (capped, never white), with small star flashes

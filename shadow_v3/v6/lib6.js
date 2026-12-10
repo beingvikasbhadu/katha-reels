@@ -113,8 +113,8 @@ export function leaf(g, path, box, o = {}) {
   gr.addColorStop(.66, 'rgba(90,50,0,.12)'); gr.addColorStop(.84, `rgba(255,236,160,${.22 * k})`); gr.addColorStop(1, 'rgba(90,50,0,.12)');
   g.fillStyle = gr; g.fillRect(box[0], box[1], box[2], box[3]);
   if (d > 0) { g.fillStyle = `rgba(46,28,10,${.34 * d})`; g.fillRect(box[0] - 2, box[1] - 2, box[2] + 4, box[3] + 4); g.fillStyle = `rgba(30,44,90,${.09 * d})`; g.fillRect(box[0] - 2, box[1] - 2, box[2] + 4, box[3] + 4); }
-  if (d < .6) { g.fillStyle = `rgba(255,206,96,${(.2 * (1 - d / .6)).toFixed(3)})`; g.fillRect(box[0] - 2, box[1] - 2, box[2] + 4, box[3] + 4); }   // burnished leaf at rest reads warm and bright
-  g.globalAlpha = .45; g.fillStyle = g.__sp; g.fillRect(box[0], box[1], box[2], box[3]); g.globalAlpha = 1;
+  if (d < .6) { g.fillStyle = `rgba(255,214,100,${(.34 * (1 - d / .6)).toFixed(3)})`; g.fillRect(box[0] - 2, box[1] - 2, box[2] + 4, box[3] + 4); }   // burnished leaf at rest reads warm and bright
+  g.globalAlpha = .3; g.fillStyle = g.__sp; g.fillRect(box[0], box[1], box[2], box[3]); g.globalAlpha = 1;
   if (o.rim !== false) { g.strokeStyle = 'rgba(110,60,5,.5)'; g.lineWidth = o.rimW || 5; g.stroke(path); }
   g.restore();
   if (o.line !== false) ink(g, path, o.lw || 2.2, o.stroke || INK);

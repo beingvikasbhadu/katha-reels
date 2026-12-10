@@ -13,8 +13,8 @@ const PALE = { lil: ['#cbc1de', '#9a8fb7', '#efeaf7'], az: ['#abc7db', '#7599b5'
 const MIDP = { ve: [VERDI, VERDI_D, '#9fd8c0'], ro: ['#d4877c', '#94503f', '#f4c4b6'], az: ['#5f93b8', '#38668a', '#b7d6ea'], li: [LILAC, LILAC_D, LILAC_L], sn: ['#dfe6f2', '#9aaac4', '#ffffff'], dk: ['#4e3e5e', '#2a2036', '#7a6a8a'] };
 // sky grounds per time of day: [ground dark, ground light, gold stars, white dots, horizon band, gold rest (DIM)]
 export const SKY6 = {
-  day: { g: ['#1c2a86', '#4a64c0'], stars: 60, dots: 160, dim: 0 }, dawn: { g: ['#1c2a86', '#4a64c0'], stars: 40, dots: 120, band: ['#e6a07a', '#f4c8a8'], dim: 0, sunY: 560 },
-  sunset: { g: ['#16206e', '#38489e'], stars: 50, dots: 140, band: ['#c8503a', '#e8805a'], dim: .1, sunY: 600 }, night: { g: ['#0c1444', '#26348a'], stars: 110, dots: 260, dim: .45, moon: 1 },
+  day: { g: ['#1c2a86', '#4a64c0'], stars: 110, dots: 340, dim: 0 }, dawn: { g: ['#1c2a86', '#4a64c0'], stars: 90, dots: 300, band: ['#e6a07a', '#f4c8a8'], dim: 0, sunY: 560 },
+  sunset: { g: ['#16206e', '#38489e'], stars: 100, dots: 320, band: ['#c8503a', '#e8805a'], dim: .1, sunY: 600 }, night: { g: ['#0c1444', '#26348a'], stars: 150, dots: 420, dim: .45, moon: 1 },
   storm: { g: ['#262a50', '#4a5080'], stars: 0, dots: 40, dim: .35, storm: 1 }, divine: { gold: 1, dim: 0 }, blood: { g: ['#360c0a', '#6e2418'], stars: 40, dots: 80, dim: .3, sunY: 420 }
 };
 const L = o => ({ meadow: [VERD, VERD_D], humps: ['#2a6136', '#326f3d', '#3a7a44'], far: [['lil', 'az'], ['ro', 'lil', 'az']], mid: [['ve', 'az', 'li'], ['ro', 've']], trees: 8, cyp: 4, path: 1, ...o });
@@ -203,7 +203,7 @@ export function paintWorld(g, bg, tod, seed = 1) {
       pearlLine(g, [[x0, GROUND - 322], [x1, GROUND - 322]], 22, 2.4, .7); }
     for (let i = 0; i < K.dots; i++) { const x = lerp(x0, x1, R()), y = y0 + Math.pow(R(), 1.2) * (GROUND - 300 - y0); triad(g, x, y, 2.6 + R() * 1.4, .5, R() * TAU); }
     const stars = []; let guard = 0;
-    while (stars.length < K.stars && guard++ < 5000) { const x = lerp(x0 + 30, x1 - 30, R()), y = y0 + 40 + Math.pow(R(), 1.25) * (GROUND - 420 - y0); if (stars.some(s => Math.hypot(s.x - x, s.y - y) < 110)) continue;
+    while (stars.length < K.stars && guard++ < 5000) { const x = lerp(x0 + 30, x1 - 30, R()), y = y0 + 40 + Math.pow(R(), 1.25) * (GROUND - 420 - y0); if (stars.some(s => Math.hypot(s.x - x, s.y - y) < 90)) continue;
       const big = R() < .2; stars.push({ x, y, r: big ? 26 + R() * 8 : 12 + R() * 10, rot: R() * .5, n: R() < .3 ? 6 : 8 }); }
     for (const s of stars) drawStar(g, s);
   }
@@ -245,7 +245,7 @@ export function paintWorld(g, bg, tod, seed = 1) {
     if (S.path) { const pts = catmull([[1480, GROUND - 140], [1260, GROUND - 110], [1380, GROUND - 60], [1100, GROUND - 10], [900, GROUND + 14], [620, GROUND + 30], [420, GROUND + 120], [560, GROUND + 380], [420, GROUND + 900]], 8), ws = pts.map((_, i) => lerp(30, 110, i / (pts.length - 1)));
       const pp = tubePath(pts, ws); paint(g, pp, '#ece4d6', '#b9ab98', 7, 2.2); g.save(); g.clip(pp); const Rp = mulberry(4); g.fillStyle = 'rgba(120,100,84,.5)';
       const Lp = arclen(pts); for (let s = 0; s < Lp[Lp.length - 1]; s += 22) { const q = alongPath(pts, Lp, s); g.beginPath(); g.arc(q.x + (Rp() - .5) * 18, q.y + (Rp() - .5) * 10, 2.2 + Rp() * 2, 0, TAU); g.fill(); } g.restore(); }
-    if (S.flowers !== 0) flowersOn(g, R, x0, x1, GROUND - 160, y1, tAt, 900, [WHITE, VERM_L, ROSE, '#9ec1e6']);
+    if (S.flowers !== 0) flowersOn(g, R, x0, x1, GROUND - 160, y1, tAt, 1900, [WHITE, VERM_L, ROSE, '#9ec1e6']);
     else if (S.snow) for (let i = 0; i < 400; i++) triad(g, lerp(x0, x1, R()), lerp(GROUND - 120, y1, R()), 2.4, .9, R() * TAU);
     // buildings on the far meadow
     const bAt = x => tAt(x) + 40;
@@ -264,6 +264,13 @@ export function paintWorld(g, bg, tod, seed = 1) {
     while (trees.length < S.trees + S.cyp && guard++ < 600) { const x = lerp(-60, 1980, R()); if (x > 560 && x < 1360 && R() < .8) continue; if (trees.some(t => Math.abs(t.x - x) < 120)) continue;
       const cyp = trees.filter(t => t.cyp).length < S.cyp && R() < .45; trees.push({ x, y: tAt(x) + 30 + R() * 50, r: cyp ? 36 + R() * 18 : 58 + R() * 40, cyp, seed: trees.length + seed * 13 }); }
     trees.sort((a, b) => a.y - b.y).forEach(t => drawTree(g, t));
+    // the near meadow: flowering bushes and a few trees in front, below where the figures stand (as the gallery fills its foreground)
+    if (S.trees) { const front = [[330, GROUND + 420, 70], [1590, GROUND + 380, 64], [520, GROUND + 760, 58, 1], [1420, GROUND + 820, 76], [760, GROUND + 1040, 50], [1200, GROUND + 1120, 44, 1]];
+      for (const [x, y, r, cyp] of front) drawTree(g, { x, y, r: cyp ? r * .6 : r, cyp: !!cyp, seed: Math.round(x + y) });
+      for (let i = 0; i < 16; i++) { const x = lerp(260, 1660, R()), y = GROUND + 160 + R() * 1100; if (x > 640 && x < 1280 && y < GROUND + 260) continue;
+        const bu = P2(q => { for (let k = 0; k < 4; k++) { const cx = x - 26 + k * 17, cy = y - 16 - (k % 2) * 10; q.moveTo(cx + 18, cy); q.arc(cx, cy, 18, 0, TAU); } });
+        paint(g, bu, VERDI, VERDI_D, 6, 2.2); for (let k = 0; k < 3; k++) { const fx = x - 20 + R() * 46, fy = y - 30 + R() * 22, c = [WHITE, VERM_L, ROSE][k]; g.fillStyle = c; for (let j = 0; j < 5; j++) { const a = j * 1.2566; g.beginPath(); g.arc(fx + Math.cos(a) * 4, fy + Math.sin(a) * 4, 2.6, 0, TAU); g.fill(); } }
+        triad(g, x, y - 26, 2.2, .85, R() * TAU); } }
   }
   if (S.build === 'devlok') { for (const [x, s] of [[500, 1], [1420, 1.05], [960, .7]]) pavilion(g, x, GROUND - 60, s, '#f4ecdc', ROSE, true); }
   if (S.build === 'cosmic') { const lo = P2(q => { for (let k = 0; k < 16; k++) { const a = k / 16 * TAU, x = 960 + Math.cos(a) * 160, y = -300 + Math.sin(a) * 160; q.moveTo(960, -300); q.quadraticCurveTo(960 + Math.cos(a - .2) * 200, -300 + Math.sin(a - .2) * 200, x, y); q.quadraticCurveTo(960 + Math.cos(a + .2) * 200, -300 + Math.sin(a + .2) * 200, 960, -300); } });

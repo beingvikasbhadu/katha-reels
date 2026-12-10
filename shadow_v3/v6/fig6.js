@@ -61,8 +61,8 @@ function hand(g, w, ang, col, open = true) {   // a small mitt along the forearm
 function arm(g, S, sh, tgt, bend, front, sleeve) {
   const r = ik(sh, [sh[0] + tgt[0], sh[1] + tgt[1]], L1, L2 + 16, bend), el = r.e, wr = [r.e[0] + Math.cos(r.ang) * L2, r.e[1] + Math.sin(r.ang) * L2];
   const col = sleeve || S.skinCol, colD = dark(col, .78);
-  const up = tubePath([sh, [lerp(sh[0], el[0], .5), lerp(sh[1], el[1], .5)], el], [24, 21, 17]); paint(g, up, col, colD, 6, 2.2);
-  const fo = tubePath([el, [lerp(el[0], wr[0], .5), lerp(el[1], wr[1], .5)], wr], [17, 14, 12]); paint(g, fo, S.skinCol, dark(S.skinCol, .8), 5, 2.2);
+  const up = tubePath([sh, [lerp(sh[0], el[0], .5), lerp(sh[1], el[1], .5)], el], [21, 18, 15]); paint(g, up, col, colD, 6, 2.2);
+  const fo = tubePath([el, [lerp(el[0], wr[0], .5), lerp(el[1], wr[1], .5)], wr], [15, 12.5, 10.5]); paint(g, fo, S.skinCol, dark(S.skinCol, .8), 5, 2.2);
   if (front) hiLine(g, [[sh[0] - 3, sh[1] + 6], [lerp(sh[0], el[0], .7) - 4, lerp(sh[1], el[1], .7)]], 1.6, .55);
   // armlet and bracelet in leaf (royals and gods), a bead bracelet for others
   const am = [lerp(sh[0], el[0], .42), lerp(sh[1], el[1], .42)], ua = Math.atan2(el[1] - sh[1], el[0] - sh[0]) + Math.PI / 2;
@@ -87,7 +87,7 @@ function legs(g, S, p) {   // shins and feet first, then the dhoti over the thig
   // the dhoti: two draped thighs and a pleated front fall with a border
   const col = S.dhotiCol, colD = dark(col, .72);
   out.forEach(L => { const end = [lerp(L.hip[0], L.knee[0], 1.12), lerp(L.hip[1], L.knee[1], 1.12)];
-    const th = tubePath([[L.hip[0], L.hip[1] - 22], L.hip, [lerp(L.hip[0], L.knee[0], .55), lerp(L.hip[1], L.knee[1], .55)], end], [52, 50, 44, 34]); paint(g, th, col, colD, 8, 2.4);
+    const th = tubePath([[L.hip[0], L.hip[1] - 22], L.hip, [lerp(L.hip[0], L.knee[0], .55), lerp(L.hip[1], L.knee[1], .55)], end], [44, 42, 37, 29]); paint(g, th, col, colD, 8, 2.4);
     if (S.dhoti === 'tiger') { g.save(); g.clip(th); g.strokeStyle = '#3a2010'; g.lineWidth = 4; for (let k = 0; k < 4; k++) { const u = .2 + k * .22, x = lerp(L.hip[0], L.knee[0], u), y = lerp(L.hip[1], L.knee[1], u); g.beginPath(); g.moveTo(x - 20, y - 6); g.quadraticCurveTo(x, y + 6, x + 20, y - 4); g.stroke(); } g.restore(); }
     else { g.save(); g.clip(th); g.strokeStyle = rgbaInk(.35); g.lineWidth = 1.6; for (let k = -1; k <= 1; k++) { g.beginPath(); g.moveTo(L.hip[0] + k * 12, L.hip[1] - 10); g.quadraticCurveTo(lerp(L.hip[0], L.knee[0], .5) + k * 10 + 4, lerp(L.hip[1], L.knee[1], .5), L.knee[0] + k * 8, L.knee[1]); g.stroke(); } g.restore(); }
   });

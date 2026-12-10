@@ -180,10 +180,10 @@ const shotFor = (l, k) => {
   const xs = on.map(id => xAt(id, t)), x0 = Math.min(...xs), x1 = Math.max(...xs);
   const lying = id => keyed(C[id].bk, t, (a, b, u) => u < .5 ? a : b) !== 'stand';
   if (focus && !(l.focus === 'wide') && (on.length > 1 || l.punch)) {
-    const sc = keyed(C[focus].sk, t, mixN), hh = heightOf(focus) * sc, z = clamp(1.4 / Math.sqrt(hh / 460), 1.0, 1.5) * (l.punch ? 1.08 : 1), f = keyed(C[focus].fk, t, mixN);
+    const sc = keyed(C[focus].sk, t, mixN), hh = heightOf(focus) * sc, z = clamp(1.2 / Math.sqrt(hh / 460), .86, 1.28) * (l.punch ? 1.08 : 1), f = keyed(C[focus].fk, t, mixN);
     return [xAt(focus, t) + 50 * f, GROUND - (lying(focus) ? 150 : hh * .62), z];
   }
-  const span = x1 - x0 + 400, tall = Math.max(...on.map(id => heightOf(id) * keyed(C[id].sk, t, mixN))), z = clamp(Math.min(1080 / span, 1250 / tall), .95, on.length === 1 ? 1.25 : 1.15);
+  const span = x1 - x0 + 400, tall = Math.max(...on.map(id => heightOf(id) * keyed(C[id].sk, t, mixN))), z = clamp(Math.min(1080 / span, 1250 / tall), .82, on.length === 1 ? 1.05 : 1);
   return [(x0 + x1) / 2, GROUND - 540 / z - 40, z];
 };
 L.forEach((l, k) => {
@@ -461,7 +461,8 @@ function lightField(t, anchors, I) {
     const [hx, hy] = anchors[id].head, R0 = 380 * anchors[id].k, gr = lf.createRadialGradient(hx, hy, 0, hx, hy, R0);
     gr.addColorStop(0, `rgba(255,255,255,${Math.min(1, gw * 1.1)})`); gr.addColorStop(1, 'rgba(255,255,255,0)'); lf.fillStyle = gr; lf.fillRect(hx - R0, hy - R0, 2 * R0, 2 * R0); }
   if (I > 1.02) { any = true; lf.fillStyle = `rgba(255,255,255,${clamp((I - 1) * 1.2, 0, 1)})`; lf.fillRect(0, 0, W, H); }
-  return any;
+  lf.fillStyle = `rgba(255,255,255,${(.34 * (1 - NOWDIM)).toFixed(3)})`; lf.fillRect(0, 0, W, H);   // the resting light on the leaf
+  return true;
 }
 const LITC = (() => { const c = canvas(64, 64)[0], q = c.getContext('2d'), gr = q.createLinearGradient(0, 0, 64, 64); gr.addColorStop(0, '#fff0b0'); gr.addColorStop(.5, '#f2c860'); gr.addColorStop(1, '#ffe49a'); q.fillStyle = gr; q.fillRect(0, 0, 64, 64); return c; })();
 function glintPass(t, anchors, I, lit) {   // lit gold: the leaf under the light rises toward a warm gold (capped, never white), with small star flashes

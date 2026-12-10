@@ -12,14 +12,16 @@ Every version is saved in git as a **tag** (a permanent bookmark of the exact co
 | v3 | `version_reels/v3_kena-yaksha_posted-10dec-11h.mp4` (first v3 post) |
 | v4 | `version_reels/v4_karna-kavach_test.mp4` (test, never posted) |
 | v5 | `version_reels/v5_karna-kavach_test.mp4` (test, never posted) |
+| v6 | `version_reels/v6_karna-kavach_final.mp4` (final test before going live) |
 
 ---
 
-## v6 — pure Gilded Illumination, built from scratch (BUILT, not live yet — waiting for approval)
+## v6 — pure Gilded Illumination, built from scratch (LIVE from 10 Dec 2026, starting with the 21:00 reel)
 
-**Code:** `shadow_v3/v6/` (see `shadow_v3/README.md`). Will be saved as git tag `v6` when it goes live.
-**Test video on the PC:** `stories/karna-kavach/reel_v6_test.mp4`.
-**Status:** not posting. The bot still posts v3 until `REEL_VERSION` is set to `v6`.
+**Saved as:** git tag `v6`. Code: `shadow_v3/v6/` (see `shadow_v3/README.md`).
+**Reference video:** `version_reels/v6_karna-kavach_final.mp4`.
+**Status:** live — repo variable `REEL_VERSION` = `v6` (set 10 Dec 2026, ~17:00 IST). To go back to the shadow puppets, set it to `v3`.
+**Final polish (10 Dec):** brighter resting gold (a soft light always lies on the leaf), smaller and slimmer figures with a wider camera, a denser sky (more gold stars and white-lead dots), a meadow full of flowers with bushes and trees in front.
 
 | Part | v6 |
 |---|---|
@@ -75,11 +77,11 @@ To try v4 once without changing what posts: Actions → *daily-reel* → Run wor
 
 ---
 
-## v3 — shadow-puppet theatre (LIVE from 10 Dec 2026, starting with the 11:00 reel)
+## v3 — shadow-puppet theatre (live 10 Dec 2026, 11:00 and 18:00 reels; replaced by v6 from 21:00)
 
 **Saved as:** git tag `v3` (the automatic version, code in `shadow_v3/auto/`, see `shadow_v3/README.md`). The hand-made Nachiketa prototype that the look was approved on is tag `v3-prototype`.
 **Videos on the PC:** `stories/nachiketa/reel_shadow_v3.mp4` (prototype, hand-directed) and `stories/karna-kavach/reel_v3_auto.mp4` (first fully automatic one).
-**Status:** live — repo variable `REEL_VERSION` = `v3` (set 10 Dec 2026, 00:50 IST). To go back, set it to `v2` (see below).
+**Status:** not posting since v6 went live. To use it again, set `REEL_VERSION` = `v3`.
 
 | Part | v3 compared with v2 |
 |---|---|
