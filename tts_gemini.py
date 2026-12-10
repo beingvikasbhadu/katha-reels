@@ -26,6 +26,22 @@ TAGS = {"w": "[whispering]", "s": "[slowly]", "f": "[quickly]", "l": "[excited]"
 LOUD = {"father": "[shouting]", "yama": "[shouting]"}
 
 
+def keys():
+    """All Gemini keys, in order: GEMINI_API_KEY, GEMINI_API_KEY_2, GEMINI_API_KEY_3 (env, else .env). Each key's project has its own daily quota."""
+    import os
+    names = ("GEMINI_API_KEY", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3")
+    ks = [os.environ.get(n, "").strip() for n in names]
+    env = ROOT / ".env"
+    if env.exists():
+        for ln in env.read_text(encoding="utf-8").splitlines():
+            n, _, v = ln.strip().partition("=")
+            if n in names and not ks[names.index(n)]: ks[names.index(n)] = v.strip().strip('"')
+    out = []
+    for k in ks:
+        if k and k not in out: out.append(k)
+    return out
+
+
 def key():
     import os
     if os.environ.get("GEMINI_API_KEY"): return os.environ["GEMINI_API_KEY"]
@@ -67,16 +83,24 @@ def tts_model(k):
 TTS_CHAIN = ["gemini-3.1-flash-tts-preview", "gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts", "gemini-3.8-flash-lite-tts", "gemini-2.5-pro-preview-tts"]
 
 
+SPENT = set()   # (key, model) pairs whose daily quota is used up in this run
+
+
 def speak_any(k, model, voice, prompt):
-    """Try the preferred model, then the rest of the chain (daily quota or a safety block just moves on)."""
+    """Try the preferred model on every key (so the approved voice survives one key's daily limit), then the rest of the chain.
+    A daily quota moves on to the next key; a safety block is retried once, then moves on."""
+    ks = [k] + [x for x in keys() if x != k]
     for m in [model] + [x for x in TTS_CHAIN if x != model]:
-        for attempt in range(2):
-            try:
-                return speak(k, m, voice, prompt), m
-            except SystemExit as e:
-                msg = str(e); print(f"  {m} failed: {msg[:110]}", flush=True)
-                if "DAILY" in msg or "limit" in msg or "404" in msg: break
-    raise SystemExit("all Gemini TTS models failed")
+        for ki, kk in enumerate(ks):
+            if (kk, m) in SPENT: continue
+            for attempt in range(2):
+                try:
+                    return speak(kk, m, voice, prompt), m
+                except SystemExit as e:
+                    msg = str(e); print(f"  {m} (key {ki + 1}) failed: {msg[:110]}", flush=True)
+                    if "DAILY" in msg or "limit" in msg or "404" in msg:
+                        SPENT.add((kk, m)); break
+    raise SystemExit("all Gemini TTS models failed on every key")
 
 
 def speak(k, model, voice, prompt):

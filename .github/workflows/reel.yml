@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 330
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}   # fallback keys (own projects, own daily quota): used when key 1 hits a daily limit
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
       IG_HANDLE: ${{ vars.IG_HANDLE }}
       SERIES_NAME: ${{ vars.SERIES_NAME }}
       MUSIC_VERSION: ${{ vars.MUSIC_VERSION }}   # v2 (default, real tracks) or v1 (original synthesised score) - see VERSIONS.md

@@ -27,13 +27,27 @@ def key():
     raise SystemExit("GEMINI_API_KEY missing")
 
 
+def keys():
+    """All Gemini keys in order (GEMINI_API_KEY, _2, _3), from the env or .env; each key's project has its own daily quota."""
+    names = ("GEMINI_API_KEY", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3")
+    ks = [os.environ.get(n, "").strip() for n in names]
+    env = ROOT / ".env"
+    if env.exists():
+        for ln in env.read_text(encoding="utf-8").splitlines():
+            n, _, v = ln.strip().partition("=")
+            if n in names and not ks[names.index(n)]: ks[names.index(n)] = v.strip().strip('"')
+    out = [k for i, k in enumerate(ks) if k and k not in ks[:i]]
+    return out or [key()]
+
+
 def gemini(prompt, temperature=0.9):
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"}}
     last = None
     for model in MODELS:
+      for kk in keys():   # a model's daily limit on one key → the same model on the next key
         for attempt in range(3):
-            req = urllib.request.Request(f"{API}/models/{model}:generateContent?key={key()}", data=json.dumps(body).encode(),
+            req = urllib.request.Request(f"{API}/models/{model}:generateContent?key={kk}", data=json.dumps(body).encode(),
                                          headers={"Content-Type": "application/json"})
             try:
                 with urllib.request.urlopen(req, timeout=600) as r:
@@ -42,7 +56,7 @@ def gemini(prompt, temperature=0.9):
                 return json.loads(re.sub(r"^```(json)?|```$", "", txt.strip()).strip()), model
             except urllib.error.HTTPError as e:
                 last = f"{model} {e.code} {e.read().decode()[:200]}"
-                if e.code == 429 and "limit: 0" in last or e.code in (400, 404): break
+                if e.code == 429 and ("limit: 0" in last or "per day" in last.lower() or "PerDay" in last) or e.code in (400, 404): break
                 time.sleep(20 * (attempt + 1))
             except Exception as e:   # bad JSON / timeout
                 last = f"{model} {e}"; time.sleep(5)
