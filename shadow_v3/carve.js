@@ -6,6 +6,8 @@ export const DYE = {
   green: '#236e3a', jade: '#2f8a5c', teal: '#22647e', blue: '#2a5690', hide: '#e2bd80', hide2: '#cf9f5e',
   ink: '#1a100a', brown: '#6b3a1c', white: '#f4ead2', skin: '#efcf98'
 };
+// Style switch (v4 gold painting sets these before any piece is built; the v3 defaults keep the shadow look unchanged)
+export const MODE = { op: 'multiply', tex: true, paint: null, rivets: true, glint: null };
 export function canvas(w, h) { const c = document.createElement('canvas'); c.width = Math.max(1, Math.ceil(w)); c.height = Math.max(1, Math.ceil(h)); return [c, c.getContext('2d')]; }
 
 // Smooth closed path (quadratic curves through the midpoints)
@@ -30,8 +32,9 @@ export function piece(box, draw, opt = {}) {
   const [c, g] = canvas(w * K, h * K);
   g.setTransform(K, 0, 0, K, -x0 * K, -y0 * K); g.lineJoin = 'round'; g.lineCap = 'round';
   draw(g);
-  if (opt.tex !== false) hideTexture(c, g, opt.seed || 0);
-  return { c, x0, y0, w, h };
+  if (opt.tex !== false && MODE.tex) hideTexture(c, g, opt.seed || 0);
+  const p = { c, x0, y0, w, h };
+  return MODE.paint ? MODE.paint(p, opt, K) : p;
 }
 // Donkey-hide texture: mottled density of the translucent hide + fibres + uneven hand dyeing; after multiplying it in, the original alpha restores the cut-outs
 let HIDE = null;
@@ -61,7 +64,7 @@ export function hideTexture(c, g, seed) {
   g.globalCompositeOperation = 'destination-in'; g.drawImage(m, 0, 0);
   g.restore();
 }
-export function drawPiece(g, p) { g.drawImage(p.c, p.x0, p.y0, p.w, p.h); }
+export function drawPiece(g, p) { g.drawImage(p.c, p.x0, p.y0, p.w, p.h); if (p.gl && MODE.glint) MODE.glint(g, p); }
 
 // —— Basic hide-carving operations ——
 export function fill(g, col, pathFn, rule = 'evenodd') { g.beginPath(); pathFn(g); g.fillStyle = col; g.fill(rule); }
@@ -122,6 +125,7 @@ export function meander(g, x0, y, x1, s = 6, w = 1.2) {
 }
 // Rivet (joint pin): small dark ring + light-coloured thread knot (drawn on the transmittance canvas, world coordinates)
 export function rivet(g, x, y, r = 3.4) {
+  if (!MODE.rivets) return;
   g.save(); g.globalCompositeOperation = 'multiply';
   g.beginPath(); g.arc(x, y, r * .74, 0, Math.PI * 2); g.strokeStyle = '#2e1c10'; g.lineWidth = r * .52; g.stroke();
   g.beginPath(); g.arc(x, y, r * .48, 0, Math.PI * 2); g.fillStyle = '#b58a5e'; g.fill();

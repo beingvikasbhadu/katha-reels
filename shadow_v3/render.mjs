@@ -15,7 +15,7 @@ const PAGE = opt('--page', 'auto/index.html'), DATA = opt('--data'), OUT = opt('
 const FPS = +opt('--fps', 30), WK = +opt('--workers', Math.max(1, Math.min(4, os.cpus().length))), [W, H] = opt('--size', '1080x1920').split('x').map(Number);
 const STILLS = opt('--stills'), SDIR = opt('--stills-dir', '.'), FF = process.env.FFMPEG || 'ffmpeg', Q = opt('--q', '');
 const FROM = +opt('--from', 0), TO = opt('--to');
-if (!DATA && PAGE.startsWith('auto/')) { console.error('--data <reel.json> is required'); process.exit(2); }
+if (!DATA && /^(auto|gilded)\//.test(PAGE)) { console.error('--data <reel.json> is required'); process.exit(2); }
 if (!STILLS && !OUT) { console.error('give --out <video.mp4> or --stills t1,t2,…'); process.exit(2); }
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8',

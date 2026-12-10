@@ -2,7 +2,7 @@
 // {body, skin, head, dhoti, top, saree, blouse, beard, mustache, jewelry, item_l, item_r, item_ul, item_ur, halo, tilak, arms, heads, tail, armor, quiver, broad, young, hair, blindfold, third_eye, snake, fangs, feather})
 // becomes a jointed, carved, dyed hide puppet: head, torso, two IK arms with hands, dhoti + legs or a long robe / saree, held items, halo.
 // All built facing right; local units = world px at camera 1×; origin = waist pivot; rotation 0 = hanging down, positive = clockwise.
-import { piece, drawPiece, fill, cut, cutLine, ink, within, smooth, poly, cloud, beads, beadLine, plum, lattice, coin, meander, scalesOpen, cutTaper, flameTongue, rivet, DYE } from '../carve.js';
+import { piece, drawPiece, fill, cut, cutLine, ink, within, smooth, poly, cloud, beads, beadLine, plum, lattice, coin, meander, scalesOpen, cutTaper, flameTongue, rivet, DYE, MODE } from '../carve.js';
 import { item, HOLD } from './items.js';
 
 export const mul = (A, B) => [A[0] * B[0] + A[2] * B[1], A[1] * B[0] + A[3] * B[1], A[0] * B[2] + A[2] * B[3], A[1] * B[2] + A[3] * B[3], A[0] * B[4] + A[2] * B[5] + A[4], A[1] * B[4] + A[3] * B[5] + A[5]];
@@ -371,7 +371,7 @@ export function drawPuppet(g, Cam, id, pose) {
   const Mhead = mul(MW, mul(T(...neck), R(p.head)));
   const Mlow = mul(MW, R(p.waist));
   const riv = [];
-  g.save(); g.globalCompositeOperation = 'multiply';
+  g.save(); g.globalCompositeOperation = MODE.op;
   if (p.alpha != null) g.globalAlpha = Math.max(0, Math.min(1, p.alpha));
   if (p.blur) g.filter = `blur(${p.blur.toFixed(1)}px)`;
   if (P.halo) dp(g, mul(Mhead, mul(T(-6, -58 * B.hk), mul(R(-p.head), S_(.78)))), P.halo);

@@ -34,3 +34,14 @@ node shadow_v3/render.mjs --page auto/index.html --data stories/<id>/build/v3/re
 node shadow_v3/render.mjs --page auto/index.html --data stories/<id>/build/v3/reel.json --stills 2,10,30 --stills-dir out/   # quick check frames
 ```
 Speed: ~3.7 frames/s on the PC's Intel GPU (a reel in ~10 min); ~1.6 frames/s on GitHub's free machines with `V3_ANGLE=swiftshader` (~25 min).
+
+## v4 — gold painting (`shadow_v3/gilded/`, `REEL_VERSION=v4`)
+The same story engine (`plan.py`, `director.py`, `build/v3/reel.json`, acting, camera), painted instead of lit:
+- `gilded/paint.js` is imported first and switches the shared carving code (`carve.js` `MODE`): every carved piece becomes a painted piece
+  (flat colour, darker rim, ink outline, white-lead highlight, pigment grain); gold-dyed parts and round cut-outs become gold leaf,
+  thin slits become ink lines. v3 is unchanged when this module is not loaded.
+- `gilded/render_part.js` holds the picture: painted skies per time of day, the gold-light pass (gold leaf is drawn into a screen mask
+  and lit by bands of light and the gods' glow), the vellum-scroll captions, back-to-front set drawing and the gilded border at the end.
+- `gilded/main.js` is generated: `python shadow_v3/gilded/build.py` (takes `auto/main.js` and swaps in the painted parts). Rebuild after editing either.
+- Stills: `node shadow_v3/render.mjs --page gilded/index.html --data stories/<id>/build/v3/reel.json --stills 5,20,40 --stills-dir shadow_v3/out/g4`
+- Model sheet: `--page gilded/sheet.html --data shadow_v3/out/presets.json --stills 0,1,2,3`

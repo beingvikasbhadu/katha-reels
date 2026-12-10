@@ -5,6 +5,26 @@ Every version is saved in git as a **tag** (a permanent bookmark of the exact co
 
 ---
 
+## v4 — gold painting (BUILT, not live yet — waiting for approval)
+
+**Code:** `shadow_v3/gilded/` (see `shadow_v3/README.md`). Will be saved as git tag `v4` when it goes live.
+**Test video on the PC:** `stories/karna-kavach/reel_v4_test.mp4`.
+**Status:** not posting. The bot still posts v3 until the repo variable `REEL_VERSION` is set to `v4`.
+
+| Part | v4 compared with v3 |
+|---|---|
+| **Picture** | New: the same story staging as v3, painted as an **Indian gold-leaf painting** (Gilded Illumination style from the film-style gallery): flat mineral colours inside firm ink outlines, white-lead highlights, and real-looking **gold leaf** on halos, crowns, armour, jewellery and ornament. Skies are flat painted grounds: ultramarine by day, saffron at dawn, vermilion at sunset, deep lapis with gold stars at night, a whole gold ground for heavenly scenes. The gold lights up when a band of light crosses the picture (scene changes, punch lines, the title, the ending) or near a god. |
+| **Scene changes** | New sky laid across the old one with a brush stroke; figures pop in with a small spring (no sticks, no strings, no lamps). |
+| **Captions** | Same timing as v3, written on a **vellum scroll** at the top: words inked in as they are spoken, keywords in vermilion, the speaker's name on a vermilion seal. |
+| **Ending** | Pulls back to the whole painting inside a gilded border, with the "अनसुनी कथाएँ — फ़ॉलो करें" board lettered in gold. |
+| **Story, voice, music, posting, acting** | Same as v3. |
+
+### Switch the picture between v3 and v4
+Same variable as before: `REEL_VERSION` = `v4` (gold painting), `v3` (shadow puppets), `v2` (coded puppets).
+To try v4 once without changing what posts: Actions → *daily-reel* → Run workflow → `reel_version` = `v4`, `dry_run` ticked.
+
+---
+
 ## v3 — shadow-puppet theatre (LIVE from 10 Dec 2026, starting with the 11:00 reel)
 
 **Saved as:** git tag `v3` (the automatic version, code in `shadow_v3/auto/`, see `shadow_v3/README.md`). The hand-made Nachiketa prototype that the look was approved on is tag `v3-prototype`.

@@ -1,6 +1,6 @@
 // Carved scenery for "Nachiketa": ground strips, the sacrificial altar and its fire (swapped at 12 fps), Yama's gate, sun and moon, the three temptations,
 // the lacquer stage frame, audience heads, the title plaque with cut-out Devanagari, and the storyteller's subtitle placard.
-import { piece, drawPiece, fill, cut, cutLine, ink, within, smooth, poly, cloud, beads, beadLine, plum, lattice, coin, meander, flameTongue, cutTaper, scalesOpen, DYE } from './carve.js';
+import { piece, drawPiece, fill, cut, cutLine, ink, within, smooth, poly, cloud, beads, beadLine, plum, lattice, coin, meander, flameTongue, cutTaper, scalesOpen, DYE, MODE } from './carve.js';
 import { mulberry } from './lib.js';
 import { GROUND } from './story.js';
 
@@ -134,7 +134,7 @@ export function plaque(w, h, lines) {
     g.save(); g.globalCompositeOperation = 'destination-out'; g.fillStyle = '#000'; g.textAlign = 'center'; g.textBaseline = 'middle';
     for (const L of lines) { g.font = L.font; g.fillText(L.text, 0, L.y); }
     g.restore();
-  }, { ss: 2, seed: 79 });
+  }, { ss: 2, seed: 79, lit: true });   // lit: v4 letters it in burnished gold
 }
 
 let P = null;
@@ -147,7 +147,7 @@ export function buildScenery() {
 // Draw a piece at world (x, y) with scale / rotation / press-on blur and alpha
 export function place(g, C, pc, x, y, o = {}) {
   const s = o.s ?? 1, r = o.r ?? 0, c = Math.cos(r), sn = Math.sin(r), k = Math.hypot(C[0], C[1]);
-  g.save(); g.globalCompositeOperation = 'multiply'; if (o.alpha != null) g.globalAlpha = o.alpha; if (o.blur) g.filter = `blur(${o.blur * k}px)`;
+  g.save(); g.globalCompositeOperation = MODE.op; if (o.alpha != null) g.globalAlpha = o.alpha; if (o.blur) g.filter = `blur(${o.blur * k}px)`;
   g.setTransform(C[0] * s * c, C[0] * s * sn, -C[0] * s * sn, C[3] * s * c, C[0] * x + C[4], C[3] * y + C[5]);
   drawPiece(g, pc); g.restore();
 }
