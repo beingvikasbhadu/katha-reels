@@ -44,12 +44,14 @@ def find(d, *keys):
     return None
 
 
-def ig_prepare(url, caption, ig):
+def ig_prepare(url, caption, ig, cover=None):
     """Step 1, before the slot: create the Reels container and wait until Instagram has processed the video."""
     from composio_mcp import MCP
     mcp = MCP()
     cap = caption.replace("#", "%23") if os.environ.get("CAPTION_HASH_ENCODE", "0") == "1" else caption   # plain '#' renders correctly (verified 2026-12-07)
-    c = composio(mcp, "INSTAGRAM_POST_IG_USER_MEDIA", {"ig_user_id": ig, "media_type": "REELS", "video_url": url, "caption": cap, "share_to_feed": True})
+    args = {"ig_user_id": ig, "media_type": "REELS", "video_url": url, "caption": cap, "share_to_feed": True}
+    if cover: args["cover_url"] = cover   # the reel's painted cover (full HD JPEG next to the video)
+    c = composio(mcp, "INSTAGRAM_POST_IG_USER_MEDIA", args)
     cid = find(c, "id", "creation_id"); print("instagram container", cid, flush=True)
     if not cid: raise RuntimeError(f"no container id: {json.dumps(c)[:600]}")
     for _ in range(60):   # ~10 min
@@ -129,6 +131,14 @@ def main(story, url):
     else:
         raise RuntimeError(f"video URL never became reachable: {url} (is GitHub Pages on for the gh-pages branch?)")
     caption = post["caption"][:2150]
+    cover = None
+    if post.get("cover") and url.endswith(".mp4"):
+        cu = url[:-4] + ".jpg"
+        try:
+            with urllib.request.urlopen(urllib.request.Request(cu, method="HEAD"), timeout=30) as r:
+                if r.status == 200: cover = cu
+        except Exception as e: print("cover not reachable, Instagram will pick a frame:", e, flush=True)
+    print("cover:", cover, flush=True)
     at = float(os.environ.get("POST_AT") or 0) or time.time()
     pf = story / "posted.json"
     done = json.loads(pf.read_text(encoding="utf-8")) if pf.exists() else {}
@@ -144,7 +154,7 @@ def main(story, url):
     # 1) before the slot: upload + process everywhere, nothing public yet
     cid = None
     if ig_on and composio_ig:
-        try: cid = done["ig_container"] = ig_prepare(url, caption, ig); save()
+        try: cid = done["ig_container"] = ig_prepare(url, caption, ig, cover); save()
         except Exception as e: print("instagram prepare failed (will retry at the slot):", e, flush=True)
     if fb_on and at - time.time() > 15 * 60:   # Facebook schedules 10 min .. 30 days ahead, then publishes at that exact second
         try: done["fb_video_id"] = post_facebook(url, caption, os.environ["FB_PAGE_ID"], at); done["fb_scheduled"] = ist(at); fb_on = False; save()
@@ -172,7 +182,7 @@ def main(story, url):
         for attempt in range(3):
             try:
                 if not composio_ig: return post_graph(url, caption, ig)
-                if not cid: cid = ig_prepare(url, caption, ig)
+                if not cid: cid = ig_prepare(url, caption, ig, cover)
                 return ig_publish(cid, ig)
             except Exception as e:
                 print("instagram attempt failed:", e, flush=True); cid = None

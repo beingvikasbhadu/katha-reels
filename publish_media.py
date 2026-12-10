@@ -15,8 +15,10 @@ if subprocess.run(["git", "clone", "--depth", "1", "--branch", "gh-pages", remot
     shutil.rmtree(tmp, ignore_errors=True); tmp.mkdir(); git("init"); git("checkout", "-b", "gh-pages")
 media = tmp / "media"; media.mkdir(exist_ok=True)
 shutil.copy(Path(post["video"]), media / f"{post['id']}.mp4")
-vids = sorted(media.glob("*.mp4"), key=lambda p: p.stat().st_mtime)
-for old in vids[:-KEEP]: old.unlink()
+if post.get("cover") and Path(post["cover"]).exists(): shutil.copy(Path(post["cover"]), media / f"{post['id']}.jpg")   # the reel's cover
+for ext in ("*.mp4", "*.jpg"):
+    old_files = sorted(media.glob(ext), key=lambda p: p.stat().st_mtime)
+    for old in old_files[:-KEEP]: old.unlink()
 (tmp / ".nojekyll").write_text("")
 (tmp / "index.html").write_text("<!doctype html><title>media</title>")
 git("config", "user.name", "reel-bot"); git("config", "user.email", "reel-bot@users.noreply.github.com")

@@ -142,3 +142,43 @@ function render(t) {
   const fade = t > DUR - .5 ? ss(seg(t, DUR - .5, DUR - .03)) : 0;
   if (fade > 0) { tr.fillStyle = `rgba(0,0,0,${fade})`; tr.fillRect(0, 0, W, H); }
 }
+// ================= the reel's cover (?cover=1): one painted picture for the Instagram grid and the reel's cover =================
+// the main character(s) standing in their scene, gods in their glory, the gold-lettered title board, the hook on a vellum scroll, the border.
+// Everything that matters sits inside the middle 1080×1440 (the 3:4 crop of the profile grid).
+function renderCover() {
+  const who = {}; L.forEach(l => { if (l.who !== 'narrator' && R.cast[l.who]) who[l.who] = (who[l.who] || 0) + 1; });
+  const sb = blocks.slice(1).concat(blocks.slice(0, 1)).find(b => (b.sc.chars || []).filter(c => R.cast[c.id]).length >= 2) || blocks.find(b => (b.sc.chars || []).length) || blocks[0];
+  const ids = (sb.sc.chars || []).map(c => c.id).filter(id => R.cast[id]).sort((a, b) => (who[b] || 0) - (who[a] || 0) || (isGod(b) - isGod(a))).slice(0, 2);
+  fr.clearRect(0, 0, W, H); gm.setTransform(1, 0, 0, 1, 0, 0); gm.clearRect(0, 0, W, H);
+  tr.setTransform(1, 0, 0, 1, 0, 0); tr.globalAlpha = 1; tr.globalCompositeOperation = 'source-over'; tr.fillStyle = '#4a120c'; tr.fillRect(0, 0, W, H);
+  FLASH = []; GL.GP = []; GL.MK = gm; GL.PRE = null;
+  const z = 1.02, Cm = camM([960, 905 - (1520 - H / 2) / z, z]), sw = worldOf(sb); GL.DIM = sw.dim; layWorld(sw, Cm);
+  const xs = ids.length > 1 ? [800, 1120] : [960], anchors = {};
+  ids.forEach((id, i) => { const x = xs[i], sc = 1.3, f = ids.length > 1 ? (i ? -1 : 1) : 1;
+    const pose = isGod(id) ? POSE.bless : (i ? POSE.namaste : POSE.ask);
+    anchors[id] = drawPuppet(tr, Cm, id, { x, y: groundY(x) - STAND * kOf(id) * sc, scale: sc, face: f, ...pose, t: 0 }); });
+  GL.MK = null; gm.setTransform(1, 0, 0, 1, 0, 0); tr.setTransform(1, 0, 0, 1, 0, 0);
+  // the light rests on all the gold, a little more round the gods
+  lf.setTransform(1, 0, 0, 1, 0, 0); lf.globalCompositeOperation = 'source-over'; lf.clearRect(0, 0, W, H); lf.fillStyle = 'rgba(255,255,255,.62)'; lf.fillRect(0, 0, W, H);
+  lf.globalCompositeOperation = 'lighter'; for (const id of ids) if (isGod(id)) { const [hx, hy] = anchors[id].head, R0 = 380 * anchors[id].k, gr = lf.createRadialGradient(hx, hy, 0, hx, hy, R0); gr.addColorStop(0, 'rgba(255,255,255,.5)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); lf.fillStyle = gr; lf.fillRect(hx - R0, hy - R0, 2 * R0, 2 * R0); }
+  gm.globalCompositeOperation = 'destination-in'; gm.drawImage(lfc, 0, 0); gm.globalCompositeOperation = 'source-in'; gm.fillStyle = gm.createPattern(LITC, 'repeat'); gm.fillRect(0, 0, W, H); gm.globalCompositeOperation = 'source-over';
+  tr.globalAlpha = .82; tr.drawImage(gmc, 0, 0); tr.globalAlpha = 1; gm.clearRect(0, 0, W, H);
+  tr.save(); tr.globalCompositeOperation = 'lighter';
+  for (const [x, y, r, k] of FLASH.concat(GL.GP.map(p => [p.x, p.y, p.r, p.k])).filter(([x, y, r, k]) => k >= 1 && y > 260 && y < 1660).slice(0, 14)) { const s = Math.min(24, r * .3); tr.strokeStyle = 'rgba(255,246,210,.75)'; tr.lineWidth = 2; tr.beginPath(); tr.moveTo(x - s, y); tr.lineTo(x + s, y); tr.moveTo(x, y - s); tr.lineTo(x, y + s); tr.stroke(); }
+  tr.restore();
+  // the title board, then the hook on a scroll
+  place(tr, [1, 0, 0, 1, 0, 0], TITLE, W / 2, 470, { s: Math.min(1.05, 940 / TITLE.w) });
+  const hook = (L[0].text || '').split('|').map(s => s.trim()).filter(Boolean).join(' ');
+  if (hook) {
+    tr.save(); tr.font = '400 60px "Tiro Devanagari Hindi"'; let fs = 60, tw = tr.measureText(hook).width;
+    const lines = tw > 880 ? (() => { const w = hook.split(' '), h = Math.ceil(w.length / 2); return [w.slice(0, h).join(' '), w.slice(h).join(' ')]; })() : [hook];
+    tw = Math.max(...lines.map(s => tr.measureText(s).width)); if (tw > 880) { fs = Math.floor(60 * 880 / tw); tr.font = `400 ${fs}px "Tiro Devanagari Hindi"`; tw = Math.max(...lines.map(s => tr.measureText(s).width)); }
+    const hh = 40 + lines.length * fs * 1.25, y = 470 + TITLE.h * Math.min(1.05, 940 / TITLE.w) / 2 + 40 + hh / 2;
+    tr.shadowColor = 'rgba(10,8,30,.45)'; tr.shadowBlur = 18; tr.shadowOffsetY = 5; scroll(tr, W / 2, y, Math.max(520, tw + 110), hh, 1); tr.shadowColor = 'transparent';
+    tr.fillStyle = VERM; tr.textAlign = 'center'; tr.textBaseline = 'middle'; lines.forEach((s, i) => tr.fillText(s, W / 2, y + (i - (lines.length - 1) / 2) * fs * 1.25 + 4)); tr.restore();
+  }
+  tr.setTransform(1, 0, 0, 1, 0, 0); tr.drawImage(BORDER.c, 0, 0);
+  gm.setTransform(1, 0, 0, 1, 0, 0); gm.clearRect(0, 0, W, H); gm.drawImage(BORDER.m, 0, 0); gm.globalCompositeOperation = 'source-in'; gm.fillStyle = gm.createPattern(LITC, 'repeat'); gm.fillRect(0, 0, W, H); gm.globalCompositeOperation = 'source-over';
+  tr.globalAlpha = .6; tr.drawImage(gmc, 0, 0); tr.globalAlpha = 1;
+}
+if (qs.get('cover')) render = renderCover;

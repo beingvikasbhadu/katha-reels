@@ -2,7 +2,7 @@
 Usage: python make_reel.py [story_id]        (env: GEMINI_API_KEY, IG_HANDLE, SERIES_NAME, RENDER_WORKERS)
 Prints the final paths; writes stories/<id>/post.json with the caption for the poster.
 """
-import json, os, subprocess, sys, time
+import json, shutil, os, subprocess, sys, time
 from pathlib import Path
 import imageio_ffmpeg
 import common, story_writer
@@ -49,6 +49,29 @@ def render_v3(d, page="auto/index.html"):
     return out
 
 
+def make_cover(d, out):
+    """The reel's cover (1080x1920 JPEG, full HD): v6 paints its own (title board, hook scroll, the main characters in their scene);
+    other formats use a frame just after the title appears. Never fatal: without a cover Instagram picks a frame itself."""
+    cover = d / "cover.jpg"
+    try:
+        if REEL_VERSION == "v6":
+            env = {**os.environ, "FFMPEG": os.environ.get("FFMPEG") or imageio_ffmpeg.get_ffmpeg_exe()}
+            tmp = d / "build" / "cover"
+            subprocess.run(["node", "shadow_v3/render.mjs", "--page", "v6/index.html", "--data", str(d / "build" / "v3" / "reel.json"), "--stills", "0",
+                            "--q", "cover=1", "--stills-dir", str(tmp)], check=True, cwd=ROOT, env=env, timeout=600)
+            shutil.copy(tmp / "still_000.00.jpg", cover)
+        else:
+            t = 4.0
+            try: t = json.loads((d / "build" / "v3" / "reel.json").read_text(encoding="utf-8"))["lines"][0]["t1"] + 1.2
+            except Exception: pass
+            subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-v", "error", "-ss", f"{t:.2f}", "-i", str(out), "-frames:v", "1", "-q:v", "2", str(cover)], check=True, timeout=120)
+        print("cover", cover, flush=True)
+        return cover
+    except Exception as e:
+        print("cover failed (Instagram will pick a frame):", e, flush=True)
+        return None
+
+
 def main(story_id=None):
     t0 = time.time()
     story = story_writer.pick(story_id)
@@ -68,8 +91,10 @@ def main(story_id=None):
     subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-v", "error", "-i", str(out), "-c:v", "libx264", "-preset", "medium", "-profile:v", "high", "-level", "4.1",
                     "-b:v", "6M", "-maxrate", "8M", "-bufsize", "12M", "-g", "60", "-keyint_min", "60", "-sc_threshold", "0", "-r", "30", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(post)], check=True)
+    cover = make_cover(d, out)
     sc = json.loads((d / "script.json").read_text(encoding="utf-8"))
-    (d / "post.json").write_text(json.dumps({"id": story["id"], "title": sc.get("title"), "caption": with_music_credit(sc.get("caption", ""), d), "video": str(post.relative_to(ROOT)).replace("\\", "/")},
+    (d / "post.json").write_text(json.dumps({"id": story["id"], "title": sc.get("title"), "caption": with_music_credit(sc.get("caption", ""), d), "video": str(post.relative_to(ROOT)).replace("\\", "/"),
+                                              **({"cover": str(cover.relative_to(ROOT)).replace("\\", "/")} if cover else {})},
                                             ensure_ascii=False, indent=1), encoding="utf-8")
     used = json.loads((ROOT / "used.json").read_text(encoding="utf-8")) if (ROOT / "used.json").exists() else {"used": []}
     if story["id"] not in used["used"]: used["used"].append(story["id"])
