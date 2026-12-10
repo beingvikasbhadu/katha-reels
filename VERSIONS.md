@@ -3,13 +3,24 @@
 This file says what each version of the reel format is, so we can always go back to one we liked.
 Every version is saved in git as a **tag** (a permanent bookmark of the exact code). The newest version is at the top.
 
+**Reference videos:** one final video of every version is kept on the PC in `version_reels/` (videos are not stored in git):
+
+| Version | Video |
+|---|---|
+| v1 | `version_reels/v1_sudama-chawal_posted-9dec-18h.mp4` (last v1 post) |
+| v2 | `version_reels/v2_kunti-karna_posted-9dec-21h.mp4` (first v2 post) |
+| v3 | `version_reels/v3_kena-yaksha_posted-10dec-11h.mp4` (first v3 post) |
+| v4 | `version_reels/v4_karna-kavach_test.mp4` (test, never posted) |
+| v5 | `version_reels/v5_karna-kavach_test.mp4` (test, never posted) |
+
 ---
 
-## v5 — pure Gilded Illumination (BUILT, not live yet — waiting for approval)
+## v5 — Gilded Illumination, second take (SAVED, never posted)
 
-**Code:** `shadow_v3/illum/` (see `shadow_v3/README.md`). Will be saved as git tag `v5` when it goes live.
-**Test video on the PC:** `stories/karna-kavach/reel_v5_test.mp4`.
-**Status:** not posting. The bot still posts v3 until `REEL_VERSION` is set to `v5`.
+**Saved as:** git tag `v5` (commit `ca022ba`). Code: `shadow_v3/illum/` (see `shadow_v3/README.md`).
+**Reference video:** `version_reels/v5_karna-kavach_test.mp4`.
+**Status:** saved on 10 Dec 2026, not posting. About 70% of the gallery look: right border, sky, spires, hills and gold, but the figures are still the
+painted v3 puppet designs, the gold is dull and the world is sparse — so v6 rebuilds the picture from scratch. Still usable: `REEL_VERSION` = `v5`.
 
 | Part | v5 compared with v4 |
 |---|---|
@@ -27,7 +38,7 @@ Every version is saved in git as a **tag** (a permanent bookmark of the exact co
 ## v4 — gold painting, first take (SAVED, never posted)
 
 **Saved as:** git tag `v4` (commit `7f64e75`). Code: `shadow_v3/gilded/` (see `shadow_v3/README.md`).
-**Test video on the PC:** `stories/karna-kavach/reel_v4_test.mp4`.
+**Reference video:** `version_reels/v4_karna-kavach_test.mp4`.
 **Status:** saved on 10 Dec 2026, not posting. It only partly follows the Gilded Illumination style (painted v3 puppets and sets on flat skies, lots of gold), so v5 rebuilds the picture as a pure Gilded Illumination painting. v4 can still be used: `REEL_VERSION` = `v4`.
 
 | Part | v4 compared with v3 |
