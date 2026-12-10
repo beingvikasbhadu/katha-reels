@@ -1,0 +1,205 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "agni",
+     "act": "strike",
+     "word": 7,
+     "target": "yaksha"
+    },
+    {
+     "id": "agni",
+     "act": "think",
+     "word": 8
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "lift",
+     "word": 2
+    },
+    {
+     "id": "indra",
+     "act": "hips",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "crown",
+     "word": 2
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "point",
+     "word": 4,
+     "target": "agni"
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "yaksha",
+     "act": "grow",
+     "word": 9
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "agni",
+     "act": "hips",
+     "word": 7
+    },
+    {
+     "id": "agni",
+     "act": "walk",
+     "word": 9
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "yaksha",
+     "act": "ask",
+     "word": 2
+    },
+    {
+     "id": "yaksha",
+     "act": "point",
+     "word": 4,
+     "target": "agni"
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "agni",
+     "act": "lift",
+     "word": 10
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "yaksha",
+     "act": "give",
+     "word": 6,
+     "target": "agni"
+    },
+    {
+     "id": "agni",
+     "act": "strike",
+     "word": 11,
+     "target": "yaksha"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "agni",
+     "act": "stop",
+     "word": 1
+    },
+    {
+     "id": "agni",
+     "act": "kneel",
+     "word": 11
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "walk",
+     "word": 10
+    },
+    {
+     "id": "indra",
+     "act": "think",
+     "word": 13
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 13
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "pray",
+     "word": 1,
+     "target": "uma"
+    },
+    {
+     "id": "indra",
+     "act": "ask",
+     "word": 4
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "uma",
+     "act": "bless",
+     "word": 1,
+     "target": "indra"
+    },
+    {
+     "id": "uma",
+     "act": "point",
+     "word": 5,
+     "target": "indra"
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 1
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "bow",
+     "word": 3,
+     "target": "uma"
+    },
+    {
+     "id": "uma",
+     "act": "lift",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 10
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

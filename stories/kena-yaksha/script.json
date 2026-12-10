@@ -1,0 +1,395 @@
+{
+ "title": "देवताओं का अहंकार",
+ "source": "केन उपनिषद, तृतीय-चतुर्थ खंड",
+ "keywords": [
+  "केन उपनिषद",
+  "यक्ष",
+  "अग्नि देव",
+  "इंद्र",
+  "परब्रह्म",
+  "उमा हैमवती",
+  "अहंकार"
+ ],
+ "cast": {
+  "indra": {
+   "preset": "indra",
+   "name": "इंद्र देव"
+  },
+  "agni": {
+   "body": "man",
+   "skin": "gold",
+   "head": "mukut",
+   "dhoti": "red",
+   "top": "none",
+   "beard": "none",
+   "mustache": false,
+   "jewelry": "royal",
+   "halo": "red",
+   "name": "अग्नि देव"
+  },
+  "yaksha": {
+   "body": "man",
+   "skin": "lightblue",
+   "head": "mukut",
+   "dhoti": "gold",
+   "top": "gold",
+   "beard": "none",
+   "mustache": false,
+   "jewelry": "royal",
+   "halo": "gold",
+   "name": "यक्ष स्वरूप"
+  },
+  "uma": {
+   "preset": "parvati",
+   "name": "उमा हैमवती"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "plain",
+   "tod": "storm",
+   "music": "tense",
+   "fx": [
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "agni",
+     "at": "left",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "yaksha",
+     "at": "right",
+     "size": "giant",
+     "pose": "rest",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "devlok",
+   "tod": "day",
+   "music": "epic",
+   "fx": [
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "indra",
+     "at": "right",
+     "size": "medium",
+     "pose": "arms_up",
+     "expr": "evil",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "agni",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "laugh",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "plain",
+   "tod": "sunset",
+   "music": "mystery",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "agni",
+     "at": "left",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "yaksha",
+     "at": "right",
+     "size": "giant",
+     "pose": "pointL",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "plain",
+   "tod": "night",
+   "music": "mystery",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "indra",
+     "at": "center",
+     "size": "close",
+     "pose": "think",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "mountain",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "indra",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "uma",
+     "at": "right",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "स्वयं अग्नि देव | एक सूखे तिनके को जला क्यों नहीं पाए?",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "pose": {
+    "agni": "fight"
+   },
+   "expr": {
+    "agni": "surprised"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "असुरों पर विजय के बाद, | देवताओं में भयंकर अहंकार भर गया।",
+   "pause": 200,
+   "cue": "rewind",
+   "punch": false,
+   "pose": {
+    "indra": "arms_up"
+   },
+   "expr": {
+    "indra": "laugh"
+   },
+   "focus": "indra"
+  },
+  {
+   "scene": "s2",
+   "who": "indra",
+   "text": "यह विजय | केवल हमारे बाहुबल से संभव हुई है!",
+   "pause": 200,
+   "punch": false,
+   "pose": {
+    "indra": "point"
+   },
+   "expr": {
+    "indra": "laugh"
+   },
+   "focus": "indra"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "तभी उनका घमंड तोड़ने, | परब्रह्म एक रहस्यमयी यक्ष बनकर प्रकट हुए।",
+   "pause": 250,
+   "cue": "riser",
+   "punch": false,
+   "pose": {
+    "yaksha": "rest"
+   },
+   "expr": {
+    "yaksha": "calm"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "यक्ष का भेद जानने | जब अग्नि देव गर्व से आगे बढ़े—",
+   "pause": 200,
+   "punch": false,
+   "pose": {
+    "agni": "point"
+   },
+   "expr": {
+    "agni": "stern"
+   },
+   "focus": "agni"
+  },
+  {
+   "scene": "s3",
+   "who": "yaksha",
+   "text": "तुम्हारा नाम क्या है? | तुम्हारी शक्ति क्या है?",
+   "pause": 200,
+   "punch": false,
+   "pose": {
+    "yaksha": "pointL"
+   },
+   "expr": {
+    "yaksha": "calm"
+   },
+   "focus": "yaksha"
+  },
+  {
+   "scene": "s3",
+   "who": "agni",
+   "text": "मैं अग्नि हूँ! | इस पूरी पृथ्वी को पल भर में भस्म कर सकता हूँ!",
+   "pause": 250,
+   "punch": true,
+   "pose": {
+    "agni": "fight"
+   },
+   "expr": {
+    "agni": "angry"
+   },
+   "focus": "agni"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "यक्ष ने भूमि पर एक तिनका रखा। | अग्नि ने प्रचंड ज्वाला झोंक दी!",
+   "pause": 250,
+   "cue": "hit",
+   "punch": true,
+   "fx": [
+    "fire"
+   ],
+   "pose": {
+    "agni": "fight"
+   },
+   "expr": {
+    "agni": "angry"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "किंतु चकित रह गए, | वह उस तिनके को छूकर भी जला नहीं पाए!",
+   "pause": 250,
+   "punch": true,
+   "pose": {
+    "agni": "shrug"
+   },
+   "expr": {
+    "agni": "fear"
+   },
+   "focus": "agni"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "वायु देव भी उसे उड़ा ना सके, | और जब इंद्र पहुंचे, तो यक्ष अंतर्ध्यान हो गया।",
+   "pause": 250,
+   "cue": "sting",
+   "punch": false,
+   "pose": {
+    "indra": "think"
+   },
+   "expr": {
+    "indra": "fear"
+   },
+   "focus": "indra"
+  },
+  {
+   "scene": "s5",
+   "who": "indra",
+   "text": "हे देवी! | वो यक्ष कौन था, | जिसने हमारा सारा तेज हर लिया?",
+   "pause": 200,
+   "punch": false,
+   "pose": {
+    "indra": "ask"
+   },
+   "expr": {
+    "indra": "surprised"
+   },
+   "focus": "indra"
+  },
+  {
+   "scene": "s5",
+   "who": "uma",
+   "text": "वह परब्रह्म थे इंद्र! | जीत तुम्हारी नहीं, उनकी शक्ति की थी।",
+   "pause": 250,
+   "cue": "swell",
+   "punch": true,
+   "pose": {
+    "uma": "bless"
+   },
+   "expr": {
+    "uma": "serene"
+   },
+   "focus": "uma"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "देवताओं का अहंकार टूट गया। | शक्ति का वास्तविक स्रोत केवल ब्रह्म है।",
+   "pause": 250,
+   "punch": false,
+   "pose": {
+    "indra": "knees"
+   },
+   "expr": {
+    "indra": "calm"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "समस्त संसार को भस्म करने वाले अग्नि देव एक सूखे तिनके को क्यों नहीं जला सके? 🔥🌾\n\nकेन उपनिषद की इस गूढ़ कथा में असुरों पर विजय पाकर देवताओं को भ्रम हो गया कि शक्ति उनकी अपनी है। तब परब्रह्म ने यक्ष का रूप धरकर उनका मानमर्दन किया और देवी उमा हैमवती ने इंद्र को ब्रह्मज्ञान दिया।\n\n'ब्रह्मेति होवाच, ब्रह्मणो वा एतद्विजये महीयध्वमिति।' — केन उपनिषद (४.१)\n\nक्या आप उपनिषद की यह कथा पहले से जानते थे? कमेंट्स में बताएं! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#kenaupanishad #upanishad #sanatandharma #hindumythology #vedas #agni #indra #brahman #kahani #reelsindia #hindutva #spiritualjourney #knowledge",
+ "id": "kena-yaksha",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
