@@ -55,3 +55,11 @@ Same story engine again; the picture follows the gallery's Gilded Illumination r
   gold-light pass, scroll captions. `illum/build.py` generates `illum/main.js` from `auto/main.js` (also: roundel halos, matte yellow clothes,
   wider camera, higher closing frame).
 - Stills: `node shadow_v3/render.mjs --page illum/index.html --data stories/<id>/build/v3/reel.json --stills 5,20,40 --stills-dir shadow_v3/out/g5`
+
+## v6 — pure Gilded Illumination from scratch (`shadow_v3/v6/`, `REEL_VERSION=v6`)
+Built on the Lemo-Opuscar Gilded Illumination demo techniques (MIT, `v6/LICENSE-lemo-MIT.txt`); only the story engine is shared:
+- `lib6.js`: pigments, gold leaf in squares, gold mask (`GL.MK`, `GL.PRE`), paint/rim/ink, white lead (triads, pearls), paths, spires.
+- `fig6.js`: the figure library (same `buildCharacter` / `drawPuppet` interface and skeleton as `auto/puppet.js`); `items6.js`: held and hanging things.
+- `world6.js`: a painted landscape per background (`LAND6`) under a sky per time of day (`SKY6`), painted once per scene (`sceneWorld`).
+- `ui6.js`: gold-lettered plaques and the frame border; `render_part.js`: world laying, light and glint, scroll captions.
+- `v6/build.py` generates `v6/main.js` from `auto/main.js`. Previews: `--page v6/sheet.html` (figures), `--page v6/worldtest.html` (worlds), with `--data shadow_v3/out/presets.json`.

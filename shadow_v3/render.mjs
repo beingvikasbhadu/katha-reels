@@ -15,7 +15,7 @@ const PAGE = opt('--page', 'auto/index.html'), DATA = opt('--data'), OUT = opt('
 const FPS = +opt('--fps', 30), WK = +opt('--workers', Math.max(1, Math.min(4, os.cpus().length))), [W, H] = opt('--size', '1080x1920').split('x').map(Number);
 const STILLS = opt('--stills'), SDIR = opt('--stills-dir', '.'), FF = process.env.FFMPEG || 'ffmpeg', Q = opt('--q', '');
 const FROM = +opt('--from', 0), TO = opt('--to');
-if (!DATA && /^(auto|gilded|illum)\//.test(PAGE)) { console.error('--data <reel.json> is required'); process.exit(2); }
+if (!DATA && /^(auto|gilded|illum|v6)\//.test(PAGE)) { console.error('--data <reel.json> is required'); process.exit(2); }
 if (!STILLS && !OUT) { console.error('give --out <video.mp4> or --stills t1,t2,…'); process.exit(2); }
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8',
@@ -74,7 +74,7 @@ await Promise.all([...Array(WK)].map(async (_, w) => {
   const closed = new Promise(r => ff.on('close', r));
   for (let f = a; f < b; f++) {
     await page.evaluate(t => window.render(t), f / FPS);
-    const buf = await page.screenshot({ type: 'jpeg', quality: 93 });
+    const buf = await page.screenshot({ type: 'jpeg', quality: 93, timeout: 180000 });
     if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
     if (++done % 150 === 0) { const s = (Date.now() - t0) / 1000; console.log(`${done}/${N} frames  ${s.toFixed(0)}s  (${(done / s).toFixed(2)} fps)`); }
   }

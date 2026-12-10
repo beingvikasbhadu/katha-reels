@@ -10,7 +10,8 @@ import common, story_writer
 ROOT = Path(__file__).parent
 PY = sys.executable
 # Picture format (see VERSIONS.md): v2 = the coded-puppet picture posted since launch (default); v3 = the shadow-puppet theatre (shadow_v3/auto);
-# v4 = the gold painting, first take (shadow_v3/gilded); v5 = pure Gilded Illumination (shadow_v3/illum: painted world, border, gold roundels).
+# v4 = the gold painting, first take (shadow_v3/gilded); v5 = Gilded Illumination, second take (shadow_v3/illum);
+# v6 = pure Gilded Illumination built from scratch (shadow_v3/v6: own figures, painted worlds, gold leaf light).
 REEL_VERSION = (os.environ.get("REEL_VERSION") or "v2").strip().lower()
 
 
@@ -60,6 +61,7 @@ def main(story_id=None):
     if REEL_VERSION == "v3": out = render_v3(d)
     elif REEL_VERSION == "v4": out = render_v3(d, page="gilded/index.html")
     elif REEL_VERSION == "v5": out = render_v3(d, page="illum/index.html")
+    elif REEL_VERSION == "v6": out = render_v3(d, page="v6/index.html")
     else: out = common.render(d, "style_auto", "reel.mp4", workers=int(os.environ.get("RENDER_WORKERS", 4)))
     post = d / "reel_post.mp4"
     # Instagram Reels spec: H.264 High, closed 2 s GOP, AAC 128k/48k stereo. The earlier 8M + copied 200k audio was rejected by IG processing.

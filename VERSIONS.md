@@ -15,6 +15,26 @@ Every version is saved in git as a **tag** (a permanent bookmark of the exact co
 
 ---
 
+## v6 — pure Gilded Illumination, built from scratch (BUILT, not live yet — waiting for approval)
+
+**Code:** `shadow_v3/v6/` (see `shadow_v3/README.md`). Will be saved as git tag `v6` when it goes live.
+**Test video on the PC:** `stories/karna-kavach/reel_v6_test.mp4`.
+**Status:** not posting. The bot still posts v3 until `REEL_VERSION` is set to `v6`.
+
+| Part | v6 |
+|---|---|
+| **How it was made** | A new painter built on the techniques of the gallery's own Gilded Illumination engine (MIT licence, notice in `shadow_v3/v6/LICENSE-lemo-MIT.txt`): gold leaf laid in squares with seams, bole and burnish; every shape a flat pigment with a darker inner rim, a firm ink line and white-lead strokes, triads and pearls. Only the story engine (timing, acting on spoken words, camera plan) is shared with v3. |
+| **Figures** | New figure library, drawn as illuminated-miniature figures: long almond eyes, painted dhotis, robes and sarees with pearl hems, gold-leaf crowns (mukut, tiara, Krishna's peacock feather), armlets and necklaces, Shiva's jata and moon, sages' beards, Hanuman's face and tail, Ravana's ten heads, four-armed gods; gods carry a gold glory with a vermilion ring and pearls. |
+| **World** | For every background a painted landscape: granular ultramarine sky with raised gold stars and white-lead dots, a rayed gold sun with a punched disc (or a crescent moon), scalloped clouds, clumps of stepped leaning rock spires, a patchwork meadow full of flowers, a winding path, river or sea, orchards with gold fruit, and Indian buildings (pavilions with domes, temple towers, huts, banners and chariots, Lanka's gold domes, Yamlok's gate, heaven on clouds against a gold ground). |
+| **Light** | Gold rests warm; when a band of light crosses the picture (scene changes, punch lines, the title, the ending) or near a god, the leaf under it lights up with small star flashes. |
+| **Frame and text** | A patterned border (vermilion and ultramarine panels, white waves, gold stars and corner blocks) on every frame; title and follow boards with gold lettering on vellum; captions on a vellum scroll. |
+| **Story, voice, music, acting** | Same as v3. |
+
+### Switch
+`REEL_VERSION` = `v6`. Try once without posting: Actions → *daily-reel* → Run workflow → `reel_version` = `v6`, `dry_run` ticked.
+
+---
+
 ## v5 — Gilded Illumination, second take (SAVED, never posted)
 
 **Saved as:** git tag `v5` (commit `ca022ba`). Code: `shadow_v3/illum/` (see `shadow_v3/README.md`).
