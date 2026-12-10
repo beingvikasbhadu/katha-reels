@@ -7,12 +7,6 @@
      "act": "hips",
      "word": 12
     }
-   ],
-   "hang": [
-    {
-     "item": "kavach",
-     "word": 1
-    }
    ]
   },
   "1": {
@@ -29,13 +23,13 @@
     {
      "id": "karna",
      "act": "meditate",
-     "word": 2
+     "word": 0
     }
    ],
    "hang": [
     {
-     "item": "sun",
-     "word": 0
+     "item": "cloud",
+     "word": 2
     }
    ]
   },
@@ -49,7 +43,13 @@
     {
      "id": "brahmin",
      "act": "walk",
-     "word": 11
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 1
     }
    ]
   },
@@ -58,7 +58,8 @@
     {
      "id": "brahmin",
      "act": "ask",
-     "word": 6
+     "word": 6,
+     "target": "karna"
     }
    ]
   },
@@ -67,7 +68,8 @@
     {
      "id": "karna",
      "act": "offer",
-     "word": 0
+     "word": 0,
+     "target": "brahmin"
     }
    ]
   },
@@ -88,12 +90,6 @@
      "act": "think",
      "word": 12
     }
-   ],
-   "hang": [
-    {
-     "item": "star",
-     "word": 11
-    }
    ]
   },
   "8": {
@@ -110,7 +106,8 @@
     {
      "id": "karna",
      "act": "bow",
-     "word": 7
+     "word": 6,
+     "target": "brahmin"
     }
    ]
   },
@@ -143,8 +140,8 @@
    "acts": [
     {
      "id": "indra",
-     "act": "bow",
-     "word": 4
+     "act": "grow",
+     "word": 12
     }
    ]
   },
@@ -153,7 +150,8 @@
     {
      "id": "indra",
      "act": "bow",
-     "word": 11
+     "word": 11,
+     "target": "karna"
     }
    ]
   },
@@ -177,5 +175,5 @@
    ]
   }
  },
- "model": "gemini-flash-latest"
+ "model": "gemini-3.8-flash"
 }
