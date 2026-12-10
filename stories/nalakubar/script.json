@@ -1,0 +1,295 @@
+{
+ "title": "रावण का असली डर",
+ "source": "रामायण, उत्तर कांड",
+ "keywords": [
+  "रावण",
+  "सीता",
+  "रंभा",
+  "नलकूबर",
+  "श्राप",
+  "सात टुकड़े"
+ ],
+ "cast": {
+  "ravana": {
+   "preset": "ravana",
+   "name": "रावण"
+  },
+  "rambha": {
+   "preset": "princess",
+   "name": "रंभा"
+  },
+  "nalakubara": {
+   "preset": "prince",
+   "name": "नलकूबर"
+  },
+  "sita": {
+   "preset": "sita",
+   "name": "सीता"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "lanka",
+   "tod": "night",
+   "music": "tense",
+   "fx": [
+    "fire"
+   ],
+   "chars": [
+    {
+     "id": "ravana",
+     "at": "center",
+     "size": "close",
+     "pose": "stop",
+     "expr": "evil",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "devlok",
+   "tod": "dawn",
+   "music": "mystery",
+   "fx": [
+    "fireflies"
+   ],
+   "chars": [
+    {
+     "id": "rambha",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "serene",
+     "sit": false,
+     "back": false,
+     "enter": "right"
+    },
+    {
+     "id": "ravana",
+     "at": "right",
+     "size": "medium",
+     "pose": "hold",
+     "expr": "stern",
+     "sit": false,
+     "back": false,
+     "enter": "left"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "devlok",
+   "tod": "day",
+   "music": "anger",
+   "fx": [
+    "red"
+   ],
+   "chars": [
+    {
+     "id": "rambha",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "ravana",
+     "at": "right",
+     "size": "medium",
+     "pose": "point",
+     "expr": "evil",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "palace",
+   "tod": "sunset",
+   "music": "epic",
+   "fx": [
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "nalakubara",
+     "at": "center",
+     "size": "close",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "s5": {
+   "bg": "ashram",
+   "tod": "day",
+   "music": "sad",
+   "fx": [],
+   "chars": [
+    {
+     "id": "sita",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "ravana",
+     "at": "right",
+     "size": "medium",
+     "pose": "think",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "रावण ने सीता को | अशोका वाटिका में बंदी रखा, | पर छूने की हिम्मत नहीं की!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "ravana"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "क्या यह उसकी मर्यादा थी? | नहीं! इसके पीछे | एक ख़ौफ़नाक श्राप था।",
+   "pause": 400,
+   "cue": "rewind",
+   "punch": false,
+   "focus": "ravana"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "वाल्मीकि रामायण के उत्तर कांड में | इसका रहस्य छिपा है।",
+   "pause": 300,
+   "punch": false,
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "एक बार रावण ने | अप्सरा रंभा को जबरन रोका।",
+   "pause": 300,
+   "punch": false,
+   "focus": "rambha"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "रंभा, रावण के भाई कुबेर के पुत्र | नलकूबर की प्रेयसी थी।",
+   "pause": 300,
+   "punch": false,
+   "focus": "rambha"
+  },
+  {
+   "scene": "s3",
+   "who": "rambha",
+   "text": "छोड़ो मुझे रावण! | रिश्ते में मैं तुम्हारे | पुत्र की वधू समान हूँ!",
+   "pause": 400,
+   "punch": false,
+   "pose": {
+    "rambha": "stop"
+   },
+   "expr": {
+    "rambha": "fear"
+   },
+   "focus": "rambha"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "कामुक रावण ने | उसकी चीख अनसुनी कर दी | और अनादर किया।",
+   "pause": 400,
+   "punch": false,
+   "pose": {
+    "ravana": "point"
+   },
+   "expr": {
+    "ravana": "evil"
+   },
+   "focus": "ravana"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "जब नलकूबर को पता चला, | तो उसका क्रोध भड़क उठा!",
+   "pause": 350,
+   "punch": false,
+   "focus": "nalakubara"
+  },
+  {
+   "scene": "s4",
+   "who": "nalakubara",
+   "text": "अहंकारी रावण! | अगर तूने किसी स्त्री को | उसकी इच्छा के बिना छुआ,",
+   "pause": 400,
+   "punch": false,
+   "pose": {
+    "nalakubara": "point"
+   },
+   "expr": {
+    "nalakubara": "angry"
+   },
+   "focus": "nalakubara"
+  },
+  {
+   "scene": "s4",
+   "who": "nalakubara",
+   "text": "तो तेरे सिर के | सात टुकड़े हो जाएँगे!",
+   "pause": 500,
+   "cue": "hit",
+   "punch": true,
+   "focus": "nalakubara"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "इसी श्राप के डर से | रावण सीता जी के सामने | विवश खड़ा रहता था!",
+   "pause": 400,
+   "punch": true,
+   "focus": "ravana"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "उसकी शक्ति | उसके अपने ही पापों के आगे | लाचार हो चुकी थी।",
+   "pause": 400,
+   "punch": false,
+   "focus": "ravana"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "रावण की मर्यादा नहीं, उसके सिर के 7 टुकड़े होने का ख़ौफ़ था! 😱\n\nवाल्मीकि रामायण के उत्तर कांड (सर्ग 26) के अनुसार, जब रावण ने अप्सरा रंभा का अनादर किया, तब कुबेर-पुत्र नलकूबर ने उसे भयंकर श्राप दिया था—'यदि तूने किसी भी स्त्री को उसकी इच्छा के विरुद्ध छुआ, तो तेरे सिर के सात टुकड़े हो जाएँगे।'\n\nइसी श्राप के भय से महाबली रावण ने लंका में सीता जी को कभी स्पर्श करने का साहस नहीं किया।\n\nक्या आपको नलकूबर के इस श्राप के बारे में पहले से पता था? कमेंट्स में बताइए! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#ramayan #ravan #sita #uttarkand #nalakubara #hindumythology #sanatandharma #reelsindia #storytime #kahani #viralreels #unsunikahaniyan #mythology #ancientindia",
+ "id": "nalakubar",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

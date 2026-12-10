@@ -1,0 +1,158 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "hips",
+     "word": 0
+    },
+    {
+     "id": "ravana",
+     "act": "stop",
+     "word": 13
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "think",
+     "word": 0
+    },
+    {
+     "id": "ravana",
+     "act": "shrink",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 9
+    }
+   ]
+  },
+  "2": {
+   "hang": [
+    {
+     "item": "star",
+     "word": 7
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "rambha",
+     "act": "stop",
+     "word": 7,
+     "target": "ravana"
+    },
+    {
+     "id": "ravana",
+     "act": "strike",
+     "word": 8,
+     "target": "rambha"
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "rambha",
+     "act": "heart",
+     "word": 9
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "rambha",
+     "act": "stop",
+     "word": 0,
+     "target": "ravana"
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "rambha",
+     "act": "weep",
+     "word": 4
+    },
+    {
+     "id": "ravana",
+     "act": "lift",
+     "word": 9
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "nalakubara",
+     "act": "grow",
+     "word": 8
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "nalakubara",
+     "act": "point",
+     "word": 0
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "nalakubara",
+     "act": "strike",
+     "word": 5
+    }
+   ],
+   "hang": [
+    {
+     "item": "crown",
+     "word": 2
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "sita",
+     "act": "pray",
+     "word": 7
+    },
+    {
+     "id": "ravana",
+     "act": "shrink",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 6
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "fall",
+     "word": 8
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.6-flash"
+}
