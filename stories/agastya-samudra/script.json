@@ -1,0 +1,273 @@
+{
+ "title": "समुद्र क्यों पिया गया?",
+ "source": "महाभारत, वन पर्व",
+ "keywords": [
+  "महर्षि अगस्त्य",
+  "कालकेय दानव",
+  "समुद्र आचमन",
+  "देवराज इंद्र",
+  "गंगा अवतरण",
+  "महाभारत"
+ ],
+ "cast": {
+  "agastya": {
+   "preset": "sage",
+   "name": "महर्षि अगस्त्य"
+  },
+  "indra": {
+   "preset": "indra",
+   "name": "देवराज इंद्र"
+  },
+  "demon": {
+   "preset": "demon",
+   "name": "कालकेय असुर"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "ocean",
+   "tod": "storm",
+   "music": "epic",
+   "fx": [
+    "lightning"
+   ],
+   "chars": [
+    {
+     "id": "agastya",
+     "at": "center",
+     "size": "close",
+     "pose": "arms_up",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "ocean",
+   "tod": "night",
+   "music": "mystery",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "demon",
+     "at": "center",
+     "size": "close",
+     "pose": "fight",
+     "expr": "evil",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "devlok",
+   "tod": "day",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "indra",
+     "at": "left",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "agastya",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "ocean",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "agastya",
+     "at": "center",
+     "size": "close",
+     "pose": "hold",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "plain",
+   "tod": "day",
+   "music": "triumph",
+   "fx": [],
+   "chars": [
+    {
+     "id": "indra",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "demon",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "क्या आप जानते हैं | पूरे महासागर को पिया क्यों गया था?",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "agastya"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "महाभारत के अनुसार | सतयुग में कालकेय दानव भयंकर उत्पाद मचा रहे थे।",
+   "pause": 250,
+   "cue": "rewind",
+   "card": "सतयुग कथा"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "वे दिन में समुद्र के गर्त में छुप जाते थे।",
+   "pause": 250,
+   "focus": "demon"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "और रात में बाहर आकर | ऋषियों की हत्या करते थे।",
+   "pause": 300
+  },
+  {
+   "scene": "s2",
+   "who": "demon",
+   "text": "पानी के अंदर | इंद्र भी हमारा कुछ नहीं बिगाड़ सकते!",
+   "pause": 350,
+   "pose": {
+    "demon": "fight"
+   },
+   "expr": {
+    "demon": "evil"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "विवश होकर सभी देव | महर्षि अगस्त्य की शरण में आए।",
+   "pause": 300,
+   "focus": "wide"
+  },
+  {
+   "scene": "s3",
+   "who": "indra",
+   "text": "ऋषिवर, दानवों के विनाश के लिए | समुद्र सुखाना ही होगा!",
+   "pause": 350,
+   "pose": {
+    "indra": "ask"
+   },
+   "expr": {
+    "indra": "stern"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "महर्षि अगस्त्य ने अपनी योगशक्ति जगाई।",
+   "pause": 250,
+   "focus": "agastya"
+  },
+  {
+   "scene": "s4",
+   "who": "agastya",
+   "text": "धर्म रक्षा के लिए | मैं इस महासागर का आचमन करूँगा!",
+   "pause": 350,
+   "pose": {
+    "agastya": "arms_up"
+   },
+   "expr": {
+    "agastya": "angry"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "और उन्होंने एक ही सांस में | पूरा समुद्र पी लिया!",
+   "pause": 400,
+   "cue": "swell",
+   "punch": true,
+   "fx": [
+    "divine_light"
+   ]
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "उजागर हुए असुरों का | देवताओं ने संहार कर दिया।",
+   "pause": 300,
+   "focus": "wide"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "लेकिन इसके बाद समुद्र | युगों तक सूखा ही रहा!",
+   "pause": 350,
+   "cue": "hit",
+   "punch": true
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "बाद में भगीरथ जब गंगा लाए | तब जाकर समुद्र पुनः भरा।",
+   "pause": 400
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जब महर्षि अगस्त्य ने पी लिया पूरा महासागर! 🌊🔥\n\nमहाभारत के वन पर्व की कथा के अनुसार, कालकेय असुर दिन में समुद्र के तल में छुप जाते थे और रात में ऋषियों का संहार करते थे। उन्हें बेनकाब करने के लिए महर्षि अगस्त्य ने एक ही घूंट में पूरे समुद्र का आचमन कर लिया था।\n\nक्या आप जानते थे कि इसके बाद कई युगों तक समुद्र सूखा रहा, जब तक राजा भगीरथ माँ गंगा को पृथ्वी पर नहीं लाए?\n\nकमेंट्स में अपनी राय बताएं! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #agastya #hindumythology #sanatandharma #kahani #storytime #reelsindia #unheardstories #mythology #ancientindia #ganga #bhagirath",
+ "id": "agastya-samudra",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

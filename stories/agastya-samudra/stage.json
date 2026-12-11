@@ -1,0 +1,158 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "agastya",
+     "act": "think",
+     "word": 2
+    },
+    {
+     "id": "agastya",
+     "act": "lift",
+     "word": 7
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "demon",
+     "act": "grow",
+     "word": 8
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "demon",
+     "act": "kneel",
+     "word": 7
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "demon",
+     "act": "strike",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "moon",
+     "word": 1
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "demon",
+     "act": "hips",
+     "word": 5
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "bow",
+     "word": 7,
+     "target": "agastya"
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "point",
+     "word": 7
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "agastya",
+     "act": "meditate",
+     "word": 4
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "agastya",
+     "act": "lift",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "kamandalu",
+     "word": 8
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "agastya",
+     "act": "lift",
+     "word": 8
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "strike",
+     "word": 6,
+     "target": "demon"
+    },
+    {
+     "id": "demon",
+     "act": "fall",
+     "word": 6
+    }
+   ],
+   "hang": [
+    {
+     "item": "sword",
+     "word": 5
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "stop",
+     "word": 6
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 4
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "pray",
+     "word": 4
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.6-flash"
+}
