@@ -1,0 +1,307 @@
+{
+ "title": "जब मरे योद्धा लौटे",
+ "source": "महाभारत, आश्रमवासिक पर्व",
+ "keywords": [
+  "महाभारत",
+  "गंगा",
+  "महर्षि व्यास",
+  "कर्ण",
+  "दुर्योधन",
+  "पुनर्मिलन",
+  "कुरुक्षेत्र"
+ ],
+ "cast": {
+  "vyasa": {
+   "preset": "sage",
+   "name": "महर्षि व्यास"
+  },
+  "karna": {
+   "preset": "karna",
+   "name": "कर्ण"
+  },
+  "duryodhana": {
+   "preset": "duryodhana",
+   "name": "दुर्योधन"
+  },
+  "gandhari": {
+   "preset": "gandhari",
+   "name": "गांधारी"
+  },
+  "kunti": {
+   "preset": "kunti",
+   "name": "कुंती"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "river",
+   "tod": "night",
+   "music": "epic",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "karna",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "smile",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    },
+    {
+     "id": "duryodhana",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "s2": {
+   "bg": "ashram",
+   "tod": "day",
+   "music": "sad",
+   "fx": [],
+   "chars": [
+    {
+     "id": "gandhari",
+     "at": "left",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "kunti",
+     "at": "right",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "river",
+   "tod": "sunset",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "vyasa",
+     "at": "center",
+     "size": "close",
+     "pose": "bless",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "river",
+   "tod": "night",
+   "music": "divine",
+   "fx": [
+    "divine_light",
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "duryodhana",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "karna",
+     "at": "right",
+     "size": "medium",
+     "pose": "hold",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "river",
+   "tod": "dawn",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "kunti",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "gandhari",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s6": {
+   "bg": "mountain",
+   "tod": "dawn",
+   "music": "triumph",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "vyasa",
+     "at": "center",
+     "size": "close",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "महाभारत युद्ध के 15 साल बाद | गंगा नदी से मरे हुए योद्धा | ज़िंदा होकर बाहर निकल आए!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "कुछ साल पहले | वन में रहते हुए धृतराष्ट्र, गांधारी और कुंती | अपने मृत बेटों की याद में रो रहे थे।",
+   "pause": 250,
+   "cue": "rewind",
+   "punch": false,
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "उनकी तड़प देखकर | महर्षि व्यास को उन पर दया आ गई।",
+   "pause": 200,
+   "punch": false,
+   "focus": "gandhari"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "व्यास जी सब को गंगा तट पर ले गए | और पवित्र जल का आवाहन किया।",
+   "pause": 300,
+   "cue": "riser",
+   "punch": false,
+   "focus": "vyasa"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "अचानक गंगा का जल चमक उठा | और कर्ण, अभिमन्यु, दुर्योधन समेत | सभी वीर जल से प्रकट हो गए!",
+   "pause": 300,
+   "cue": "swell",
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "पर सबसे बड़ा चमत्कार ये था | कि उन वीरों में कोई दुश्मनी या क्रोध नहीं था।",
+   "pause": 250,
+   "punch": false,
+   "focus": "wide"
+  },
+  {
+   "scene": "s4",
+   "who": "duryodhana",
+   "text": "आज पांडव और कौरव में कोई बैर नहीं है, | हम केवल भाई हैं!",
+   "pause": 300,
+   "punch": false,
+   "focus": "duryodhana"
+  },
+  {
+   "scene": "s4",
+   "who": "karna",
+   "text": "माता कुंती, | देखिए आपका ज्येष्ठ पुत्र | आज शाश्वत शांति में है।",
+   "pause": 300,
+   "punch": false,
+   "focus": "karna"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "रात भर पूरे परिवार ने | बिछड़े हुए अपनों को गले लगाया | और खुशियां मनाईं।",
+   "pause": 250,
+   "punch": false,
+   "focus": "wide"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "लेकिन जैसे ही सुबह की पहली किरण फूटी | सभी योद्धा मुस्कुराते हुए | वापस गंगा में समा गए।",
+   "pause": 300,
+   "punch": false,
+   "focus": "wide"
+  },
+  {
+   "scene": "s6",
+   "who": "vyasa",
+   "text": "जो स्त्रियां अपने पतियों के साथ जाना चाहती हैं, | वे गंगा में प्रवेश करें!",
+   "pause": 300,
+   "punch": true,
+   "focus": "vyasa"
+  },
+  {
+   "scene": "s6",
+   "who": "narrator",
+   "text": "सच्ची क्षमा और प्रेम के आगे | मृत्यु की दीवारें भी ढह जाती हैं।",
+   "pause": 350,
+   "punch": false,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "क्या आप जानते हैं कि महाभारत युद्ध के 15 साल बाद कर्ण और दुर्योधन वापस लौट आए थे? 🌊✨\n\nआश्रमवासिक पर्व में महर्षि व्यास ने गंगा नदी से सभी मृत योद्धाओं को एक रात के लिए जीवित किया था। उस रात न कोई शत्रु था, न कोई क्रोध—केवल प्रेम और क्षमा थी।\n\n'अवैरेण समायुक्ताः सर्वे ते वीरवत्तमाः।'\n(महाभारत, आश्रमवासिक पर्व)\n\nक्या मृत्यु के बाद दुश्मनी खत्म हो जाती है? अपनी राय कमेंट्स में बताएं! 🙏\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #krishna #karna #duryodhana #sanatandharma #hindumythology #kahani #reelsindia #unheardstories #vyasa #ganga #ashramavasikaparva",
+ "id": "ganga-raat",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
