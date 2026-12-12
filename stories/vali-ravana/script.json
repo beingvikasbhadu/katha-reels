@@ -1,0 +1,299 @@
+{
+ "title": "बाली की कांख में रावण",
+ "source": "वाल्मीकि रामायण, उत्तर काण्ड",
+ "keywords": [
+  "रावण",
+  "बाली",
+  "कांख",
+  "संध्या वंदन",
+  "चार समुद्र",
+  "अग्नि साक्षी",
+  "घमंड"
+ ],
+ "cast": {
+  "ravana": {
+   "preset": "ravana",
+   "name": "रावण"
+  },
+  "vali": {
+   "body": "monkey",
+   "skin": "gold",
+   "head": "mukut",
+   "dhoti": "gold",
+   "top": "none",
+   "beard": "none",
+   "mustache": false,
+   "jewelry": "royal",
+   "name": "बाली"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "ocean",
+   "tod": "sunset",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "vali",
+     "at": "center",
+     "size": "close",
+     "pose": "dhyana",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "ocean",
+   "tod": "sunset",
+   "music": "battle",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "vali",
+     "at": "right",
+     "size": "medium",
+     "pose": "dhyana",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "ravana",
+     "at": "left",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "evil",
+     "sit": false,
+     "back": false,
+     "enter": "left"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "mountain",
+   "tod": "storm",
+   "music": "epic",
+   "fx": [
+    "lightning"
+   ],
+   "chars": [
+    {
+     "id": "vali",
+     "at": "center",
+     "size": "medium",
+     "pose": "hold",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "ravana",
+     "at": "left",
+     "size": "close",
+     "pose": "knees",
+     "expr": "fear",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "court",
+   "tod": "night",
+   "music": "divine",
+   "fx": [
+    "fire"
+   ],
+   "chars": [
+    {
+     "id": "ravana",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "vali",
+     "at": "right",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "क्या आप जानते हैं, | रावण एक वानर की कांख में दबा तड़प रहा था?",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "pose": {
+    "vali": "dhyana"
+   },
+   "expr": {
+    "vali": "calm"
+   },
+   "focus": "vali"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "अहंकार में चूर रावण, | बाली को मारने समुद्र तट पहुंचा।",
+   "pause": 250,
+   "focus": "vali"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "वहां बाली आंखें मूंदकर | संध्या वंदन में लीन थे।",
+   "pause": 200,
+   "pose": {
+    "ravana": "fight"
+   },
+   "expr": {
+    "ravana": "evil"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "ravana",
+   "text": "रावण ने सोचा, | पीछे से वार कर इसे खत्म कर दूंगा!",
+   "pause": 250,
+   "pose": {
+    "ravana": "point"
+   },
+   "expr": {
+    "ravana": "angry"
+   },
+   "focus": "ravana"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "पर झपटते ही, | बाली ने उसे कीड़े की तरह कांख में दबा लिया!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "vali": "hold"
+   },
+   "expr": {
+    "vali": "stern",
+    "ravana": "fear"
+   },
+   "focus": "vali"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "रावण छटपटाता रहा, | और बाली चारों समुद्रों की परिक्रमा करते रहे।",
+   "pause": 250,
+   "pose": {
+    "vali": "hold",
+    "ravana": "knees"
+   },
+   "expr": {
+    "vali": "calm",
+    "ravana": "fear"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "आकाश में दम घुटने से | रावण का सारा घमंड टूट गया।",
+   "pause": 250,
+   "focus": "ravana"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "नीचे आते ही लंकापति | कांपते हुए चरणों में गिर पड़ा।",
+   "pause": 250,
+   "cue": "sting",
+   "pose": {
+    "ravana": "knees"
+   },
+   "expr": {
+    "ravana": "weary"
+   },
+   "focus": "ravana"
+  },
+  {
+   "scene": "s4",
+   "who": "ravana",
+   "text": "रावण बोला, | हे वीर! अग्नि को साक्षी मानकर मित्रता कर लो।",
+   "pause": 300,
+   "pose": {
+    "ravana": "namaste"
+   },
+   "expr": {
+    "ravana": "weary"
+   },
+   "focus": "ravana"
+  },
+  {
+   "scene": "s4",
+   "who": "vali",
+   "text": "बाली ने हंसकर | उस पराजित अहंकारी को क्षमा कर दिया।",
+   "pause": 250,
+   "pose": {
+    "vali": "bless"
+   },
+   "expr": {
+    "vali": "smile"
+   },
+   "focus": "vali"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "जो रावण त्रिलोक में अजेय था, | उसने वानर से प्राणों की भीख मांगी।",
+   "pause": 300,
+   "cue": "dhum",
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "अहंकार चाहे कितना भी बड़ा हो, | संयम के आगे झुक जाता है।",
+   "pause": 300,
+   "focus": "vali"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जब अहंकारी रावण को एक वानर ने अपनी कांख में दबा लिया! 😱\n\nवाल्मीकि रामायण के उत्तर कांड के अनुसार, जब रावण ने संध्या वंदन कर रहे किष्किंधा नरेश बाली पर पीछे से वार करना चाहा, तो बाली ने उसे बिना देखे अपनी कांख में जकड़ लिया। बाली रावण को दबाए-दबाए चारों समुद्रों की परिक्रमा करते रहे। अंत में पराजित रावण को अग्नि साक्षी मानकर बाली से मित्रता करनी पड़ी।\n\nक्या आपको रावण और बाली के इस प्रसंग के बारे में पहले से पता था? कमेंट में बताइए! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#ramayan #ravana #vali #kishkindha #hindumythology #sanatandharma #kahani #reelsindia #storytime #ramayana #viralreels",
+ "id": "vali-ravana",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

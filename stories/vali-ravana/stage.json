@@ -1,0 +1,168 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "vali",
+     "act": "hips",
+     "word": 6
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "enter_right",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "sword",
+     "word": 6
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "vali",
+     "act": "meditate",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "diya",
+     "word": 4
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "think",
+     "word": 2
+    },
+    {
+     "id": "ravana",
+     "act": "strike",
+     "word": 5,
+     "target": "vali"
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "shrink",
+     "word": 6
+    },
+    {
+     "id": "vali",
+     "act": "fight",
+     "word": 11,
+     "target": "ravana"
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "weep",
+     "word": 1
+    },
+    {
+     "id": "vali",
+     "act": "fly",
+     "word": 8
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "fall",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 0
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "vali",
+     "act": "land",
+     "word": 1
+    },
+    {
+     "id": "ravana",
+     "act": "kneel",
+     "word": 8,
+     "target": "vali"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "pray",
+     "word": 8,
+     "target": "vali"
+    }
+   ],
+   "hang": [
+    {
+     "item": "diya",
+     "word": 4
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "vali",
+     "act": "bless",
+     "word": 7,
+     "target": "ravana"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "bow",
+     "word": 12,
+     "target": "vali"
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "vali",
+     "act": "hips",
+     "word": 6
+    },
+    {
+     "id": "ravana",
+     "act": "bow",
+     "word": 9
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
