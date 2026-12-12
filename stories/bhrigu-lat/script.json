@@ -1,0 +1,287 @@
+{
+ "title": "ऋषि का प्रहार",
+ "source": "श्रीमद्भागवत पुराण, दशम स्कंध",
+ "keywords": [
+  "महर्षि भृगु",
+  "भगवान विष्णु",
+  "क्षीरसागर",
+  "महादेव",
+  "सत्त्वगुण",
+  "पदचिह्न"
+ ],
+ "cast": {
+  "bhrigu": {
+   "preset": "sage",
+   "name": "महर्षि भृगु"
+  },
+  "shiva": {
+   "preset": "shiva",
+   "name": "भगवान शिव"
+  },
+  "vishnu": {
+   "preset": "vishnu",
+   "name": "भगवान विष्णु"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "ocean",
+   "tod": "divine",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "bhrigu",
+     "at": "left",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "vishnu",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "ashram",
+   "tod": "day",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "bhrigu",
+     "at": "center",
+     "size": "close",
+     "pose": "think",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "kailash",
+   "tod": "storm",
+   "music": "anger",
+   "fx": [
+    "lightning"
+   ],
+   "chars": [
+    {
+     "id": "bhrigu",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "shiva",
+     "at": "right",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "ocean",
+   "tod": "night",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "bhrigu",
+     "at": "left",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "vishnu",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "ocean",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "petals",
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "vishnu",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "bhrigu",
+     "at": "right",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "surprised",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "भगवान विष्णु की छाती पर | ऋषि की लात का निशान | आज भी क्यों पूजा जाता है?",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "सरस्वती तट पर | ऋषियों में विवाद छिड़ा | कि त्रिदेवों में सत्त्वगुण का प्रतीक कौन है?",
+   "pause": 200,
+   "cue": "rewind",
+   "focus": "bhrigu"
+  },
+  {
+   "scene": "s2",
+   "who": "bhrigu",
+   "text": "मैं स्वयं जाकर | तीनों देवों के क्रोध और धैर्य की परीक्षा लूँगा।",
+   "pause": 250,
+   "pose": {
+    "bhrigu": "point"
+   },
+   "focus": "bhrigu"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "कैलाश पर जब भृगु ने अपमान किया, | तो महादेव ने त्रिशूल उठा लिया।",
+   "pause": 250,
+   "cue": "hit",
+   "focus": "shiva"
+  },
+  {
+   "scene": "s3",
+   "who": "shiva",
+   "text": "मर्यादाहीन मुनि! | शिव के तिरस्कार का फल मृत्यु है!",
+   "pause": 300,
+   "cue": "sting",
+   "punch": true,
+   "focus": "shiva"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "वहाँ से भागकर भृगु क्षीरसागर पहुँचे, | जहाँ श्रीहरि योगनिद्रा में विश्राम कर रहे थे।",
+   "pause": 250,
+   "focus": "wide"
+  },
+  {
+   "scene": "s4",
+   "who": "bhrigu",
+   "text": "अतिथि सामने खड़ा है, | और तुम आँखें मूँदे पड़े हो?",
+   "pause": 250,
+   "cue": "riser",
+   "focus": "bhrigu"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "अहंकार में अंधे भृगु ने | सीधे भगवान की छाती पर लात मार दी!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "लेकिन अगले ही पल, | नारायण मुस्कुराते हुए उठे।",
+   "pause": 250,
+   "cue": "swell",
+   "focus": "vishnu"
+  },
+  {
+   "scene": "s5",
+   "who": "vishnu",
+   "text": "मुनिवर! मेरी वज्र जैसी छाती से | आपके कोमल चरणों में | चोट तो नहीं आई?",
+   "pause": 350,
+   "punch": true,
+   "focus": "vishnu"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "श्रीहरि ने वह पदचिह्न | सदा के लिए अपनी छाती पर धारण कर लिया।",
+   "pause": 250,
+   "focus": "wide"
+  },
+  {
+   "scene": "s5",
+   "who": "bhrigu",
+   "text": "प्रभु! आपके इस असीम धैर्य के आगे | मेरा सारा अहंकार भस्म हो गया।",
+   "pause": 300,
+   "pose": {
+    "bhrigu": "namaste"
+   },
+   "expr": {},
+   "focus": "bhrigu"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "क्रोध को क्षमा से जीतना ही | सच्ची दिव्यता की पहचान है।",
+   "pause": 250,
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "ऋषि की लात का निशान भगवान की छाती पर क्यों पूजा जाता है? 😱\n\nश्रीमद्भागवत पुराण के दशम स्कंध (अध्याय 89) के अनुसार, महर्षि भृगु त्रिदेवों में सबसे श्रेष्ठ सत्त्वगुणी देव की परीक्षा लेने निकले थे।\n\nजब उन्होंने योगनिद्रा में लीन भगवान विष्णु की छाती पर प्रहार किया, तो भगवान ने क्रोध करने के बजाय उनके चरणों को सहलाया और उस चरण-चिह्न को 'भृगुलता' के रूप में सदा के लिए अपने वक्षस्थल पर धारण कर लिया।\n\nक्रोध को क्षमा से जीतना ही सच्ची दिव्यता की पहचान है।\n\nक्या आप भृगु ऋषि के इस पदचिह्न के बारे में जानते थे? अपने विचार कमेंट्स में ज़रूर बताएं!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#bhagavatam #vishnu #shiva #sanatandharma #hindumythology #reelsindia #mahadev #puran #kahani #storytime #devotional #spiritualstory #krishna",
+ "id": "bhrigu-lat",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

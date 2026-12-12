@@ -1,0 +1,181 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "vishnu",
+     "act": "heart",
+     "word": 3
+    },
+    {
+     "id": "bhrigu",
+     "act": "bow",
+     "word": 13
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 13
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "bhrigu",
+     "act": "think",
+     "word": 5
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "bhrigu",
+     "act": "hips",
+     "word": 0
+    },
+    {
+     "id": "bhrigu",
+     "act": "exit_right",
+     "word": 11
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "bhrigu",
+     "act": "point",
+     "word": 5,
+     "target": "shiva"
+    },
+    {
+     "id": "shiva",
+     "act": "lift",
+     "word": 11
+    }
+   ],
+   "hang": [
+    {
+     "item": "trident",
+     "word": 10
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "point",
+     "word": 4,
+     "target": "bhrigu"
+    },
+    {
+     "id": "bhrigu",
+     "act": "exit_left",
+     "word": 8
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "bhrigu",
+     "act": "walk",
+     "word": 5
+    },
+    {
+     "id": "vishnu",
+     "act": "sleep",
+     "word": 8
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "bhrigu",
+     "act": "point",
+     "word": 5,
+     "target": "vishnu"
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "bhrigu",
+     "act": "strike",
+     "word": 10,
+     "target": "vishnu"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "vishnu",
+     "act": "rise",
+     "word": 7
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "vishnu",
+     "act": "heart",
+     "word": 4
+    },
+    {
+     "id": "vishnu",
+     "act": "ask",
+     "word": 10
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "vishnu",
+     "act": "heart",
+     "word": 10
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "bhrigu",
+     "act": "kneel",
+     "word": 6
+    },
+    {
+     "id": "bhrigu",
+     "act": "bow",
+     "word": 11,
+     "target": "vishnu"
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "vishnu",
+     "act": "bless",
+     "word": 3,
+     "target": "bhrigu"
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 7
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
