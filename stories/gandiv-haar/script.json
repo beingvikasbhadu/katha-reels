@@ -1,0 +1,240 @@
+{
+ "title": "जब गांडीव हारा",
+ "source": "महाभारत, मौसल पर्व",
+ "keywords": [
+  "गांडीव",
+  "अर्जुन",
+  "श्रीकृष्ण",
+  "अक्षय तरकश",
+  "दिव्यास्त्र",
+  "महर्षि व्यास",
+  "काल"
+ ],
+ "cast": {
+  "arjun": {
+   "preset": "arjun",
+   "name": "अर्जुन"
+  },
+  "sage": {
+   "preset": "sage",
+   "name": "महर्षि व्यास"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "plain",
+   "tod": "sunset",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "center",
+     "size": "close",
+     "pose": "hold",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "battlefield",
+   "tod": "storm",
+   "music": "battle",
+   "fx": [],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "center",
+     "size": "close",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "battlefield",
+   "tod": "storm",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "center",
+     "size": "close",
+     "pose": "weep",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "ashram",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "left",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "sad",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "sage",
+     "at": "right",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "जिस गांडीव से महाभारत जीता गया, | वह साधारण लाठियों के आगे क्यों हारा?",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "expr": {
+    "arjun": "fear"
+   }
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "श्रीकृष्ण के प्रयाण के बाद, | अर्जुन द्वारका की स्त्रियों की रक्षा में निकले।",
+   "pause": 200
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "तभी रास्ते में | लाठियां लिए लुटेरों ने अचानक धावा बोल दिया!",
+   "pause": 200,
+   "cue": "dhum",
+   "punch": true,
+   "expr": {
+    "arjun": "angry"
+   },
+   "pose": {
+    "arjun": "fight"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "अर्जुन ने गांडीव तानना चाहा, | पर वह हाथ में पत्थर बन गया!",
+   "pause": 250,
+   "cue": "hit",
+   "punch": true,
+   "expr": {
+    "arjun": "surprised"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "उन्होंने दिव्यास्त्रों का स्मरण किया, | पर एक भी मंत्र याद नहीं आया!",
+   "pause": 250,
+   "cue": "sting",
+   "punch": true,
+   "expr": {
+    "arjun": "fear"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "और सबसे बड़ा आघात, | अक्षय तरकश के सारे बाण समाप्त हो गए!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "scene": "s3",
+   "who": "arjun",
+   "text": "हे माधव! | क्या मेरी सारी शक्ति मुझे छोड़ गई?",
+   "pause": 300,
+   "focus": "arjun",
+   "expr": {
+    "arjun": "sad"
+   },
+   "pose": {
+    "arjun": "weep"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "असहाय अर्जुन अपनी आंखों के सामने | सब कुछ लुटते देखते रह गए।",
+   "pause": 250,
+   "cue": "riser"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "पराजित अर्जुन रोते हुए | महर्षि व्यास के चरणों में पहुंचे।",
+   "pause": 200,
+   "focus": "wide"
+  },
+  {
+   "scene": "s4",
+   "who": "sage",
+   "text": "पार्थ, व्यर्थ मत रोओ। | तुम्हारे भीतर स्वयं भगवान श्रीकृष्ण लड़ रहे थे।",
+   "pause": 300,
+   "cue": "swell",
+   "focus": "sage"
+  },
+  {
+   "scene": "s4",
+   "who": "sage",
+   "text": "कार्य पूरा हुआ, | तो काल ने वह तेज वापस ले लिया।",
+   "pause": 300,
+   "punch": true,
+   "focus": "sage"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "सत्य यही है, मनुष्य नहीं, | केवल समय बलवान होता है।",
+   "pause": 350,
+   "cue": "boom",
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "गांडीवधारी अर्जुन साधारण लाठियों से क्यों हार गए? 🏹\n\nमहाभारत युद्ध के छत्तीस वर्ष बाद जब भगवान श्रीकृष्ण ने अपनी लीला समेटी, तो अर्जुन द्वारका की स्त्रियों को लेकर हस्तिनापुर लौट रहे थे। रास्ते में आभीर लुटेरों ने हमला किया, और पहली बार अग्निदेव का दिया 'अक्षय तरकश' खाली हो गया! अर्जुन अपने दिव्यास्त्र तक भूल गए।\n\nमहर्षि व्यास ने अर्जुन को समझाया कि शक्ति व्यक्ति की नहीं, बल्कि समय और ईश्वर की कृपा की होती है।\n\nक्या आपको महाभारत का यह रहस्य पता था? अपनी राय कमेंट्स में बताएं!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #krishna #arjun #gandiv #vedvyas #sanatandharma #hindumythology #storytime #reelsindia #dwarka #kahani #mythologyfacts #bhagavadgita",
+ "id": "gandiv-haar",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

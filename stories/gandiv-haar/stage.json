@@ -1,0 +1,169 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "lift",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 1
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "pray",
+     "word": 0
+    },
+    {
+     "id": "arjun",
+     "act": "walk",
+     "word": 12
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "stop",
+     "word": 7
+    },
+    {
+     "id": "arjun",
+     "act": "fight",
+     "word": 9
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "shoot",
+     "word": 3
+    },
+    {
+     "id": "arjun",
+     "act": "shrink",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 2
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "think",
+     "word": 3
+    },
+    {
+     "id": "arjun",
+     "act": "stop",
+     "word": 10
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "fall",
+     "word": 9
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "pray",
+     "word": 0
+    },
+    {
+     "id": "arjun",
+     "act": "ask",
+     "word": 6
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "weep",
+     "word": 0
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "kneel",
+     "word": 7,
+     "target": "sage"
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "sage",
+     "act": "bless",
+     "word": 0,
+     "target": "arjun"
+    },
+    {
+     "id": "sage",
+     "act": "heart",
+     "word": 8
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "sage",
+     "act": "point",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 4
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "bow",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 6
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
