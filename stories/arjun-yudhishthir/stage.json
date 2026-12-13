@@ -1,0 +1,144 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "strike",
+     "word": 10,
+     "target": "yudhishthira"
+    }
+   ],
+   "hang": [
+    {
+     "item": "sword",
+     "word": 8
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "fall",
+     "word": 4
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "point",
+     "word": 12,
+     "target": "arjun"
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 8
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "lift",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "sword",
+     "word": 8
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "strike",
+     "word": 11,
+     "target": "yudhishthira"
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "stop",
+     "word": 5,
+     "target": "arjun"
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "point",
+     "word": 5,
+     "target": "arjun"
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "weep",
+     "word": 12
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "strike",
+     "word": 10
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "stop",
+     "word": 2,
+     "target": "arjun"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "enter_right",
+     "word": 8
+    },
+    {
+     "id": "arjun",
+     "act": "bow",
+     "word": 11,
+     "target": "yudhishthira"
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "heart",
+     "word": 8,
+     "target": "yudhishthira"
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

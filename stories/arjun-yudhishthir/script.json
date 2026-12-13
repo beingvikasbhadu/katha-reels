@@ -1,0 +1,343 @@
+{
+ "title": "अर्जुन की गुप्त प्रतिज्ञा",
+ "source": "महाभारत, कर्ण पर्व",
+ "keywords": [
+  "गांडीव",
+  "युधिष्ठिर",
+  "अर्जुन",
+  "प्रतिज्ञा",
+  "श्रीकृष्ण",
+  "कर्ण पर्व"
+ ],
+ "cast": {
+  "arjun": {
+   "preset": "arjun",
+   "name": "अर्जुन"
+  },
+  "yudhishthira": {
+   "preset": "yudhishthira",
+   "name": "युधिष्ठिर"
+  },
+  "krishna": {
+   "preset": "krishna",
+   "name": "श्रीकृष्ण"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "battlefield",
+   "tod": "blood",
+   "music": "anger",
+   "fx": [
+    "smoke",
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "left",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "yudhishthira",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "court",
+   "tod": "day",
+   "music": "tense",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "yudhishthira",
+     "at": "right",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "court",
+   "tod": "storm",
+   "music": "battle",
+   "fx": [
+    "lightning"
+   ],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "left",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "krishna",
+     "at": "center",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "yudhishthira",
+     "at": "right",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "court",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "left",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "krishna",
+     "at": "right",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "court",
+   "tod": "dawn",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "yudhishthira",
+     "at": "right",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "अर्जुन ने अपने ही बड़े भाई युधिष्ठिर पर | तलवार क्यों तान दी थी?",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "prop": "sword"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "कर्ण के तीरों से घायल युधिष्ठिर | शिविर में असह्य पीड़ा से कराह रहे थे।",
+   "pause": 250,
+   "cue": "rewind",
+   "pose": {
+    "yudhishthira": "knees"
+   },
+   "expr": {
+    "yudhishthira": "weary"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "yudhishthira",
+   "text": "अर्जुन को देख वे क्रोध में चीखे— | 'अपना गांडीव किसी और को सौंप दो!'",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "yudhishthira": "point"
+   },
+   "expr": {
+    "yudhishthira": "angry"
+   },
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "सुनते ही अर्जुन ने तुरंत म्यान से | भारी तलवार खींच ली!",
+   "pause": 250,
+   "cue": "sting",
+   "punch": true,
+   "prop": "sword",
+   "pose": {
+    "arjun": "fight"
+   },
+   "expr": {
+    "arjun": "angry"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "उनकी गुप्त प्रतिज्ञा थी— | जो गांडीव का तिरस्कार करे, उसका सिर काट देना!",
+   "pause": 300,
+   "expr": {
+    "krishna": "stern"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "krishna",
+   "text": "श्रीकृष्ण ने तुरंत हाथ थामा— | 'ठहरो पार्थ! धर्म इतना सरल नहीं!'",
+   "pause": 300,
+   "pose": {
+    "krishna": "stop"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s3",
+   "who": "krishna",
+   "text": "'बड़े भाई का 'तू' कहकर अपमान करना भी, | उसके वध समान है!'",
+   "pause": 350,
+   "cue": "riser",
+   "punch": true,
+   "focus": "krishna"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "अर्जुन ने कटु वचन कहकर युधिष्ठिर का अपमान किया, | पर फिर फूट-फूटकर रो पड़े।",
+   "pause": 300,
+   "pose": {
+    "arjun": "weep"
+   },
+   "expr": {
+    "arjun": "sad"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "इस घोर पाप के प्रायश्चित में | अर्जुन अपनी ही गर्दन काटने लगे!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "prop": "sword",
+   "pose": {
+    "arjun": "fight"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "krishna",
+   "text": "श्रीकृष्ण मुस्कुराए— 'रुको! | अपनी बड़ाई करना भी आत्महत्या समान है!'",
+   "pause": 350,
+   "cue": "swell",
+   "punch": true,
+   "pose": {
+    "krishna": "ask"
+   },
+   "expr": {
+    "krishna": "smile"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "अर्जुन ने अपने गुण गाए, | और रोते हुए युधिष्ठिर के चरण पकड़ लिए।",
+   "pause": 300,
+   "pose": {
+    "arjun": "knees"
+   }
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "धर्म केवल कठोर नियमों में नहीं, | विवेक और करुणा में बसता है।",
+   "pause": 400,
+   "pose": {
+    "arjun": "namaste",
+    "yudhishthira": "bless"
+   },
+   "expr": {
+    "arjun": "serene",
+    "yudhishthira": "smile"
+   }
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जब अर्जुन ने अपने ही ज्येष्ठ भ्राता युधिष्ठिर पर तान दी थी तलवार! ⚔️\n\nमहाभारत के कर्ण पर्व (अध्याय 68-71) में एक अत्यंत रोमांचक प्रसंग आता है। अर्जुन की प्रतिज्ञा थी कि जो भी उनके गांडीव धनुष का अपमान करेगा, वे उसका वध कर देंगे। जब युधिष्ठिर ने व्यथित होकर गांडीव किसी और को देने को कहा, तो अर्जुन तलवार निकाल बैठे!\n\nतब योगेश्वर श्रीकृष्ण ने सूक्ष्म धर्म का रहस्य उजागर किया— ज्येष्ठ का अपमान करना उसके वध समान है, और स्वयं की प्रशंसा करना आत्महत्या समान!\n\nक्या आप श्रीकृष्ण के इस अद्भुत विवेक के बारे में पहले से जानते थे? कमेंट्स में जरूर बताएं! 💬\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #krishna #arjuna #yudhishthira #karnaparva #sanatandharma #hindumythology #kahani #reelsindia #vedicwisdom #mythologyfacts #indianculture",
+ "id": "arjun-yudhishthir",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
