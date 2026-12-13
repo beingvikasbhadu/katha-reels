@@ -1,0 +1,283 @@
+{
+ "title": "जब सुदर्शन ने पीछा किया",
+ "source": "श्रीमद्भागवत महापुराण, नवम स्कंध",
+ "keywords": [
+  "दुर्वासा",
+  "अम्बरीष",
+  "सुदर्शन",
+  "एकादशी",
+  "वैकुंठ",
+  "भक्तपराधीन"
+ ],
+ "cast": {
+  "durvasa": {
+   "preset": "sage",
+   "name": "महर्षि दुर्वासा"
+  },
+  "ambarisha": {
+   "preset": "king",
+   "name": "राजा अम्बरीष"
+  },
+  "vishnu": {
+   "preset": "vishnu",
+   "name": "श्रीहरि विष्णु"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "court",
+   "tod": "day",
+   "music": "tense",
+   "fx": [
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "ambarisha",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "durvasa",
+     "at": "right",
+     "size": "medium",
+     "pose": "pointL",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "battlefield",
+   "tod": "storm",
+   "music": "battle",
+   "fx": [
+    "fire"
+   ],
+   "chars": [
+    {
+     "id": "durvasa",
+     "at": "center",
+     "size": "close",
+     "pose": "arms_up",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "devlok",
+   "tod": "divine",
+   "music": "mystery",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "durvasa",
+     "at": "left",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "vishnu",
+     "at": "right",
+     "size": "giant",
+     "pose": "stop",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "court",
+   "tod": "sunset",
+   "music": "divine",
+   "fx": [
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "durvasa",
+     "at": "left",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "ambarisha",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "सुदर्शन चक्र पूरे एक साल तक | दुर्वासा मुनि के पीछे दौड़ता रहा!",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "durvasa"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "राजा अम्बरीष ने द्वादशी बीतने के डर से | केवल एक घूंट जल पिया था।",
+   "pause": 200,
+   "cue": "rewind",
+   "focus": "ambarisha"
+  },
+  {
+   "scene": "s1",
+   "who": "durvasa",
+   "text": "मेरे आने से पहले जल पी लिया? | अब मेरा क्रोध देख!",
+   "pause": 220,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "durvasa": "fight"
+   },
+   "expr": {
+    "durvasa": "angry"
+   },
+   "focus": "durvasa"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "क्रोध में दुर्वासा ने अम्बरीष को भस्म करने के लिए | कृत्या राक्षसी पैदा की।",
+   "pause": 200,
+   "expr": {
+    "ambarisha": "calm"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "तभी सुदर्शन चक्र प्रकट हुआ! | उसने कृत्या को जलाया और दुर्वासा के पीछे पड़ गया।",
+   "pause": 250,
+   "cue": "swell",
+   "prop": "chakra",
+   "focus": "durvasa"
+  },
+  {
+   "scene": "s2",
+   "who": "durvasa",
+   "text": "मुझे बचाओ! | कोई इस आग से मुझे बचाओ!",
+   "pause": 200,
+   "pose": {
+    "durvasa": "arms_up"
+   },
+   "expr": {
+    "durvasa": "fear"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "दुर्वासा ब्रह्मा और शिव के पास भागे, | पर किसी ने रक्षा नहीं की।",
+   "pause": 220,
+   "focus": "durvasa"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "वे वैकुंठ पहुंचे, | तब श्रीहरि ने वो कहा जो किसी ने नहीं सुना था।",
+   "pause": 250,
+   "cue": "riser",
+   "focus": "vishnu"
+  },
+  {
+   "scene": "s3",
+   "who": "vishnu",
+   "text": "अहं भक्तपराधीनः! | मैं अपने भक्त के वश में हूँ दुर्वासा, | स्वतंत्र नहीं!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "vishnu": "stop"
+   },
+   "expr": {
+    "vishnu": "stern"
+   },
+   "focus": "vishnu"
+  },
+  {
+   "scene": "s3",
+   "who": "vishnu",
+   "text": "सुदर्शन केवल अम्बरीष के कहने पर रुकेगा, | जाओ उसके चरण पकड़ो!",
+   "pause": 250,
+   "focus": "vishnu"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "पूरे एक वर्ष तक अम्बरीष भूखे प्यासे | अतिथि दुर्वासा की राह देखते रहे!",
+   "pause": 250,
+   "cue": "dhum",
+   "punch": true,
+   "focus": "ambarisha"
+  },
+  {
+   "scene": "s4",
+   "who": "ambarisha",
+   "text": "हे सुदर्शन, शांत हो जाइए! | ऋषि को जीवनदान दीजिए।",
+   "pause": 250,
+   "pose": {
+    "ambarisha": "namaste"
+   },
+   "expr": {
+    "ambarisha": "calm"
+   },
+   "focus": "ambarisha"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "भगवान को कठोर तप से नहीं, | केवल निष्काम प्रेम से बांधा जा सकता है।",
+   "pause": 300,
+   "cue": "swell",
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जब भगवान विष्णु ने खुद कहा — 'मैं स्वतंत्र नहीं हूँ!' 😱\n\nश्रीमद्भागवत के नवम स्कंध में कथा आती है कि जब क्रोधी दुर्वासा ने राजा अम्बरीष पर कृत्या छोड़ी, तब सुदर्शन चक्र ने दुर्वासा का पीछा किया। दुर्वासा तीनों लोकों में पूरे एक संवत्सर (साल) तक भागते रहे, और अम्बरीष ने अतिथि के सम्मान में पूरे एक वर्ष तक अन्न का दाना नहीं छुआ!\n\nवैकुंठ में श्रीहरि ने स्पष्ट कहा:\n'अहं भक्तपराधीनो ह्यस्वतन्त्र इव द्विज।'\n\nक्या आप जानते थे कि अम्बरीष पूरे एक साल तक दुर्वासा के लौटने का भूखे रहकर इंतज़ार करते रहे?\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#bhagavatam #vishnu #sudarshanchakra #durvasa #ambarisha #krishna #hindumythology #sanatandharma #puran #kahani #storytime #reelsindia #bhakti",
+ "id": "ambarish",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

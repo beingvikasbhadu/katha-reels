@@ -1,0 +1,197 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "ambarisha",
+     "act": "pray",
+     "word": 0
+    },
+    {
+     "id": "durvasa",
+     "act": "walk",
+     "word": 10
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "ambarisha",
+     "act": "lift",
+     "word": 12
+    }
+   ],
+   "hang": [
+    {
+     "item": "kamandalu",
+     "word": 11
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "durvasa",
+     "act": "point",
+     "word": 9,
+     "target": "ambarisha"
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "durvasa",
+     "act": "strike",
+     "word": 12,
+     "target": "ambarisha"
+    },
+    {
+     "id": "ambarisha",
+     "act": "pray",
+     "word": 6
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "durvasa",
+     "act": "weep",
+     "word": 13
+    }
+   ],
+   "hang": [
+    {
+     "item": "chakra",
+     "word": 2
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "durvasa",
+     "act": "weep",
+     "word": 1
+    },
+    {
+     "id": "durvasa",
+     "act": "exit_right",
+     "word": 7
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "durvasa",
+     "act": "weep",
+     "word": 6
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "durvasa",
+     "act": "kneel",
+     "word": 2
+    },
+    {
+     "id": "vishnu",
+     "act": "stand",
+     "word": 4
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "vishnu",
+     "act": "heart",
+     "word": 4
+    },
+    {
+     "id": "vishnu",
+     "act": "point",
+     "word": 9,
+     "target": "durvasa"
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "vishnu",
+     "act": "point",
+     "word": 7,
+     "target": "durvasa"
+    },
+    {
+     "id": "durvasa",
+     "act": "bow",
+     "word": 10
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "ambarisha",
+     "act": "meditate",
+     "word": 5
+    },
+    {
+     "id": "durvasa",
+     "act": "kneel",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 2
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "ambarisha",
+     "act": "pray",
+     "word": 1
+    },
+    {
+     "id": "ambarisha",
+     "act": "bless",
+     "word": 7,
+     "target": "durvasa"
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "ambarisha",
+     "act": "heart",
+     "word": 8
+    },
+    {
+     "id": "durvasa",
+     "act": "bow",
+     "word": 10,
+     "target": "ambarisha"
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 8
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
