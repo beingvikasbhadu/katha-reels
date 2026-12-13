@@ -1,0 +1,313 @@
+{
+ "title": "लक्ष्मण का महाबलिदान",
+ "source": "वाल्मीकि रामायण, उत्तर कांड",
+ "keywords": [
+  "कालदेव",
+  "दुर्वासा",
+  "श्राप",
+  "वचन",
+  "परित्याग",
+  "सरयू"
+ ],
+ "cast": {
+  "ram": {
+   "preset": "ram",
+   "name": "श्रीराम"
+  },
+  "lakshman": {
+   "preset": "lakshman",
+   "name": "लक्ष्मण"
+  },
+  "yama": {
+   "preset": "yama",
+   "name": "कालदेव"
+  },
+  "sage": {
+   "preset": "sage",
+   "name": "ऋषि दुर्वासा"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "palace",
+   "tod": "night",
+   "music": "tense",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "ram",
+     "at": "left",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "lakshman",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "court",
+   "tod": "sunset",
+   "music": "mystery",
+   "fx": [
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "ram",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "yama",
+     "at": "right",
+     "size": "medium",
+     "pose": "pointL",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "gate",
+   "tod": "sunset",
+   "music": "anger",
+   "fx": [
+    "fire"
+   ],
+   "chars": [
+    {
+     "id": "lakshman",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "sage",
+     "at": "right",
+     "size": "medium",
+     "pose": "pointL",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "court",
+   "tod": "night",
+   "music": "sad",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "ram",
+     "at": "left",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "lakshman",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "river",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "petals",
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "lakshman",
+     "at": "center",
+     "size": "close",
+     "pose": "dhyana",
+     "expr": "serene",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "श्रीराम ने अपने प्राणप्रिय भाई लक्ष्मण को | मृत्युदंड का आदेश क्यों दिया था?",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "इस कठोर फैसले के पीछे छिपा था | एक ऋषि का भयंकर श्राप।",
+   "pause": 200,
+   "focus": "lakshman"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "एक दिन स्वयं कालदेव | एक तपस्वी के वेश में अयोध्या पहुंचे।",
+   "pause": 200,
+   "cue": "dhum",
+   "focus": "yama"
+  },
+  {
+   "scene": "s2",
+   "who": "yama",
+   "text": "प्रभु, हमारी गुप्त वार्ता के बीच जो भी आएगा, | उसका वध आपको करना होगा!",
+   "pause": 250,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "yama": "pointL"
+   },
+   "expr": {
+    "yama": "stern"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "राम ने प्रतिज्ञा ली, | और लक्ष्मण को पहरे पर तैनात कर दिया।",
+   "pause": 200,
+   "focus": "ram"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "तभी वहां क्रोधी ऋषि दुर्वासा आ पहुंचे।",
+   "pause": 180,
+   "cue": "riser",
+   "focus": "sage"
+  },
+  {
+   "scene": "s3",
+   "who": "sage",
+   "text": "मुझे तुरंत राम से मिलना है, | वरना पूरे रघुकुल को भस्म कर दूंगा!",
+   "pause": 250,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "sage": "arms_up"
+   },
+   "expr": {
+    "sage": "angry"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "लक्ष्मण ने सोचा— | कुल के विनाश से अच्छा मेरा अकेला मरना है!",
+   "pause": 220,
+   "focus": "lakshman"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "वे सीधे कक्ष के भीतर चले गए | और नियम टूट गया।",
+   "pause": 200,
+   "cue": "sting",
+   "focus": "lakshman"
+  },
+  {
+   "scene": "s4",
+   "who": "lakshman",
+   "text": "भ्राता, अपनी प्रतिज्ञा निभाइए | और मुझे मृत्युदंड दीजिए।",
+   "pause": 250,
+   "pose": {
+    "lakshman": "namaste"
+   },
+   "expr": {
+    "lakshman": "serene"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "गुरु वशिष्ठ ने कहा— | साधु पुरुष का परित्याग ही उसका वध माना जाता है।",
+   "pause": 220,
+   "cue": "hit",
+   "punch": true,
+   "focus": "ram"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "राम ने भारी मन से लक्ष्मण को हमेशा के लिए त्याग दिया।",
+   "pause": 200,
+   "focus": "ram"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "वचन पूरा करने, लक्ष्मण सरयू तट पर समाधि में लीन हो गए | और शेषनाग रूप में वैकुंठ लौटे।",
+   "pause": 250,
+   "cue": "swell",
+   "punch": true,
+   "focus": "lakshman"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "रघुकुल की मर्यादा में वचन का मान | अपने प्राणों से भी ऊपर था।",
+   "pause": 220,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "श्रीराम ने क्यों दिया था अपने ही प्रिय भाई लक्ष्मण को मृत्युदंड? 🏹\n\nवाल्मीकि रामायण (उत्तर कांड) के अनुसार, जब कालदेव श्रीराम से एकांत वार्ता करने आए, तब वचन था कि बीच में आने वाले को मृत्युदंड मिलेगा।\n\nऋषि दुर्वासा के भस्म करने के श्राप से पूरे रघुकुल को बचाने के लिए लक्ष्मण जी स्वयं कक्ष में प्रविष्ट हो गए। गुरु वशिष्ठ के सुझाव पर मर्यादा की रक्षा हेतु श्रीराम ने लक्ष्मण जी का परित्याग किया, जो शास्त्रों में वध के समान माना गया है।\n\nक्या आप लक्ष्मण जी के इस सर्वोच्च बलिदान के बारे में जानते थे? अपने विचार कमेंट्स में लिखें।\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#ramayan #lakshman #shrirama #uttarkand #ayodhya #sanatandharma #hindumythology #reelsindia #kahani #unsunikahaniya #sheshnag #raghuvansh #dharmik",
+ "id": "lakshman-tyag",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

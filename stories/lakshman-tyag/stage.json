@@ -1,0 +1,186 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "ram",
+     "act": "heart",
+     "word": 3
+    },
+    {
+     "id": "ram",
+     "act": "point",
+     "word": 9,
+     "target": "lakshman"
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "ram",
+     "act": "weep",
+     "word": 1
+    },
+    {
+     "id": "lakshman",
+     "act": "bow",
+     "word": 2
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 11
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "yama",
+     "act": "walk",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 0
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "yama",
+     "act": "point",
+     "word": 10
+    },
+    {
+     "id": "ram",
+     "act": "stop",
+     "word": 12
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "ram",
+     "act": "heart",
+     "word": 2
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "sage",
+     "act": "lift",
+     "word": 2
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "sage",
+     "act": "point",
+     "word": 10,
+     "target": "lakshman"
+    },
+    {
+     "id": "lakshman",
+     "act": "stop",
+     "word": 6
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "lakshman",
+     "act": "think",
+     "word": 2
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "lakshman",
+     "act": "exit_right",
+     "word": 5
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "lakshman",
+     "act": "kneel",
+     "word": 0
+    },
+    {
+     "id": "lakshman",
+     "act": "pray",
+     "word": 6,
+     "target": "ram"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "ram",
+     "act": "think",
+     "word": 7
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "ram",
+     "act": "weep",
+     "word": 3
+    },
+    {
+     "id": "lakshman",
+     "act": "bow",
+     "word": 10
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "lakshman",
+     "act": "meditate",
+     "word": 8
+    },
+    {
+     "id": "lakshman",
+     "act": "vanish",
+     "word": 17
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 16
+    }
+   ]
+  },
+  "13": {
+   "hang": [
+    {
+     "item": "crown",
+     "word": 2
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
