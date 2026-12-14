@@ -1,0 +1,156 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "hips",
+     "word": 2
+    },
+    {
+     "id": "ravana",
+     "act": "kneel",
+     "word": 12
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "meditate",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "diya",
+     "word": 6
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "kartavirya",
+     "act": "lift",
+     "word": 8
+    },
+    {
+     "id": "kartavirya",
+     "act": "stop",
+     "word": 11
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "stand",
+     "word": 6
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "point",
+     "word": 4,
+     "target": "kartavirya"
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "strike",
+     "word": 7,
+     "target": "kartavirya"
+    }
+   ],
+   "hang": [
+    {
+     "item": "mace",
+     "word": 0
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "kartavirya",
+     "act": "lift",
+     "word": 1
+    },
+    {
+     "id": "ravana",
+     "act": "fall",
+     "word": 9
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "sleep",
+     "word": 7
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "pulastya",
+     "act": "ask",
+     "word": 12,
+     "target": "kartavirya"
+    }
+   ],
+   "hang": [
+    {
+     "item": "staff",
+     "word": 4
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "kartavirya",
+     "act": "bow",
+     "word": 2,
+     "target": "pulastya"
+    },
+    {
+     "id": "kartavirya",
+     "act": "give",
+     "word": 10,
+     "target": "pulastya"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "shrink",
+     "word": 9
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "kneel",
+     "word": 6
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

@@ -1,0 +1,349 @@
+{
+ "title": "जब रावण बंदी बना",
+ "source": "वाल्मीकि रामायण, उत्तर काण्ड",
+ "keywords": [
+  "रावण",
+  "सहस्रबाहु अर्जुन",
+  "नर्मदा",
+  "शिवलिंग",
+  "पुलस्त्य",
+  "कारागार",
+  "अहंकार"
+ ],
+ "cast": {
+  "ravana": {
+   "preset": "ravana",
+   "name": "रावण"
+  },
+  "kartavirya": {
+   "body": "man",
+   "skin": "wheat",
+   "head": "mukut",
+   "dhoti": "gold",
+   "top": "maroon",
+   "beard": "black",
+   "mustache": true,
+   "jewelry": "royal",
+   "item_r": "mace",
+   "name": "सहस्रबाहु अर्जुन"
+  },
+  "pulastya": {
+   "preset": "sage",
+   "name": "महर्षि पुलस्त्य"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "court",
+   "tod": "night",
+   "music": "tense",
+   "fx": [
+    "fire"
+   ],
+   "chars": [
+    {
+     "id": "kartavirya",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "ravana",
+     "at": "right",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "weary",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "river",
+   "tod": "dawn",
+   "music": "calm",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "ravana",
+     "at": "center",
+     "size": "close",
+     "pose": "dhyana",
+     "expr": "serene",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "river",
+   "tod": "day",
+   "music": "battle",
+   "fx": [
+    "rain"
+   ],
+   "chars": [
+    {
+     "id": "kartavirya",
+     "at": "left",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "laugh",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "ravana",
+     "at": "right",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false,
+     "enter": "right"
+    }
+   ]
+  },
+  "s4": {
+   "bg": "court",
+   "tod": "day",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "kartavirya",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "pulastya",
+     "at": "left",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "calm",
+     "sit": false,
+     "back": false,
+     "enter": "left"
+    }
+   ]
+  },
+  "s5": {
+   "bg": "mountain",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "ravana",
+     "at": "center",
+     "size": "close",
+     "pose": "think",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "त्रिलोक विजेता रावण | किसी युद्ध में नहीं, | एक राजा के खेल में बंदी बन गया था!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "pose": {
+    "kartavirya": "point"
+   },
+   "expr": {
+    "kartavirya": "stern",
+    "ravana": "weary"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "नर्मदा तट पर | रावण बालू का शिवलिंग बनाकर | ध्यान में लीन था।",
+   "pause": 250,
+   "cue": "rewind",
+   "punch": false,
+   "focus": "ravana"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "तभी महिष्मती नरेश सहस्रबाहु अर्जुन ने | अपनी हज़ार भुजाओं से | नदी रोक दी!",
+   "pause": 300,
+   "cue": "dhum",
+   "punch": true,
+   "pose": {
+    "kartavirya": "arms_up"
+   },
+   "expr": {
+    "kartavirya": "laugh"
+   },
+   "focus": "kartavirya"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "जल का बहाव उलटा हुआ, | और रावण की पूजा सामग्री | बह गई!",
+   "pause": 250,
+   "punch": false,
+   "pose": {
+    "ravana": "fight"
+   },
+   "expr": {
+    "ravana": "angry"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s3",
+   "who": "ravana",
+   "text": "क्रोधित होकर रावण चिल्लाया, | 'किसने लंकापति की पूजा | नष्ट करने का दुस्साहस किया!'",
+   "pause": 350,
+   "punch": false,
+   "pose": {
+    "ravana": "pointL"
+   },
+   "expr": {
+    "ravana": "evil"
+   },
+   "focus": "ravana"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "गदा उठाकर रावण ने | सहस्रबाहु पर भीषण वार किया।",
+   "pause": 250,
+   "punch": false,
+   "pose": {
+    "ravana": "fight",
+    "kartavirya": "fight"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "सहस्रबाहु हँसे | और रावण को एक पशु की तरह | बाँध लिया!",
+   "pause": 350,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "kartavirya": "rest"
+   },
+   "expr": {
+    "kartavirya": "laugh",
+    "ravana": "weary"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "अजेय दशानन | महिष्मती के कारागार में | बेबस पड़ा रहा।",
+   "pause": 300,
+   "punch": false,
+   "pose": {
+    "ravana": "knees"
+   },
+   "expr": {
+    "ravana": "sad"
+   },
+   "focus": "ravana"
+  },
+  {
+   "scene": "s4",
+   "who": "pulastya",
+   "text": "तब रावण के दादा महर्षि पुलस्त्य ने | सहस्रबाहु से पौत्र की मुक्ति माँगी।",
+   "pause": 350,
+   "punch": false,
+   "pose": {
+    "pulastya": "ask"
+   },
+   "expr": {
+    "pulastya": "calm"
+   },
+   "focus": "pulastya"
+  },
+  {
+   "scene": "s4",
+   "who": "kartavirya",
+   "text": "मुनिवर के सम्मान में | सहस्रबाहु ने तुरंत | रावण को मुक्त कर दिया।",
+   "pause": 300,
+   "cue": "swell",
+   "punch": false,
+   "pose": {
+    "kartavirya": "namaste"
+   },
+   "expr": {
+    "kartavirya": "calm"
+   },
+   "focus": "kartavirya"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "रावण का सारा घमंड | एक ही झटके में | धूल बन गया।",
+   "pause": 250,
+   "punch": false,
+   "pose": {
+    "ravana": "think"
+   },
+   "expr": {
+    "ravana": "sad"
+   },
+   "focus": "ravana"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "शक्ति का अहंकार | केवल पराजय और अपमान लाता है।",
+   "pause": 300,
+   "punch": false,
+   "pose": {
+    "ravana": "knees"
+   },
+   "expr": {
+    "ravana": "weary"
+   },
+   "focus": "ravana"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "क्या आप जानते हैं कि रावण को एक राजा ने पशु की तरह बंदी बना लिया था? ⚔️\n\nवाल्मीकि रामायण के उत्तर काण्ड के अनुसार, जब रावण नर्मदा किनारे शिवलिंग बनाकर पूजा कर रहा था, तब सहस्रबाहु अर्जुन ने अपनी हज़ार भुजाओं से नदी का प्रवाह रोक दिया। जल के उलटे बहाव ने रावण की पूजा बहा दी। युद्ध में सहस्रबाहु ने रावण को पकड़कर बंदी बना लिया। बाद में महर्षि पुलस्त्य के कहने पर ही रावण को जीवनदान मिला।\n\nक्या आपको यह प्रसंग पहले से पता था? कमेंट्स में अपनी राय ज़रूर लिखें!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#ramayan #ravana #sahastrabahu #sanatandharma #hindumythology #kahani #reelsindia #valmikiramayan #mahishmati #vedas #itihas #shiva #trendingreels",
+ "id": "kartavirya-ravana",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
