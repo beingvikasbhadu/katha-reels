@@ -1,0 +1,188 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "nahusha",
+     "act": "lift",
+     "word": 2
+    },
+    {
+     "id": "nahusha",
+     "act": "think",
+     "word": 7
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "nahusha",
+     "act": "pray",
+     "word": 4
+    },
+    {
+     "id": "nahusha",
+     "act": "hips",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "crown",
+     "word": 7
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "nahusha",
+     "act": "hips",
+     "word": 3
+    },
+    {
+     "id": "nahusha",
+     "act": "point",
+     "word": 7
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "nahusha",
+     "act": "lift",
+     "word": 2
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "nahusha",
+     "act": "point",
+     "word": 3,
+     "target": "sage"
+    },
+    {
+     "id": "sage",
+     "act": "stop",
+     "word": 4
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "nahusha",
+     "act": "strike",
+     "word": 9,
+     "target": "sage"
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "sage",
+     "act": "point",
+     "word": 3,
+     "target": "nahusha"
+    },
+    {
+     "id": "nahusha",
+     "act": "fall",
+     "word": 8
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "bhima",
+     "act": "fall",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 1
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "walk",
+     "word": 1
+    },
+    {
+     "id": "bhima",
+     "act": "weep",
+     "word": 8
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "stop",
+     "word": 1
+    },
+    {
+     "id": "yudhishthira",
+     "act": "pray",
+     "word": 9
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "bless",
+     "word": 2
+    },
+    {
+     "id": "nahusha",
+     "act": "stand",
+     "word": 9
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "nahusha",
+     "act": "bow",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "crown",
+     "word": 2
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "pray",
+     "word": 0
+    },
+    {
+     "id": "nahusha",
+     "act": "kneel",
+     "word": 10
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
