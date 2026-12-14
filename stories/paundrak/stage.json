@@ -1,0 +1,147 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "paundraka",
+     "act": "think",
+     "word": 2
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "paundraka",
+     "act": "hips",
+     "word": 8
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "paundraka",
+     "act": "lift",
+     "word": 5
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "paundraka",
+     "act": "point",
+     "word": 6
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "doot",
+     "act": "walk",
+     "word": 2
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "doot",
+     "act": "point",
+     "word": 4,
+     "target": "krishna"
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "lift",
+     "word": 8
+    },
+    {
+     "id": "doot",
+     "act": "exit_right",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "chakra",
+     "word": 8
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "paundraka",
+     "act": "fight",
+     "word": 4
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "shoot",
+     "word": 9,
+     "target": "paundraka"
+    }
+   ],
+   "hang": [
+    {
+     "item": "chakra",
+     "word": 9
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "paundraka",
+     "act": "fall",
+     "word": 12
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "think",
+     "word": 5
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "bless",
+     "word": 12
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 12
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "meditate",
+     "word": 7
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

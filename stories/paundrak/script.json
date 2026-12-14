@@ -1,0 +1,288 @@
+{
+ "title": "नकली कृष्ण का मोक्ष",
+ "source": "श्रीमद्भागवत पुराण, दशम स्कंध, अध्याय ६६",
+ "keywords": [
+  "पौण्ड्रक",
+  "नकली वासुदेव",
+  "सुदर्शन चक्र",
+  "सारूप्य मोक्ष",
+  "काशी",
+  "द्वारका"
+ ],
+ "cast": {
+  "krishna": {
+   "preset": "krishna",
+   "name": "श्रीकृष्ण"
+  },
+  "paundraka": {
+   "body": "man",
+   "skin": "brown",
+   "head": "krishna",
+   "dhoti": "yellow",
+   "top": "gold",
+   "beard": "none",
+   "mustache": true,
+   "jewelry": "royal",
+   "item_l": "conch",
+   "item_r": "sword",
+   "halo": "gold",
+   "name": "पौण्ड्रक"
+  },
+  "doot": {
+   "preset": "soldier",
+   "name": "दूत"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "court",
+   "tod": "day",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "paundraka",
+     "at": "center",
+     "size": "close",
+     "pose": "hips",
+     "expr": "evil",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "palace",
+   "tod": "day",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "doot",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false,
+     "enter": "right"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "battlefield",
+   "tod": "sunset",
+   "music": "battle",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "left",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "paundraka",
+     "at": "right",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "battlefield",
+   "tod": "blood",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "center",
+     "size": "giant",
+     "pose": "hold2",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "क्या एक ढोंगी | श्रीकृष्ण का रूप चुराकर | मोक्ष पा सकता है?",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "paundraka"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "भागवत कथा में | करूष देश का राजा पौण्ड्रक | खुद को असली वासुदेव मानता था।",
+   "pause": 300,
+   "pose": {
+    "paundraka": "arms_up"
+   },
+   "expr": {
+    "paundraka": "laugh"
+   }
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "उसने मोरपंख, पीतांबर | और नकली भुजाएं लगाकर | अपनी पूजा शुरू करवा दी।",
+   "pause": 250,
+   "pose": {
+    "paundraka": "hips"
+   },
+   "expr": {
+    "paundraka": "evil"
+   }
+  },
+  {
+   "scene": "s1",
+   "who": "paundraka",
+   "text": "असली वासुदेव मैं हूँ! | वह ग्वाला कृष्ण तो | ढोंगी है!",
+   "pause": 300,
+   "cue": "hit",
+   "pose": {
+    "paundraka": "point"
+   },
+   "expr": {
+    "paundraka": "angry"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "उसने द्वारका दूत भेजकर | भगवान श्रीकृष्ण को ही | सीधी चुनौती दे दी!",
+   "pause": 250,
+   "cue": "rewind",
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "doot",
+   "text": "कृष्ण! | हमारे महाराज का आदेश है, | सारे दिव्य चिन्ह तुरंत त्याग दो!",
+   "pause": 300,
+   "pose": {
+    "doot": "pointL"
+   },
+   "expr": {
+    "doot": "stern"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "krishna",
+   "text": "चिंता मत करो, | मैं स्वयं काशी आकर | अपना चक्र उसे सौंपूँगा।",
+   "pause": 350,
+   "cue": "riser",
+   "punch": true,
+   "pose": {
+    "krishna": "bless"
+   },
+   "expr": {
+    "krishna": "smile"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "काशी में पौण्ड्रक | नकली हथियारों के साथ | सामने आ खड़ा हुआ।",
+   "pause": 300,
+   "focus": "wide"
+  },
+  {
+   "scene": "s3",
+   "who": "krishna",
+   "text": "पौण्ड्रक! | तुमने मेरे चिन्ह माँगे थे, | तो संभालो मेरा सुदर्शन!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "krishna": "point"
+   },
+   "expr": {
+    "krishna": "angry"
+   },
+   "prop": "chakra"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "सुदर्शन चक्र चला | और एक ही प्रहार में | उस अहंकारी का सिर कट गया!",
+   "pause": 300,
+   "cue": "boom",
+   "pose": {
+    "paundraka": "knees"
+   },
+   "expr": {
+    "paundraka": "fear"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "पर इसके बाद | सबसे बड़ा रहस्य सामने आया!",
+   "pause": 250,
+   "cue": "swell",
+   "punch": true
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "दिन-रात श्रीकृष्ण का चिंतन करने के कारण, | उस पाखंडी को सीधे 'सारूप्य मोक्ष' मिला!",
+   "pause": 350,
+   "prop": "lotus"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "द्वेष से ही सही, | परमात्मा का निरंतर ध्यान | अंततः मुक्ति ही देता है।",
+   "pause": 300
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "क्या एक ढोंगी श्रीकृष्ण की नकल करके मोक्ष पा सकता है? 🦚\n\nश्रीमद्भागवत पुराण के 10वें स्कंध में कथा आती है करूष देश के राजा पौण्ड्रक की। उसने मोरपंख, पीतांबर और नकली चक्र धारण कर खुद को असली 'वासुदेव' घोषित कर दिया था। उसने श्रीकृष्ण को अपने दिव्य चिन्ह त्यागने का आदेश भेजा।\n\nश्रीकृष्ण ने युद्ध में सुदर्शन चक्र से उसका वध कर दिया, लेकिन मृत्यु के बाद जो हुआ वह सबको चकित कर देता है—24 घंटे कृष्ण के रूप का चिंतन करने के कारण उसे 'सारूप्य मोक्ष' मिला!\n\nक्या आप जानते थे कि द्वेषवश भी ईश्वर का निरंतर ध्यान मोक्ष दिला सकता है? कमेंट में बताइए! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#krishna #bhagavatam #paundraka #sanatandharma #hindumythology #dwarka #lordkrishna #kahani #mythology #reelsindia #dailyreels #spiritualjourney #sanatan",
+ "id": "paundrak",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
