@@ -1,0 +1,159 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "kaushika",
+     "act": "hips",
+     "word": 13
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "kaushika",
+     "act": "meditate",
+     "word": 2
+    },
+    {
+     "id": "kaushika",
+     "act": "stand",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "kamandalu",
+     "word": 2
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "kaushika",
+     "act": "point",
+     "word": 3
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "kaushika",
+     "act": "hips",
+     "word": 9
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "kaushika",
+     "act": "ask",
+     "word": 3
+    },
+    {
+     "id": "stri",
+     "act": "stop",
+     "word": 14
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 0
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "kaushika",
+     "act": "point",
+     "word": 4,
+     "target": "stri"
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "stri",
+     "act": "stop",
+     "word": 0
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "stri",
+     "act": "point",
+     "word": 11
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "kaushika",
+     "act": "walk",
+     "word": 1
+    },
+    {
+     "id": "vyadha",
+     "act": "ask",
+     "word": 4
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "vyadha",
+     "act": "point",
+     "word": 4,
+     "target": "kaushika"
+    },
+    {
+     "id": "kaushika",
+     "act": "shrink",
+     "word": 11
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "vyadha",
+     "act": "heart",
+     "word": 6
+    }
+   ],
+   "hang": [
+    {
+     "item": "diya",
+     "word": 10
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "kaushika",
+     "act": "fall",
+     "word": 5,
+     "target": "vyadha"
+    },
+    {
+     "id": "vyadha",
+     "act": "bless",
+     "word": 7
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

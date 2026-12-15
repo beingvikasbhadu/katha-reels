@@ -1,0 +1,295 @@
+{
+ "title": "कसाई ने सिखाया धर्म",
+ "source": "महाभारत, वन पर्व",
+ "keywords": [
+  "कौशिक",
+  "बगुला",
+  "तपस्या",
+  "पतिव्रता",
+  "मिथिला",
+  "धर्मव्याध",
+  "माता-पिता"
+ ],
+ "cast": {
+  "kaushika": {
+   "preset": "sage",
+   "name": "ऋषि कौशिक"
+  },
+  "stri": {
+   "preset": "village_woman",
+   "name": "पतिव्रता स्त्री"
+  },
+  "vyadha": {
+   "body": "man",
+   "skin": "wheat",
+   "head": "turban",
+   "dhoti": "brown",
+   "top": "none",
+   "beard": "black",
+   "mustache": true,
+   "jewelry": "none",
+   "name": "धर्मव्याध"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "city",
+   "tod": "day",
+   "music": "mystery",
+   "chars": [
+    {
+     "id": "kaushika",
+     "at": "left",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "surprised"
+    },
+    {
+     "id": "vyadha",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "calm"
+    }
+   ],
+   "fx": []
+  },
+  "s2": {
+   "bg": "forest",
+   "tod": "day",
+   "music": "anger",
+   "fx": [
+    "fire",
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "kaushika",
+     "at": "center",
+     "size": "close",
+     "pose": "point",
+     "expr": "angry"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "village",
+   "tod": "sunset",
+   "music": "tense",
+   "chars": [
+    {
+     "id": "kaushika",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "angry"
+    },
+    {
+     "id": "stri",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "serene"
+    }
+   ],
+   "fx": []
+  },
+  "s4": {
+   "bg": "city",
+   "tod": "day",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "kaushika",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "sad"
+    },
+    {
+     "id": "vyadha",
+     "at": "right",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "smile"
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "जिस ऋषि की आँख से आग निकलती थी, | एक साधारण कसाई ने उसका घमंड तोड़ दिया!",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "expr": {
+    "kaushika": "surprised",
+    "vyadha": "calm"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "वन में तपस्वी कौशिक पर | एक बगुले ने बीट कर दी।",
+   "pause": 200,
+   "cue": "rewind",
+   "expr": {
+    "kaushika": "angry"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "kaushika",
+   "text": "तेरी ये हिम्मत! | भस्म हो जा!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "kaushika": "point"
+   },
+   "expr": {
+    "kaushika": "angry"
+   },
+   "fx": [
+    "fire",
+    "embers"
+   ]
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "देखते ही पक्षी जलकर राख हो गया। | कौशिक को अहंकार हो गया।",
+   "pause": 250,
+   "expr": {
+    "kaushika": "stern"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "अगले दिन भिक्षा माँगने पर | एक स्त्री ने पति की सेवा के कारण देर कर दी।",
+   "pause": 250,
+   "expr": {
+    "kaushika": "angry",
+    "stri": "serene"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "kaushika",
+   "text": "तूने ब्राह्मण को रोका? | भस्म होना चाहती है?",
+   "pause": 250,
+   "pose": {
+    "kaushika": "stop"
+   },
+   "expr": {
+    "kaushika": "angry"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "stri",
+   "text": "शांत रहिए, | मैं वन का बगुला नहीं जिसे आप जला देंगे।",
+   "pause": 350,
+   "cue": "sting",
+   "punch": true,
+   "pose": {
+    "stri": "namaste"
+   },
+   "expr": {
+    "stri": "serene",
+    "kaushika": "surprised"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "stri",
+   "text": "सच्चा धर्म सीखना है, | तो मिथिला के कसाई धर्मव्याध के पास जाइए।",
+   "pause": 300,
+   "pose": {
+    "stri": "pointL"
+   },
+   "expr": {
+    "stri": "serene"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "वहाँ पहुँचते ही कसाई बोला, | 'उस पतिव्रता ने ही आपको भेजा है न?'",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "expr": {
+    "kaushika": "surprised",
+    "vyadha": "calm"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "vyadha",
+   "text": "तप के अहंकार में आप बूढ़े माता-पिता को छोड़ आए! | वो पाप था।",
+   "pause": 300,
+   "pose": {
+    "vyadha": "bless"
+   },
+   "expr": {
+    "vyadha": "calm",
+    "kaushika": "sad"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "vyadha",
+   "text": "कर्म कोई भी हो, | माता-पिता की सेवा ही सबसे बड़ा धर्म है।",
+   "pause": 300,
+   "cue": "swell",
+   "pose": {
+    "vyadha": "bless"
+   },
+   "expr": {
+    "vyadha": "smile",
+    "kaushika": "calm"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "ऋषि कसाई के चरणों में गिर पड़े | और माता-पिता की सेवा में लौट आए।",
+   "pause": 300,
+   "punch": true,
+   "pose": {
+    "kaushika": "namaste"
+   },
+   "expr": {
+    "kaushika": "calm"
+   }
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "एक महान तपस्वी को मांस बेचने वाले के चरणों में क्यों झुकना पड़ा? 🤯\n\nमहाभारत के वन पर्व में ऋषि कौशिक और धर्मव्याध की अद्भुत कथा आती है। जब ऋषि को अपनी दृष्टि से पक्षी भस्म करने का घमंड हुआ, तो एक गृहणी और मिथिला के कसाई ने बिना देखे उनका सारा सच बता दिया।\n\nधर्मव्याध ने ऋषि को सिखाया कि बूढ़े माता-पिता को बेसहारा छोड़कर वन में की गई तपस्या व्यर्थ है। निष्काम भाव से स्वधर्म निभाना ही सच्ची तपस्या है।\n\nक्या आप धर्मव्याध की इस कथा के बारे में पहले से जानते थे? कमेंट्स में बताइए!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #sanatandharma #hindumythology #dharmavyadha #rishi #kahani #reelsindia #storytime #bhagavadgita #indianculture #vedas #itihas",
+ "id": "dharmavyadh",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
