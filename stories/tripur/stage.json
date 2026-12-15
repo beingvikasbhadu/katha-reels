@@ -1,0 +1,141 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "lift",
+     "word": 0
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "think",
+     "word": 11
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "meditate",
+     "word": 0
+    }
+   ],
+   "hang": [
+    {
+     "item": "moon",
+     "word": 2
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "pray",
+     "word": 0
+    },
+    {
+     "id": "indra",
+     "act": "ask",
+     "word": 9
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "stop",
+     "word": 11
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "demon",
+     "act": "strike",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "diya",
+     "word": 9
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "demon",
+     "act": "point",
+     "word": 0
+    },
+    {
+     "id": "demon",
+     "act": "hips",
+     "word": 9
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "rise",
+     "word": 11
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "lift",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 11
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "point",
+     "word": 6
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "shoot",
+     "word": 4
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "bless",
+     "word": 3
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

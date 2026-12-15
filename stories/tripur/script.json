@@ -1,0 +1,249 @@
+{
+ "title": "त्रिपुरारी का रहस्य",
+ "source": "शिव पुराण, रुद्र संहिता, युद्ध खंड",
+ "keywords": [
+  "त्रिपुरासुर",
+  "त्रिपुरारी",
+  "महादेव",
+  "विष्णु",
+  "ब्रह्मा",
+  "पिनाक",
+  "रथ",
+  "भस्म",
+  "धर्म"
+ ],
+ "cast": {
+  "shiva": {
+   "preset": "shiva",
+   "name": "महादेव"
+  },
+  "indra": {
+   "preset": "indra",
+   "name": "देवराज इंद्र"
+  },
+  "demon": {
+   "preset": "demon",
+   "name": "तारकाक्ष"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "battlefield",
+   "tod": "blood",
+   "music": "epic",
+   "fx": [
+    "fire",
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "shiva",
+     "at": "center",
+     "size": "giant",
+     "pose": "fight",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "kailash",
+   "tod": "day",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "indra",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "shiva",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "city",
+   "tod": "sunset",
+   "music": "mystery",
+   "fx": [
+    "smoke"
+   ],
+   "chars": [
+    {
+     "id": "demon",
+     "at": "center",
+     "size": "close",
+     "pose": "hips",
+     "expr": "evil",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "cosmic",
+   "tod": "divine",
+   "music": "epic",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "shiva",
+     "at": "center",
+     "size": "giant",
+     "pose": "fight",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "महादेव के जिस बाण ने त्रिपुरासुर भस्म किया, | जानते हैं वह बाण कौन था?",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "prop": "bow"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "तारकासुर के तीन पुत्रों ने | सोने, चांदी और लोहे के उड़ते नगर बनाए।",
+   "pause": 250,
+   "cue": "rewind"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "शर्त थी—हज़ार वर्ष बाद जब तीनों एक सीध में आएं, | तभी एक बाण से मिटेंगे।",
+   "pause": 250
+  },
+  {
+   "scene": "s2",
+   "who": "indra",
+   "text": "महादेव! वे तीनों लोकों पर भारी हैं, | उनका अंत कीजिए!",
+   "pause": 250,
+   "pose": {
+    "indra": "ask"
+   },
+   "expr": {
+    "indra": "fear"
+   },
+   "focus": "indra"
+  },
+  {
+   "scene": "s2",
+   "who": "shiva",
+   "text": "वे धर्म पर चलते मेरे भक्त हैं। | मैं उन पर बाण नहीं चलाऊंगा।",
+   "pause": 300,
+   "pose": {
+    "shiva": "stop"
+   },
+   "expr": {
+    "shiva": "calm"
+   },
+   "focus": "shiva"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "तब माया के प्रभाव से | असुरों ने धर्म और शिव-पूजा त्याग दी।",
+   "pause": 250,
+   "cue": "sting"
+  },
+  {
+   "scene": "s3",
+   "who": "demon",
+   "text": "हटाओ यह पूजा! | अब तीनों लोकों में हम ही ईश्वर हैं!",
+   "pause": 300,
+   "punch": true,
+   "pose": {
+    "demon": "point"
+   },
+   "expr": {
+    "demon": "evil"
+   },
+   "focus": "demon"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "अधर्म फैलते ही हज़ार वर्ष बाद | तीनों नगर एक रेखा में आए।",
+   "pause": 250,
+   "cue": "riser"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "पृथ्वी रथ बनी, ब्रह्मा सारथी, | और स्वयं श्रीहरि विष्णु बने संहारक बाण!",
+   "pause": 300,
+   "punch": true,
+   "prop": "bow"
+  },
+  {
+   "scene": "s4",
+   "who": "shiva",
+   "text": "जहाँ धर्म छूटा, | वहाँ काल का प्रहार तय है!",
+   "pause": 250,
+   "cue": "hit",
+   "expr": {
+    "shiva": "angry"
+   },
+   "focus": "shiva"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "महादेव के एक ही प्रहार ने | तीनों नगरों को राख बना दिया।",
+   "pause": 300,
+   "fx": [
+    "fire",
+    "embers"
+   ]
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "इसीलिए वे कहलाए त्रिपुरारी। | अधर्म पर शिव भी क्षमा नहीं करते।",
+   "pause": 350
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "महादेव के जिस बाण ने त्रिपुरासुर को भस्म किया, वह बाण स्वयं कौन थे? 🔥\n\nशिव पुराण (रुद्र संहिता, युद्ध खंड) के अनुसार, तारकासुर के तीनों पुत्र शिवजी के परम भक्त थे। जब तक वे धर्म पर रहे, महादेव ने स्वयं उन पर अस्त्र उठाने से मना कर दिया। फिर जब अधर्म बढ़ा, तो पूरी पृथ्वी रथ बनी, ब्रह्मा जी सारथी बने और साक्षात भगवान विष्णु संहारक बाण बने!\n\nक्या आपको यह रहस्य पहले से पता था? कमेंट्स में 'हर हर महादेव' ज़रूर लिखें!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#shivpuran #mahadev #tripurari #bholenath #harharmahadev #hindumythology #sanatandharma #shiva #kahani #reelsindia #mythologyreels #viralreels",
+ "id": "tripur",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
