@@ -1,0 +1,175 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "bhishma",
+     "act": "sleep",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 2
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "prabhas",
+     "act": "hips",
+     "word": 9
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "prabhas",
+     "act": "think",
+     "word": 3
+    },
+    {
+     "id": "prabhas",
+     "act": "walk",
+     "word": 11
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "prabhas",
+     "act": "lift",
+     "word": 12
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "vashishtha",
+     "act": "meditate",
+     "word": 0
+    },
+    {
+     "id": "vashishtha",
+     "act": "stand",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "kamandalu",
+     "word": 7
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "vashishtha",
+     "act": "point",
+     "word": 3,
+     "target": "prabhas"
+    },
+    {
+     "id": "prabhas",
+     "act": "bow",
+     "word": 9
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "prabhas",
+     "act": "pray",
+     "word": 2,
+     "target": "vashishtha"
+    },
+    {
+     "id": "vashishtha",
+     "act": "bless",
+     "word": 8,
+     "target": "prabhas"
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "vashishtha",
+     "act": "point",
+     "word": 2,
+     "target": "prabhas"
+    },
+    {
+     "id": "prabhas",
+     "act": "weep",
+     "word": 9
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "ganga",
+     "act": "offer",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 6
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "ganga",
+     "act": "stop",
+     "word": 7
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "bhishma",
+     "act": "stand",
+     "word": 4
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "bhishma",
+     "act": "kneel",
+     "word": 11
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "bhishma",
+     "act": "bow",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 2
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

@@ -1,0 +1,292 @@
+{
+ "title": "भीष्म का पिछला जन्म",
+ "source": "महाभारत, आदि पर्व",
+ "keywords": [
+  "भीष्म",
+  "द्यौ",
+  "प्रभास",
+  "वशिष्ठ",
+  "नंदिनी",
+  "श्राप",
+  "गंगा"
+ ],
+ "cast": {
+  "ganga": {
+   "body": "woman",
+   "skin": "fair",
+   "head": "tiara",
+   "saree": "white",
+   "blouse": "white",
+   "beard": "none",
+   "mustache": false,
+   "jewelry": "royal",
+   "halo": "gold",
+   "name": "देवी गंगा"
+  },
+  "prabhas": {
+   "preset": "prince",
+   "name": "द्यौ प्रभास"
+  },
+  "vashishtha": {
+   "preset": "sage",
+   "name": "महर्षि वशिष्ठ"
+  },
+  "bhishma": {
+   "preset": "bhishma",
+   "name": "भीष्म"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "battlefield",
+   "tod": "sunset",
+   "music": "epic",
+   "fx": [
+    "arrows",
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "bhishma",
+     "at": "center",
+     "size": "close",
+     "pose": "rest",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "ashram",
+   "tod": "day",
+   "music": "tense",
+   "fx": [
+    "fireflies"
+   ],
+   "chars": [
+    {
+     "id": "prabhas",
+     "at": "center",
+     "size": "close",
+     "pose": "think",
+     "expr": "evil",
+     "sit": false,
+     "back": false,
+     "enter": "right"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "ashram",
+   "tod": "storm",
+   "music": "anger",
+   "fx": [
+    "lightning",
+    "fire"
+   ],
+   "chars": [
+    {
+     "id": "vashishtha",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "prabhas",
+     "at": "right",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "fear",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "river",
+   "tod": "night",
+   "music": "sad",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "ganga",
+     "at": "center",
+     "size": "close",
+     "pose": "hold",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "battlefield",
+   "tod": "sunset",
+   "music": "epic",
+   "fx": [
+    "arrows",
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "bhishma",
+     "at": "center",
+     "size": "close",
+     "pose": "rest",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "भीष्म को बाणों की शैया क्यों मिली? | यह कुरुक्षेत्र का नहीं, | स्वर्ग की चोरी का श्राप था!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "bhishma"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "पिछले जन्म में भीष्म आठ वसुओं में से 'द्यौ प्रभास' थे।",
+   "pause": 250,
+   "cue": "rewind",
+   "card": "स्वर्ग का अतीत"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "अपनी पत्नी के हठ पर, | उन्होंने महर्षि वशिष्ठ की नंदिनी गाय चुरा ली।",
+   "pause": 250,
+   "pose": {
+    "prabhas": "point"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "prabhas",
+   "text": "यह दिव्य गाय हम ले चलते हैं, | इसका दूध पीकर हम सदा अमर रहेंगे!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "expr": {
+    "prabhas": "smile"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "ध्यान में यह चोरी देखते ही, | महर्षि वशिष्ठ क्रोध से कांप उठे।",
+   "pause": 250,
+   "cue": "dhum"
+  },
+  {
+   "scene": "s3",
+   "who": "vashishtha",
+   "text": "देव होकर चोरी? | तुम आठों को मृत्युलोक में मनुष्य बनना होगा!",
+   "pause": 350,
+   "cue": "sting",
+   "punch": true,
+   "pose": {
+    "vashishtha": "point"
+   },
+   "expr": {
+    "vashishtha": "angry"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "वसुओं के गिड़गिड़ाने पर ऋषि ने सात को क्षमा किया।",
+   "pause": 250,
+   "pose": {
+    "prabhas": "knees"
+   },
+   "expr": {
+    "prabhas": "fear"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "vashishtha",
+   "text": "मुख्य चोर प्रभास धरती पर सबसे लंबा और एकाकी जीवन जिएगा!",
+   "pause": 350,
+   "cue": "hit",
+   "punch": true
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "देवी गंगा ने सात बालकों को नदी में विसर्जित कर मुक्त कर दिया।",
+   "pause": 300,
+   "cue": "dhum",
+   "focus": "ganga"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "पर आठवें बालक को राजा शांतनु ने बचा लिया।",
+   "pause": 300,
+   "pose": {
+    "ganga": "stop"
+   }
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "वही प्रभास बने गंगापुत्र भीष्म!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "bhishma"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "जिस स्त्री के लिए गाय चुराई, | उसी दंड से वे आजीवन नि:संतान और एकाकी रहे।",
+   "pause": 350,
+   "expr": {
+    "bhishma": "sad"
+   }
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "कर्म का विधान | देवताओं के लिए भी अटल है।",
+   "pause": 400,
+   "cue": "swell"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "भीष्म को बाणों की शैया क्यों मिली? 🏹\n\nमहाभारत के आदि पर्व के अनुसार, भीष्म अपने पूर्वजन्म में आठ वसुओं में से 'द्यौ प्रभास' थे। उन्होंने अपनी पत्नी के कहने पर महर्षि वशिष्ठ की पवित्र नंदिनी गाय की चोरी की थी। उसी अपराध के कारण उन्हें धरती पर सबसे लंबा, निःसंतान और पीड़ादायक जीवन जीने का श्राप मिला।\n\nक्या आपको भीष्म के इस पूर्वजन्म की कथा पहले से पता थी? अपने विचार कमेंट्स में साझा करें! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #bhishma #gangaputra #sanatandharma #hindumythology #kahani #reelsindia #storytime #bhishmapitamah #vedicwisdom #ancienthistory #mythologyfacts #shorts",
+ "id": "vasu-shaap",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
