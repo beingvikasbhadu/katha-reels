@@ -1,0 +1,324 @@
+{
+ "title": "जब अर्जुन को बेटे ने मारा",
+ "source": "महाभारत, आश्वमेधिक पर्व",
+ "keywords": [
+  "अर्जुन",
+  "बभ्रुवाहन",
+  "उलूपी",
+  "अश्वमेध",
+  "नागमणि",
+  "भीष्म",
+  "शाप",
+  "वसु"
+ ],
+ "cast": {
+  "arjun": {
+   "preset": "arjun",
+   "name": "अर्जुन"
+  },
+  "babru": {
+   "preset": "prince",
+   "name": "बभ्रुवाहन"
+  },
+  "ulupi": {
+   "preset": "princess",
+   "name": "उलूपी"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "battlefield",
+   "tod": "sunset",
+   "music": "battle",
+   "fx": [
+    "arrows"
+   ],
+   "chars": [
+    {
+     "id": "babru",
+     "at": "left",
+     "size": "medium",
+     "pose": "archer",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "arjun",
+     "at": "right",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "court",
+   "tod": "day",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "babru",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "court",
+   "tod": "day",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "ulupi",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "babru",
+     "at": "right",
+     "size": "medium",
+     "pose": "think",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "battlefield",
+   "tod": "blood",
+   "music": "sad",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "babru",
+     "at": "left",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "arjun",
+     "at": "right",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "weary",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "battlefield",
+   "tod": "night",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "ulupi",
+     "at": "left",
+     "size": "medium",
+     "pose": "offer",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "babru",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s6": {
+   "bg": "battlefield",
+   "tod": "divine",
+   "music": "triumph",
+   "fx": [
+    "petals",
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "ulupi",
+     "at": "left",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "arjun",
+     "at": "center",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "smile",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    },
+    {
+     "id": "babru",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "अर्जुन का वध उसी के बेटे ने किया था, | और यह साज़िश खुद अर्जुन की पत्नी ने रची थी!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "अश्वमेध के समय, मणिपुर में | पुत्र बभ्रुवाहन ने अर्जुन के चरण छुए।",
+   "pause": 250,
+   "focus": "babru"
+  },
+  {
+   "scene": "s2",
+   "who": "arjun",
+   "text": "अर्जुन क्रुद्ध हुए— | क्षत्रिय हो, रणभूमि में प्रणाम नहीं, युद्ध करो!",
+   "pause": 300,
+   "pose": {
+    "arjun": "fight"
+   },
+   "focus": "arjun"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "तभी अर्जुन की नागपत्नी उलूपी ने | बभ्रुवाहन को उकसाया।",
+   "pause": 200,
+   "focus": "ulupi"
+  },
+  {
+   "scene": "s3",
+   "who": "ulupi",
+   "text": "कायर मत बनो! | पिता के सीने पर बाण चलाओ!",
+   "pause": 300,
+   "pose": {
+    "babru": "archer"
+   },
+   "focus": "ulupi"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "भीषण युद्ध छिड़ गया। | बभ्रुवाहन के तीखे बाण ने | अर्जुन के प्राण हर लिए!",
+   "pause": 350,
+   "cue": "hit",
+   "punch": true,
+   "focus": "arjun"
+  },
+  {
+   "scene": "s4",
+   "who": "babru",
+   "text": "बभ्रुवाहन विलाप करने लगा— | मैंने अपने ही पिता को मार डाला!",
+   "pause": 300,
+   "focus": "babru"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "तब उलूपी ने पाताल से | दिव्य नागमणि मँगवाई।",
+   "pause": 250,
+   "focus": "ulupi"
+  },
+  {
+   "scene": "s5",
+   "who": "ulupi",
+   "text": "रोना बंद करो! | भीष्म वध के कारण, वसुओं ने अर्जुन को नरक का शाप दिया था।",
+   "pause": 300,
+   "focus": "ulupi"
+  },
+  {
+   "scene": "s5",
+   "who": "ulupi",
+   "text": "मुक्ति की एक ही शर्त थी— | सगे पुत्र के हाथों मृत्यु!",
+   "pause": 350,
+   "cue": "riser",
+   "punch": true,
+   "focus": "ulupi"
+  },
+  {
+   "scene": "s6",
+   "who": "narrator",
+   "text": "नागमणि छूते ही अर्जुन उठ खड़े हुए, | शापमुक्त और स्वस्थ!",
+   "pause": 300,
+   "cue": "swell",
+   "punch": true,
+   "focus": "arjun"
+  },
+  {
+   "scene": "s6",
+   "who": "narrator",
+   "text": "कभी-कभी अपनों का आघात भी, | सबसे बड़ा उद्धार बन जाता है।",
+   "pause": 250,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "अर्जुन की मृत्यु की योजना खुद उनकी नागपत्नी उलूपी ने क्यों बनाई थी? 🏹\n\nमहाभारत के आश्वमेधिक पर्व की इस अद्भुत कथा के अनुसार, कुरुक्षेत्र युद्ध में भीष्म पितामह के वध के बाद वसुओं और माता गंगा ने अर्जुन को घोर नरक में सड़ने का शाप दिया था। उलूपी ने प्रार्थना करके वसुओं से प्रायश्चित का उपाय जाना—यदि अर्जुन अपने ही पुत्र बभ्रुवाहन के हाथों रणभूमि में मारे जाएँ, तभी वे शापमुक्त हो सकते थे।\n\nइसलिए उलूपी ने बभ्रुवाहन को पिता से लड़ने के लिए प्रेरित किया और फिर संजीवनी नागमणि से अर्जुन को पुनर्जीवित किया।\n\nक्या आप उलूपी के इस गुप्त त्याग की कथा जानते थे? कमेंट्स में बताइए!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #arjun #babruvahana #ulupi #hindumythology #sanatandharma #kahani #storytime #reelsindia #itihas #bhishma #puran",
+ "id": "arjun-babruvahan",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

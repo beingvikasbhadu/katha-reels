@@ -1,0 +1,170 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "babru",
+     "act": "strike",
+     "word": 0,
+     "target": "arjun"
+    },
+    {
+     "id": "arjun",
+     "act": "fall",
+     "word": 2
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "babru",
+     "act": "kneel",
+     "word": 10,
+     "target": "arjun"
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "point",
+     "word": 1,
+     "target": "babru"
+    },
+    {
+     "id": "babru",
+     "act": "stand",
+     "word": 9
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "ulupi",
+     "act": "walk",
+     "word": 4
+    },
+    {
+     "id": "ulupi",
+     "act": "point",
+     "word": 8,
+     "target": "babru"
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "ulupi",
+     "act": "point",
+     "word": 0,
+     "target": "babru"
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 7
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "babru",
+     "act": "shoot",
+     "word": 7,
+     "target": "arjun"
+    },
+    {
+     "id": "arjun",
+     "act": "fall",
+     "word": 12
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "babru",
+     "act": "weep",
+     "word": 1
+    },
+    {
+     "id": "babru",
+     "act": "kneel",
+     "word": 9
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "ulupi",
+     "act": "lift",
+     "word": 6
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 6
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "ulupi",
+     "act": "stop",
+     "word": 1,
+     "target": "babru"
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "ulupi",
+     "act": "point",
+     "word": 7,
+     "target": "babru"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "rise",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 9
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "babru",
+     "act": "bow",
+     "word": 7,
+     "target": "arjun"
+    },
+    {
+     "id": "arjun",
+     "act": "heart",
+     "word": 7
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
