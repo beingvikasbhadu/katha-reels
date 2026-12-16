@@ -1,0 +1,165 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "hanuman",
+     "act": "kneel",
+     "word": 8
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "hanuman",
+     "act": "think",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 8
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "hanuman",
+     "act": "hips",
+     "word": 4
+    },
+    {
+     "id": "hanuman",
+     "act": "strike",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "diya",
+     "word": 8
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "sage",
+     "act": "stop",
+     "word": 6
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "hanuman",
+     "act": "hips",
+     "word": 11
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "sage",
+     "act": "point",
+     "word": 12,
+     "target": "hanuman"
+    },
+    {
+     "id": "hanuman",
+     "act": "bow",
+     "word": 13
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "sage",
+     "act": "bless",
+     "word": 9,
+     "target": "hanuman"
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 4
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "hanuman",
+     "act": "kneel",
+     "word": 8
+    },
+    {
+     "id": "jambavan",
+     "act": "walk",
+     "word": 12
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 0
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "jambavan",
+     "act": "point",
+     "word": 1,
+     "target": "hanuman"
+    },
+    {
+     "id": "hanuman",
+     "act": "rise",
+     "word": 1
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "hanuman",
+     "act": "grow",
+     "word": 9
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "hanuman",
+     "act": "fly",
+     "word": 2
+    },
+    {
+     "id": "hanuman",
+     "act": "exit_right",
+     "word": 10
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "jambavan",
+     "act": "pray",
+     "word": 4
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
