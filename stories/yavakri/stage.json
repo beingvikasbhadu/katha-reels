@@ -1,0 +1,157 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "yavakri",
+     "act": "hips",
+     "word": 11
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "yavakri",
+     "act": "point",
+     "word": 9
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "yavakri",
+     "act": "meditate",
+     "word": 2
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 2
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "yavakri",
+     "act": "walk",
+     "word": 5
+    },
+    {
+     "id": "old_man",
+     "act": "offer",
+     "word": 10
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "yavakri",
+     "act": "ask",
+     "word": 9
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "old_man",
+     "act": "point",
+     "word": 10
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "yavakri",
+     "act": "lift",
+     "word": 8
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "yavakri",
+     "act": "stop",
+     "word": 10
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "grow",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "crown",
+     "word": 8
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "point",
+     "word": 0,
+     "target": "yavakri"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "ask",
+     "word": 8
+    },
+    {
+     "id": "yavakri",
+     "act": "think",
+     "word": 10
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "bless",
+     "word": 12,
+     "target": "yavakri"
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "yavakri",
+     "act": "bow",
+     "word": 7
+    },
+    {
+     "id": "yavakri",
+     "act": "walk",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "lamp",
+     "word": 9
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

@@ -1,0 +1,296 @@
+{
+ "title": "रेत का बाँध",
+ "source": "महाभारत, वन पर्व",
+ "keywords": [
+  "यवक्रीत",
+  "इंद्रदेव",
+  "गंगा",
+  "रेत का सेतु",
+  "वेद",
+  "गुरु",
+  "तपस्या"
+ ],
+ "cast": {
+  "yavakri": {
+   "preset": "sage",
+   "name": "यवक्रीत"
+  },
+  "old_man": {
+   "body": "elder",
+   "skin": "wheat",
+   "head": "bun",
+   "dhoti": "white",
+   "top": "none",
+   "beard": "white",
+   "mustache": true,
+   "jewelry": "none",
+   "name": "वृद्ध"
+  },
+  "indra": {
+   "preset": "indra",
+   "name": "इंद्रदेव"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "mountain",
+   "tod": "storm",
+   "music": "tense",
+   "fx": [
+    "fire",
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "yavakri",
+     "at": "center",
+     "size": "close",
+     "pose": "arms_up",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "river",
+   "tod": "dawn",
+   "music": "calm",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "yavakri",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "old_man",
+     "at": "right",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "weary",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "river",
+   "tod": "day",
+   "music": "playful",
+   "fx": [],
+   "chars": [
+    {
+     "id": "yavakri",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "laugh",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "old_man",
+     "at": "right",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "river",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light",
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "yavakri",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "indra",
+     "at": "right",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "stern",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "s5": {
+   "bg": "ashram",
+   "tod": "sunset",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "yavakri",
+     "at": "center",
+     "size": "close",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "बिना गुरु और बिना अध्ययन के | सारे वेद पाने की अनोखी ज़िद!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "yavakri"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "भारद्वाज के पुत्र यवक्रीत को | विद्वान ऋषियों से गहरी ईर्ष्या थी।",
+   "pause": 250,
+   "pose": {
+    "yavakri": "dhyana"
+   },
+   "focus": "yavakri"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "उन्होंने घोर तपस्या की | ताकि बिना पढ़े ही सारे वेद सिद्ध हो जाएँ!",
+   "pause": 300,
+   "expr": {
+    "yavakri": "stern"
+   },
+   "focus": "yavakri"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "एक दिन गंगा तट पर | उन्होंने एक बूढ़े को रेत फेंकते देखा।",
+   "pause": 250,
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "yavakri",
+   "text": "हे वृद्ध! | इस बहती धारा में मुट्ठी भर रेत क्यों डाल रहे हो?",
+   "pause": 300,
+   "pose": {
+    "yavakri": "ask"
+   },
+   "focus": "yavakri"
+  },
+  {
+   "scene": "s2",
+   "who": "old_man",
+   "text": "राहगीरों के लिए | मैं इस विशाल गंगा पर रेत का पुल बना रहा हूँ!",
+   "pause": 300,
+   "focus": "old_man"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "यह विचित्र बात सुनकर | यवक्रीत उपहास उड़ाते हुए हँस पड़े।",
+   "pause": 200,
+   "focus": "yavakri"
+  },
+  {
+   "scene": "s3",
+   "who": "yavakri",
+   "text": "पागल हो क्या? | रेत से बहती नदी पर कभी पुल नहीं बनता!",
+   "pause": 350,
+   "cue": "riser",
+   "punch": true,
+   "pose": {
+    "yavakri": "shrug"
+   },
+   "focus": "yavakri"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "तभी वृद्ध का रूप बदला | और साक्षात देवराज इंद्र प्रकट हुए!",
+   "pause": 300,
+   "cue": "swell",
+   "focus": "indra"
+  },
+  {
+   "scene": "s4",
+   "who": "indra",
+   "text": "यवक्रीत! अगर रेत से गंगा पर | कभी बाँध नहीं बन सकता...",
+   "pause": 250,
+   "pose": {
+    "indra": "pointL"
+   },
+   "focus": "indra"
+  },
+  {
+   "scene": "s4",
+   "who": "indra",
+   "text": "तो बिना गुरु और स्वाध्याय के | तुम्हें वेदज्ञान कैसे मिल सकता है?",
+   "pause": 350,
+   "cue": "sting",
+   "punch": true,
+   "focus": "indra"
+  },
+  {
+   "scene": "s4",
+   "who": "indra",
+   "text": "तपस्या से शक्ति मिलती है, | पर सच्चा ज्ञान निरंतर अभ्यास से ही आता है!",
+   "pause": 350,
+   "pose": {
+    "indra": "bless"
+   },
+   "focus": "indra"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "यवक्रीत का अहंकार गल गया | और वे विनम्र होकर आश्रम लौट आए।",
+   "pause": 300,
+   "focus": "yavakri"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "क्या बिना गुरु और अभ्यास के ज्ञान मिल सकता है? 🌊\n\nमहाभारत के वन पर्व में ऋषि लोमश युधिष्ठिर को महर्षि भारद्वाज के पुत्र यवक्रीत की कथा सुनाते हैं। यवक्रीत ने सोचा कि वर्षों तक तपस्या करके सीधे ईश्वर से वेदों का ज्ञान पा लेंगे, बिना किसी आश्रम में पढ़े।\n\nतब स्वयं देवराज इंद्र एक बूढ़े का रूप धरकर गंगा में मुट्ठी भर रेत से सेतु बनाने लगे। जब यवक्रीत ने इसे असंभव कहा, तो इंद्र ने कहा—\"जैसे रेत से गंगा पर पुल नहीं बन सकता, वैसे ही बिना अध्ययन और गुरु के वेद कभी सिद्ध नहीं होते।\"\n\nक्या आज भी हम ज्ञान और सफलता का कोई सरल मार्ग नहीं ढूंढते? अपने विचार कमेंट्स में लिखें।\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #indra #gurudisciple #hindumythology #sanatandharma #kahani #reelsindia #storytime #vedas #indianmythology #wisdom #yavakrita",
+ "id": "yavakri",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
