@@ -1,0 +1,310 @@
+{
+ "title": "आधी उम्र का दान",
+ "source": "महाभारत, आदि पर्व",
+ "keywords": [
+  "रुरु",
+  "प्रमद्वरा",
+  "सर्पदंश",
+  "आयु दान",
+  "देवदूत",
+  "यमराज"
+ ],
+ "cast": {
+  "ruru": {
+   "preset": "brahmin_boy",
+   "name": "रुरु"
+  },
+  "pramadvara": {
+   "preset": "princess",
+   "name": "प्रमद्वरा"
+  },
+  "devaduta": {
+   "body": "man",
+   "skin": "gold",
+   "head": "mukut",
+   "dhoti": "gold",
+   "top": "white",
+   "beard": "none",
+   "mustache": false,
+   "jewelry": "royal",
+   "halo": "gold",
+   "name": "देवदूत"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "forest",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [],
+   "chars": [
+    {
+     "id": "ruru",
+     "at": "left",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "pramadvara",
+     "at": "right",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "weary",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "ashram",
+   "tod": "day",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "ruru",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "pramadvara",
+     "at": "right",
+     "size": "medium",
+     "pose": "hold",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "forest",
+   "tod": "night",
+   "music": "tense",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "ruru",
+     "at": "center",
+     "size": "close",
+     "pose": "arms_up",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "forest",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "ruru",
+     "at": "left",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "devaduta",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "s5": {
+   "bg": "ashram",
+   "tod": "dawn",
+   "music": "triumph",
+   "fx": [
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "ruru",
+     "at": "left",
+     "size": "medium",
+     "pose": "heart",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "pramadvara",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "क्या कोई अपनी मरी हुई मंगेतर को | अपनी आधी जिंदगी दे सकता है?",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "ruru"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "महाभारत का यह दुर्लभ सच | आज सब भूल चुके हैं।",
+   "pause": 300,
+   "cue": "rewind",
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "ऋषि रुरु | अप्सरा मेनका की कन्या प्रमद्वरा से | प्रेम करते थे।",
+   "pause": 250,
+   "focus": "pramadvara"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "पर विवाह से पहले, | एक विषैले सर्प ने डस लिया!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "focus": "pramadvara"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "ज़हर फैलते ही | प्रमद्वरा भूमि पर गिर पड़ी!",
+   "pause": 250,
+   "focus": "pramadvara"
+  },
+  {
+   "scene": "s3",
+   "who": "ruru",
+   "text": "हे विधाता! | मेरा तपोबल सच्चा है, | तो मेरी वधू लौटा दो!",
+   "pause": 350,
+   "pose": {
+    "ruru": "arms_up"
+   },
+   "expr": {
+    "ruru": "sad"
+   },
+   "focus": "ruru"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "तभी स्वर्ग से | एक देवदूत प्रकट हुआ।",
+   "pause": 250,
+   "cue": "swell",
+   "focus": "devaduta"
+  },
+  {
+   "scene": "s4",
+   "who": "devaduta",
+   "text": "रुरु! एक ही मार्ग है। | यमराज का गुप्त विधान!",
+   "pause": 300,
+   "pose": {
+    "devaduta": "stop"
+   },
+   "expr": {
+    "devaduta": "stern"
+   },
+   "focus": "devaduta"
+  },
+  {
+   "scene": "s4",
+   "who": "devaduta",
+   "text": "यदि अपनी आधी आयु दान करो, | तो यह जी उठेगी!",
+   "pause": 350,
+   "cue": "riser",
+   "punch": true,
+   "pose": {
+    "devaduta": "pointL"
+   },
+   "focus": "devaduta"
+  },
+  {
+   "scene": "s4",
+   "who": "ruru",
+   "text": "मुझे सोचना भी नहीं! | मेरी आधी उम्र | प्रमद्वरा की हुई!",
+   "pause": 350,
+   "pose": {
+    "ruru": "offer"
+   },
+   "expr": {
+    "ruru": "serene"
+   },
+   "focus": "ruru"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "धर्मराज ने तथास्तु कहा, | और प्रमद्वरा जीवित हो गई!",
+   "pause": 300,
+   "cue": "swell",
+   "focus": "wide"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "पर इसके बाद | रुरु ने सर्पों के संहार का | प्रण लिया!",
+   "pause": 350,
+   "cue": "dhum",
+   "punch": true,
+   "focus": "ruru"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "प्रेम में अपनी आधी उम्र दे देना, | अकल्पनीय त्याग है।",
+   "pause": 350,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "क्या कोई प्रेम में अपनी आधी आयु दान कर सकता है? 💔✨\n\nमहाभारत के आदि पर्व (पौलोम पर्व) में ऋषि रुरु और प्रमद्वरा की यह अद्भुत कथा आती है। विवाह से ठीक पहले प्रमद्वरा को सर्प ने डस लिया। रुरु के विलाप पर देवदूत ने यमराज का संदेश सुनाया कि आधी आयु के दान से ही कन्या जीवित हो सकती है। ऋषि ने तुरंत अपनी आधी उम्र दे दी, परंतु इसके बाद उन्होंने सर्पों के विनाश की भीषण प्रतिज्ञा भी ली।\n\n\"आयुषोऽर्धं प्रयच्छ त्वं कन्यायै भृगुनन्दन।\nएवमुत्थास्यति रुरो तवेष्टा प्रमद्वरा॥\"\n(महाभारत, आदि पर्व, ९.१३)\n\nक्या आज के युग में ऐसा निःस्वार्थ समर्पण संभव है? अपने विचार कमेंट्स में बताएं! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #hindumythology #sanatandharma #vedicwisdom #truelove #kahani #reelsindia #storytime #adi_parva #ancientwisdom #ruru #viralreels",
+ "id": "ruru",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

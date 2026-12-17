@@ -1,0 +1,191 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "pramadvara",
+     "act": "sleep",
+     "word": 3
+    },
+    {
+     "id": "ruru",
+     "act": "heart",
+     "word": 9
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "ruru",
+     "act": "think",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 0
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "ruru",
+     "act": "heart",
+     "word": 8,
+     "target": "pramadvara"
+    },
+    {
+     "id": "pramadvara",
+     "act": "bow",
+     "word": 9
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "ruru",
+     "act": "stop",
+     "word": 8
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "pramadvara",
+     "act": "fall",
+     "word": 6
+    },
+    {
+     "id": "ruru",
+     "act": "weep",
+     "word": 7
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "ruru",
+     "act": "pray",
+     "word": 1
+    },
+    {
+     "id": "ruru",
+     "act": "weep",
+     "word": 9
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "devaduta",
+     "act": "appear",
+     "word": 5
+    },
+    {
+     "id": "ruru",
+     "act": "bow",
+     "word": 6,
+     "target": "devaduta"
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "devaduta",
+     "act": "point",
+     "word": 5,
+     "target": "ruru"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "devaduta",
+     "act": "offer",
+     "word": 4,
+     "target": "ruru"
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "ruru",
+     "act": "heart",
+     "word": 0
+    },
+    {
+     "id": "ruru",
+     "act": "give",
+     "word": 8
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "pramadvara",
+     "act": "rise",
+     "word": 6
+    },
+    {
+     "id": "ruru",
+     "act": "lift",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 6
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "ruru",
+     "act": "strike",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "staff",
+     "word": 9
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "ruru",
+     "act": "heart",
+     "word": 0,
+     "target": "pramadvara"
+    },
+    {
+     "id": "pramadvara",
+     "act": "bow",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 8
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
