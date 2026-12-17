@@ -1,0 +1,181 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "meditate",
+     "word": 0
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "jara",
+     "act": "think",
+     "word": 1
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "gandhari",
+     "act": "weep",
+     "word": 1
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 2
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "gandhari",
+     "act": "point",
+     "word": 0,
+     "target": "krishna"
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "bow",
+     "word": 0,
+     "target": "gandhari"
+    },
+    {
+     "id": "krishna",
+     "act": "heart",
+     "word": 5
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "prince",
+     "act": "kneel",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "mace",
+     "word": 8
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "prince",
+     "act": "strike",
+     "word": 4
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "soldier",
+     "act": "fight",
+     "word": 8,
+     "target": "prince"
+    },
+    {
+     "id": "prince",
+     "act": "fall",
+     "word": 9
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "jara",
+     "act": "lift",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 8
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "jara",
+     "act": "shoot",
+     "word": 11,
+     "target": "krishna"
+    },
+    {
+     "id": "krishna",
+     "act": "fall",
+     "word": 11
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "jara",
+     "act": "kneel",
+     "word": 0,
+     "target": "krishna"
+    },
+    {
+     "id": "jara",
+     "act": "weep",
+     "word": 7
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "bless",
+     "word": 0,
+     "target": "jara"
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "vishnu",
+     "act": "rise",
+     "word": 5
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 5
+    }
+   ]
+  },
+  "13": {
+   "acts": [
+    {
+     "id": "vishnu",
+     "act": "meditate",
+     "word": 7
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

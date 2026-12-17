@@ -1,0 +1,339 @@
+{
+ "title": "श्रीकृष्ण का महाप्रयाण",
+ "source": "महाभारत, मौसल पर्व",
+ "keywords": [
+  "श्रीकृष्ण",
+  "गांधारी",
+  "शाप",
+  "यदुवंश",
+  "जरा शिकारी",
+  "मूसल",
+  "एरका घास",
+  "मोक्ष"
+ ],
+ "cast": {
+  "krishna": {
+   "preset": "krishna",
+   "name": "श्रीकृष्ण"
+  },
+  "gandhari": {
+   "preset": "gandhari",
+   "name": "गांधारी"
+  },
+  "jara": {
+   "body": "man",
+   "skin": "brown",
+   "head": "hair",
+   "dhoti": "brown",
+   "top": "none",
+   "beard": "black",
+   "mustache": true,
+   "jewelry": "none",
+   "item_l": "bow",
+   "item_r": "none",
+   "name": "जरा बहेलिया"
+  },
+  "soldier": {
+   "preset": "soldier",
+   "name": "यदुवंशी"
+  },
+  "prince": {
+   "preset": "prince",
+   "name": "सांब"
+  },
+  "vishnu": {
+   "preset": "vishnu",
+   "name": "श्रीहरि"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "forest",
+   "tod": "sunset",
+   "music": "tense",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "right",
+     "size": "close",
+     "pose": "dhyana",
+     "expr": "serene",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "jara",
+     "at": "left",
+     "size": "medium",
+     "pose": "archer",
+     "expr": "stern",
+     "sit": false,
+     "back": false,
+     "enter": "left"
+    }
+   ]
+  },
+  "s2": {
+   "bg": "battlefield",
+   "tod": "blood",
+   "music": "anger",
+   "fx": [
+    "smoke",
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "gandhari",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "krishna",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "ocean",
+   "tod": "storm",
+   "music": "battle",
+   "fx": [
+    "rain",
+    "lightning"
+   ],
+   "chars": [
+    {
+     "id": "soldier",
+     "at": "left",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "prince",
+     "at": "right",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "forest",
+   "tod": "night",
+   "music": "sad",
+   "fx": [
+    "fireflies"
+   ],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "right",
+     "size": "close",
+     "pose": "dhyana",
+     "expr": "serene",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "jara",
+     "at": "left",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "cosmic",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light",
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "vishnu",
+     "at": "center",
+     "size": "close",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "श्रीकृष्ण का अंत | किसी साधारण तीर से नहीं हुआ था!",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "krishna"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "वह बाण | मछली के पेट से निकले शापित लोहे से बना था!",
+   "pause": 300,
+   "cue": "riser",
+   "punch": true
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "यह विनाश | छत्तीस वर्ष पूर्व कुरुक्षेत्र में तय हुआ था।",
+   "pause": 250,
+   "cue": "rewind",
+   "card": "36 वर्ष पूर्व"
+  },
+  {
+   "scene": "s2",
+   "who": "gandhari",
+   "text": "कृष्ण! जैसे कौरव मिटे | वैसे तुम्हारा कुल भी आपस में कट मरेगा!",
+   "pause": 350,
+   "punch": true,
+   "pose": {
+    "gandhari": "point"
+   },
+   "expr": {
+    "gandhari": "angry"
+   },
+   "focus": "gandhari"
+  },
+  {
+   "scene": "s2",
+   "who": "krishna",
+   "text": "माते | मुझे आपका शाप सहर्ष स्वीकार है।",
+   "pause": 300,
+   "pose": {
+    "krishna": "namaste"
+   },
+   "expr": {
+    "krishna": "serene"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "प्रभास में ऋषियों के शाप से | लोहे का मूसल जन्मा।",
+   "pause": 250,
+   "card": "प्रभास तीर्थ"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "उसे घिसकर समुद्र में फेंका | तो वह घातक एरका घास बन गया।",
+   "pause": 250
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "मदिरा के नशे में यदुवंशी | उसी घास से लड़कर मिट गए।",
+   "pause": 350,
+   "punch": true,
+   "fx": [
+    "lightning"
+   ]
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "मूसल का न घिसा टुकड़ा | जरा बहेलिए ने तीर पर लगाया।",
+   "pause": 250
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "वन में समाधिस्थ प्रभु के चरण को | उसने मृग समझ बाण मारा!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true
+  },
+  {
+   "scene": "s4",
+   "who": "jara",
+   "text": "प्रभु! यह कैसा घोर पाप हुआ | मुझे क्षमा कर दें!",
+   "pause": 350,
+   "pose": {
+    "jara": "knees"
+   },
+   "expr": {},
+   "focus": "jara"
+  },
+  {
+   "scene": "s4",
+   "who": "krishna",
+   "text": "उठो जरा | यह सब पूर्वनिश्चित था, तुम्हें मोक्ष मिलेगा।",
+   "pause": 350,
+   "pose": {
+    "krishna": "bless"
+   },
+   "expr": {
+    "krishna": "smile"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "प्रभु शिकारी को तारकर | अपने परमधाम लौट गए।",
+   "pause": 300,
+   "cue": "swell",
+   "focus": "vishnu"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "कर्म का विधान इतना अटल है | कि भगवान भी इसे नहीं टालते।",
+   "pause": 350,
+   "punch": true,
+   "focus": "vishnu"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "क्या आप जानते हैं श्रीकृष्ण के चरण में लगा बाण किस धातु का था? 🏹\n\nमहाभारत के मौसल पर्व के अनुसार, ऋषियों के शाप से उत्पन्न लोहे के मूसल को चूर्ण कर समुद्र में बहा दिया गया था, जिससे एरका घास उगी। परंतु मूसल का जो नुकीला टुकड़ा नहीं घिसा, उसे एक मछली निगल गई थी। उसी लोहे से जरा बहेलिए ने अपने तीर की नोक बनाई थी।\n\nगांधारी के 36 वर्ष पुराने शाप और स्वयं के बनाए कर्म-विधान का मान रखने के लिए लीलाधारी ने इस लीला का संवरण किया।\n\nक्या आपको मूसल और मछली के पेट वाले इस रहस्य की जानकारी पहले से थी? कमेंट्स में बताएं! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #krishna #mausalparva #gandhari #sanatandharma #hindumythology #kahani #storytime #bhagwankrishna #reelsindia #viralreels #dharma",
+ "id": "krishna-jara",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
