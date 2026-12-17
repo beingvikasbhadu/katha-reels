@@ -1,0 +1,140 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "rantideva",
+     "act": "weep",
+     "word": 3
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "rantideva",
+     "act": "offer",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 12
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "rantideva",
+     "act": "give",
+     "word": 15,
+     "target": "villager"
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "rantideva",
+     "act": "think",
+     "word": 2
+    }
+   ],
+   "hang": [
+    {
+     "item": "kamandalu",
+     "word": 8
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "villager",
+     "act": "fall",
+     "word": 9
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "villager",
+     "act": "ask",
+     "word": 0
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "rantideva",
+     "act": "heart",
+     "word": 6
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "rantideva",
+     "act": "give",
+     "word": 12,
+     "target": "villager"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "vishnu",
+     "act": "lift",
+     "word": 10
+    },
+    {
+     "id": "rantideva",
+     "act": "bow",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "chakra",
+     "word": 9
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "vishnu",
+     "act": "point",
+     "word": 0,
+     "target": "rantideva"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "vishnu",
+     "act": "bless",
+     "word": 6,
+     "target": "rantideva"
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "rantideva",
+     "act": "pray",
+     "word": 7
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

@@ -1,0 +1,261 @@
+{
+ "title": "भूखे राजा का त्याग",
+ "source": "भागवत पुराण, नवम स्कंध",
+ "keywords": [
+  "रन्तिदेव",
+  "अकाल",
+  "तपस्या",
+  "भूख",
+  "दान",
+  "मोक्ष",
+  "विष्णु"
+ ],
+ "cast": {
+  "rantideva": {
+   "preset": "king",
+   "name": "रन्तिदेव"
+  },
+  "villager": {
+   "preset": "villager",
+   "name": "याचक"
+  },
+  "vishnu": {
+   "preset": "vishnu",
+   "name": "श्रीहरि विष्णु"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "palace",
+   "tod": "sunset",
+   "music": "epic",
+   "fx": [],
+   "chars": [
+    {
+     "id": "rantideva",
+     "at": "center",
+     "size": "close",
+     "pose": "namaste",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "plain",
+   "tod": "day",
+   "music": "sad",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "rantideva",
+     "at": "center",
+     "size": "close",
+     "pose": "knees",
+     "expr": "weary",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "ashram",
+   "tod": "sunset",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "rantideva",
+     "at": "left",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "weary",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "villager",
+     "at": "right",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "fear",
+     "sit": true,
+     "back": false,
+     "enter": "right"
+    }
+   ]
+  },
+  "s4": {
+   "bg": "devlok",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light",
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "vishnu",
+     "at": "center",
+     "size": "giant",
+     "pose": "bless",
+     "expr": "smile",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    },
+    {
+     "id": "rantideva",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "48 दिन के भूखे राजा के सामने | जब आखिरी घूंट पानी आया, | जानते हो क्या हुआ?",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "rantideva"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "राजा रन्तिदेव ने अकाल में अपना राजकोष लुटा दिया | और खुद 48 दिन भूखे रहे।",
+   "pause": 250,
+   "cue": "rewind",
+   "focus": "rantideva"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "उनचासवें दिन थोड़ा अन्न मिला, | लेकिन उन्होंने ब्राह्मण और एक कुत्ते वाले याचक को सब खिला दिया।",
+   "pause": 250,
+   "focus": "rantideva"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "अब सूखे कंठ के लिए | सिर्फ एक घूंट पानी बचा था।",
+   "pause": 200,
+   "focus": "rantideva"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "वे पीने ही वाले थे | कि एक प्यासा व्यक्ति गिरा—",
+   "pause": 200,
+   "cue": "riser",
+   "focus": "villager"
+  },
+  {
+   "scene": "s3",
+   "who": "villager",
+   "text": "दया करो महाराज! | प्यास से दम घुट रहा है!",
+   "pause": 250,
+   "focus": "villager",
+   "pose": {
+    "villager": "ask"
+   },
+   "expr": {
+    "villager": "fear"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "rantideva",
+   "text": "मुझे मोक्ष नहीं चाहिए! | बस सब जीवों की पीड़ा हर सकूँ।",
+   "pause": 300,
+   "focus": "rantideva",
+   "pose": {
+    "rantideva": "heart"
+   },
+   "expr": {
+    "rantideva": "serene"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "रन्तिदेव ने अपनी जान की परवाह किए बिना | वो आखिरी जल भी दे दिया!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "focus": "rantideva",
+   "pose": {
+    "rantideva": "offer"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "उसी क्षण वह याचक गायब हुआ | और साक्षात भगवान विष्णु प्रकट हो गए!",
+   "pause": 350,
+   "cue": "swell",
+   "punch": true,
+   "focus": "vishnu"
+  },
+  {
+   "scene": "s4",
+   "who": "vishnu",
+   "text": "राजन! | मैं तुम्हारी परीक्षा ले रहा था।",
+   "pause": 250,
+   "focus": "vishnu",
+   "pose": {
+    "vishnu": "bless"
+   },
+   "expr": {
+    "vishnu": "smile"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "vishnu",
+   "text": "तुम्हारा यह निष्काम त्याग | युगों-युगों तक पूजा जाएगा।",
+   "pause": 250,
+   "focus": "vishnu"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "दूसरों का दर्द अपना समझना ही | सच्चा धर्म है।",
+   "pause": 250,
+   "focus": "rantideva",
+   "expr": {
+    "rantideva": "serene"
+   }
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "48 दिन की भुखमरी के बाद जब राजा को पानी का आखिरी घूंट मिला, तो उन्होंने क्या किया? 🙏\n\nश्रीमद्भागवत के नवम स्कंध (अध्याय 21) में राजा रन्तिदेव की यह पावन कथा आती है। 48 दिनों तक बिना अन्न-जल के रहने के बाद जब उनके सामने भोजन और जल आया, तो उन्होंने ब्राह्मण, शूद्र और यहाँ तक कि भूखे कुत्तों के स्वामी को सब सौंप दिया। अंत में जब वे केवल जल पीने लगे, तो एक मरणासन्न प्यासे मनुष्य को देखकर उन्होंने वह जल भी उसे दे दिया।\n\nउसी क्षण उन्होंने यह अमर वचन कहे:\n\"न कामयेऽहं गतिमीश्वरात् पराम्... आर्तिं प्रपद्येऽखिलदेहभाजामन्तस्थितो येन भवन्त्यदुःखाः॥\" (भागवत 9.21.12)\nअर्थात् मुझे भगवान से मोक्ष या सिद्धियाँ नहीं चाहिए, बस समस्त जीवों का दुख मैं भोग सकूँ ताकि वे कष्टमुक्त हो सकें।\n\nक्या आज के स्वार्थी युग में ऐसा समर्पण संभव है? कमेंट्स में अपनी राय ज़रूर लिखें।\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#bhagavatam #rantideva #krishna #hindumythology #sanatandharma #puran #kahani #storytime #reelsindia #indianculture #bhakti #viralreels",
+ "id": "rantidev",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
