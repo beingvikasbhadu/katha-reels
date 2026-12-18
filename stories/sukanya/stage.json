@@ -1,0 +1,193 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "chyavana",
+     "act": "meditate",
+     "word": 0
+    },
+    {
+     "id": "sukanya",
+     "act": "think",
+     "word": 3
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "sukanya",
+     "act": "strike",
+     "word": 9,
+     "target": "chyavana"
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 4
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "chyavana",
+     "act": "weep",
+     "word": 0
+    },
+    {
+     "id": "chyavana",
+     "act": "fall",
+     "word": 5
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "chyavana",
+     "act": "point",
+     "word": 14,
+     "target": "sharyati"
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "sharyati",
+     "act": "pray",
+     "word": 2,
+     "target": "chyavana"
+    },
+    {
+     "id": "sharyati",
+     "act": "kneel",
+     "word": 8,
+     "target": "chyavana"
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "chyavana",
+     "act": "ask",
+     "word": 3,
+     "target": "sharyati"
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "sukanya",
+     "act": "kneel",
+     "word": 12,
+     "target": "chyavana"
+    },
+    {
+     "id": "chyavana",
+     "act": "bless",
+     "word": 13,
+     "target": "sukanya"
+    }
+   ],
+   "hang": [
+    {
+     "item": "lamp",
+     "word": 0
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "ashvini",
+     "act": "heart",
+     "word": 12,
+     "target": "sukanya"
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 0
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "ashvini",
+     "act": "offer",
+     "word": 11,
+     "target": "sukanya"
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "sukanya",
+     "act": "heart",
+     "word": 4
+    },
+    {
+     "id": "sukanya",
+     "act": "stop",
+     "word": 9,
+     "target": "ashvini"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "ashvini",
+     "act": "appear",
+     "word": 0
+    },
+    {
+     "id": "chyavana",
+     "act": "rise",
+     "word": 13
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "sukanya",
+     "act": "point",
+     "word": 10,
+     "target": "chyavana"
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "ashvini",
+     "act": "bless",
+     "word": 9,
+     "target": "chyavana"
+    },
+    {
+     "id": "chyavana",
+     "act": "lift",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 9
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
