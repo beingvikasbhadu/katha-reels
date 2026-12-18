@@ -1,0 +1,158 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "rishi",
+     "act": "meditate",
+     "word": 3
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "rishi",
+     "act": "pray",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "kamandalu",
+     "word": 10
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "rishi",
+     "act": "heart",
+     "word": 2
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "king",
+     "act": "weep",
+     "word": 6
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 6
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "king",
+     "act": "pray",
+     "word": 8
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "woman",
+     "act": "walk",
+     "word": 7
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "woman",
+     "act": "offer",
+     "word": 4
+    },
+    {
+     "id": "woman",
+     "act": "bow",
+     "word": 8
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "rishi",
+     "act": "ask",
+     "word": 9,
+     "target": "woman"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "rishi",
+     "act": "think",
+     "word": 10
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "rishi",
+     "act": "walk",
+     "word": 5
+    },
+    {
+     "id": "king",
+     "act": "bow",
+     "word": 6,
+     "target": "rishi"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "rishi",
+     "act": "lift",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 1
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "rishi",
+     "act": "pray",
+     "word": 5
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 9
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "rishi",
+     "act": "heart",
+     "word": 3
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

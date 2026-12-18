@@ -1,0 +1,267 @@
+{
+ "title": "जिसने स्त्री नहीं देखी",
+ "source": "रामायण, बाल कांड",
+ "keywords": [
+  "ऋष्यशृंग",
+  "रामायण",
+  "अकाल",
+  "वर्षा",
+  "ऋषि",
+  "श्री राम",
+  "तपस्या"
+ ],
+ "cast": {
+  "rishi": {
+   "preset": "brahmin_boy",
+   "name": "ऋष्यशृंग"
+  },
+  "king": {
+   "preset": "king",
+   "name": "राजा रोमपाद"
+  },
+  "woman": {
+   "preset": "girl",
+   "name": "नर्तकी"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "ashram",
+   "tod": "dawn",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "rishi",
+     "at": "center",
+     "size": "close",
+     "pose": "dhyana",
+     "expr": "serene",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "court",
+   "tod": "day",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "king",
+     "at": "center",
+     "size": "close",
+     "pose": "point",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "forest",
+   "tod": "sunset",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "woman",
+     "at": "left",
+     "size": "medium",
+     "pose": "offer",
+     "expr": "smile",
+     "sit": false,
+     "back": false,
+     "enter": "left"
+    },
+    {
+     "id": "rishi",
+     "at": "right",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "city",
+   "tod": "storm",
+   "music": "epic",
+   "fx": [
+    "rain",
+    "lightning"
+   ],
+   "chars": [
+    {
+     "id": "rishi",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "king",
+     "at": "right",
+     "size": "medium",
+     "pose": "arms_up",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "सोचो एक ऐसा महातपस्वी, | जिसने जीवन में कभी | किसी स्त्री का मुख तक नहीं देखा था!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "rishi"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "रामायण के बाल कांड के अनुसार, | महर्षि विभांडक ने पुत्र ऋष्यशृंग को | घने वन में अकेला पाला।",
+   "pause": 250,
+   "pose": {
+    "rishi": "dhyana"
+   }
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "वे इतने निष्पाप थे कि | स्त्री शब्द से भी अनजान थे।",
+   "pause": 250
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "तभी पड़ोसी अंग देश में | भयंकर अकाल पड़ा।",
+   "pause": 250,
+   "focus": "king"
+  },
+  {
+   "scene": "s2",
+   "who": "king",
+   "text": "ऋष्यशृंग के पावन चरण जब तक नहीं पड़ेंगे, | इंद्र देव वर्षा नहीं करेंगे!",
+   "pause": 350,
+   "pose": {
+    "king": "point"
+   },
+   "expr": {
+    "king": "stern"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "राजा ने उन्हें लाने के लिए | चतुर नर्तकियों को वन भेजा।",
+   "pause": 250,
+   "focus": "wide"
+  },
+  {
+   "scene": "s3",
+   "who": "woman",
+   "text": "हे मुनिवर! | हमारे साथ चलिए, | आपको दिव्य फल भेंट करेंगे!",
+   "pause": 300,
+   "pose": {
+    "woman": "offer"
+   },
+   "expr": {
+    "woman": "smile"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "rishi",
+   "text": "हे युवा मुनि! | आपकी वाणी और रूप इतने कोमल क्यों हैं?",
+   "pause": 350,
+   "pose": {
+    "rishi": "ask"
+   },
+   "expr": {
+    "rishi": "surprised"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "ऋष्यशृंग ने स्त्रियों को भी | दाढ़ी-मूँछ वाला ऋषि कुमार ही समझ लिया!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "वे उनके संग जैसे ही नगर पहुँचे...",
+   "pause": 250,
+   "cue": "riser",
+   "focus": "wide"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "गरजते बादलों से | मूसलाधार बारिश टूट पड़ी!",
+   "pause": 400,
+   "cue": "swell",
+   "punch": true,
+   "fx": [
+    "rain",
+    "lightning"
+   ],
+   "pose": {
+    "king": "arms_up"
+   },
+   "expr": {
+    "king": "surprised"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "आगे चलकर इन्हीं ऋष्यशृंग के यज्ञ से | प्रभु श्री राम का जन्म हुआ था!",
+   "pause": 350,
+   "cue": "dhum",
+   "punch": true,
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "पवित्रता और निष्कपट मन में ही | संसार की सबसे बड़ी शक्ति है।",
+   "pause": 300
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "एक ऐसा तपस्वी जिसने कभी किसी स्त्री को नहीं देखा था! 🌧️✨\n\nवाल्मीकि रामायण के बाल कांड के अनुसार, महर्षि विभांडक के पुत्र ऋष्यशृंग घने वन में ऐसे पले कि उन्होंने कभी किसी स्त्री का रूप तक नहीं देखा था। जब अंग देश में भयंकर सूखा पड़ा, तो राजा रोमपाद ने उन्हें बुलवाया। ऋष्यशृंग ने जब पहली बार स्त्रियों को देखा, तो उन्हें कोई कोमल 'ऋषि कुमार' ही समझ लिया! उनके चरण पड़ते ही सूखे राज्य में मूसलाधार वर्षा हुई। यही वो ऋषि थे जिनके पुत्रकामेष्टि यज्ञ से प्रभु श्री राम का अवतार हुआ।\n\nक्या आप जानते थे कि भगवान राम के जन्म के पीछे इस बाल ब्रह्मचारी ऋषि का तप था? कमेंट में बताइए! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#ramayan #rishyashringa #shriram #hindumythology #sanatandharma #kahani #storytime #reelsindia #ayodhya #valmikiramayan #itihas #vedas #purana #mythologystories",
+ "id": "rishyashring",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
