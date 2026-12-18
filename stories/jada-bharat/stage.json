@@ -1,0 +1,184 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "bharata",
+     "act": "lift",
+     "word": 1
+    },
+    {
+     "id": "bharata",
+     "act": "ask",
+     "word": 11
+    }
+   ],
+   "hang": [
+    {
+     "item": "crown",
+     "word": 2
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "bharata",
+     "act": "meditate",
+     "word": 8
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "bharata",
+     "act": "heart",
+     "word": 7
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "bharata",
+     "act": "weep",
+     "word": 7
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "bharata",
+     "act": "fall",
+     "word": 0
+    },
+    {
+     "id": "bharata",
+     "act": "shrink",
+     "word": 9
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "bharata",
+     "act": "think",
+     "word": 9
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "bharata",
+     "act": "meditate",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 4
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "bharata",
+     "act": "stand",
+     "word": 3
+    },
+    {
+     "id": "bharata",
+     "act": "stop",
+     "word": 10
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "bharata",
+     "act": "lift",
+     "word": 4
+    },
+    {
+     "id": "bharata",
+     "act": "stop",
+     "word": 12
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "rahugana",
+     "act": "point",
+     "word": 0,
+     "target": "bharata"
+    },
+    {
+     "id": "rahugana",
+     "act": "strike",
+     "word": 7,
+     "target": "bharata"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "bharata",
+     "act": "heart",
+     "word": 8
+    },
+    {
+     "id": "bharata",
+     "act": "bless",
+     "word": 11
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "rahugana",
+     "act": "bow",
+     "word": 0,
+     "target": "bharata"
+    },
+    {
+     "id": "rahugana",
+     "act": "kneel",
+     "word": 3,
+     "target": "bharata"
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "rahugana",
+     "act": "pray",
+     "word": 8
+    },
+    {
+     "id": "bharata",
+     "act": "meditate",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 8
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

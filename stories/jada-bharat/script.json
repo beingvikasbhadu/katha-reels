@@ -1,0 +1,236 @@
+{
+ "title": "राजा जो हिरण बना",
+ "source": "श्रीमद्भागवत पुराण, पंचम स्कंध",
+ "keywords": [
+  "भारत",
+  "तपस्या",
+  "मृग",
+  "मोह",
+  "स्मृति",
+  "जड़भरत",
+  "रहूगण",
+  "आत्मा"
+ ],
+ "cast": {
+  "bharata": {
+   "preset": "sage",
+   "name": "जड़भरत"
+  },
+  "rahugana": {
+   "preset": "king",
+   "name": "राजा रहूगण"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "river",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [
+    "fireflies"
+   ],
+   "chars": [
+    {
+     "id": "bharata",
+     "at": "center",
+     "size": "close",
+     "pose": "heart",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "forest",
+   "tod": "day",
+   "music": "mystery",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "bharata",
+     "at": "center",
+     "size": "close",
+     "pose": "dhyana",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "plain",
+   "tod": "day",
+   "music": "anger",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "rahugana",
+     "at": "right",
+     "size": "medium",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "bharata",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "plain",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "rahugana",
+     "at": "right",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "surprised",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "bharata",
+     "at": "left",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "जिस चक्रवर्ती राजा के नाम पर देश 'भारत' बना, | वे हिरण क्यों बने?",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "राजा भरत ने राजपाट त्यागकर | वन में घोर तपस्या की।",
+   "pause": 250,
+   "cue": "rewind"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "लेकिन एक अनाथ हिरण से | उन्हें ऐसा मोह हुआ...",
+   "pause": 250,
+   "pose": {
+    "bharata": "weep"
+   }
+  },
+  {
+   "scene": "s1",
+   "who": "bharata",
+   "text": "मेरे बाद... | इस नन्हे बच्चे की रक्षा कौन करेगा?",
+   "pause": 350,
+   "cue": "hit",
+   "punch": true
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "अंत समय वही याद रहा, | और वे सचमुच हिरण बन गए!",
+   "pause": 300,
+   "card": "दूसरा जन्म"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "पर रहस्य यह था | कि उन्हें पूर्वजन्म की पूरी स्मृति थी!",
+   "pause": 300,
+   "punch": true
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "हिरण योनि में भी वे | सूखे पत्ते खाकर तपस्या करते रहे।",
+   "pause": 250
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "तीसरे जन्म में 'जड़भरत' बनकर | वे मोह से बचने को मौन हो गए।",
+   "pause": 250,
+   "card": "तीसरा जन्म"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "राजा रहूगण की पालकी उठाते वक्त | वे चींटियों को बचाने के लिए रुके।",
+   "pause": 250
+  },
+  {
+   "scene": "s3",
+   "who": "rahugana",
+   "text": "मूर्ख कहार! ठीक से चल, | वरना अभी दंड दूंगा!",
+   "pause": 300,
+   "cue": "sting",
+   "punch": true
+  },
+  {
+   "scene": "s4",
+   "who": "bharata",
+   "text": "राजन, भार देह पर है, मुझ पर नहीं। | आत्मा निर्लेप और सर्वव्यापी है।",
+   "pause": 400,
+   "cue": "swell"
+  },
+  {
+   "scene": "s4",
+   "who": "rahugana",
+   "text": "हे महात्मा, मुझे क्षमा करें! | मेरा भ्रम टूट गया।",
+   "pause": 350
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "एक मोह ने राजा को पशु बनाया, | और आत्मज्ञान ने परमहंस।",
+   "pause": 400,
+   "punch": true
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "एक हिरण के मोह ने चक्रवर्ती सम्राट को पशु योनि में क्यों धकेला? 🦌\n\nभागवत पुराण के पंचम स्कंध में कथा आती है कि राजा भरत ने सब कुछ त्याग दिया था। लेकिन मरते वक्त एक नन्हे मृगछौने की चिंता उनके मन में रह गई। इसका परिणाम यह हुआ कि अगला जन्म हिरण का मिला।\n\nपर सबसे रहस्यमयी बात यह थी कि हिरण बनने के बाद भी उन्हें अपना पूर्वजन्म याद था, और वे केवल सूखे पत्ते खाकर अपनी साधना पूरी करते रहे।\n\nक्या आप 'अंत मति सो गति' के इस नियम को पहले से जानते थे? कमेंट्स में ज़रूर बताएं!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#bhagavatam #purana #sanatandharma #hindumythology #jadabharata #spiritualstory #bharat #reelsindia #storytime #kahani #vedas #ancientwisdom #viralreels",
+ "id": "jada-bharat",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
