@@ -1,0 +1,303 @@
+{
+ "title": "भीष्म और परशुराम युद्ध",
+ "source": "महाभारत, उद्योग पर्व",
+ "keywords": [
+  "परशुराम",
+  "भीष्म",
+  "प्रस्वापास्त्र",
+  "कुरुक्षेत्र",
+  "अंबा",
+  "गुरु",
+  "नारद"
+ ],
+ "cast": {
+  "bhishma": {
+   "preset": "bhishma",
+   "name": "भीष्म"
+  },
+  "parashurama": {
+   "body": "elder",
+   "skin": "wheat",
+   "head": "jata",
+   "dhoti": "tiger",
+   "top": "none",
+   "beard": "white",
+   "mustache": true,
+   "jewelry": "beads",
+   "item_l": "bow",
+   "item_r": "axe",
+   "halo": "gold",
+   "name": "परशुराम"
+  },
+  "narada": {
+   "preset": "narada",
+   "name": "नारद"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "battlefield",
+   "tod": "blood",
+   "music": "battle",
+   "fx": [
+    "arrows",
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "bhishma",
+     "at": "right",
+     "size": "medium",
+     "pose": "archer",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "parashurama",
+     "at": "left",
+     "size": "medium",
+     "pose": "archer",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "forest",
+   "tod": "day",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "bhishma",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "parashurama",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "battlefield",
+   "tod": "storm",
+   "music": "epic",
+   "fx": [
+    "lightning",
+    "fire"
+   ],
+   "chars": [
+    {
+     "id": "bhishma",
+     "at": "right",
+     "size": "medium",
+     "pose": "archer",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "parashurama",
+     "at": "left",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "devlok",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "narada",
+     "at": "center",
+     "size": "close",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "s5": {
+   "bg": "battlefield",
+   "tod": "sunset",
+   "music": "calm",
+   "fx": [
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "bhishma",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "parashurama",
+     "at": "left",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "अजेय परशुराम को | कुरुक्षेत्र में एक शिष्य ने | धूल चटा दी थी!",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "राजकुमारी अंबा के अपमान पर | परशुराम क्रोधित होकर | भीष्म के सामने आ खड़े हुए।",
+   "pause": 200,
+   "cue": "rewind",
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "parashurama",
+   "text": "भीष्म | अंबा से विवाह करो | वरना मेरे परशु का सामना करो!",
+   "pause": 250,
+   "cue": "hit",
+   "punch": true,
+   "focus": "parashurama"
+  },
+  {
+   "scene": "s2",
+   "who": "bhishma",
+   "text": "गुरुदेव क्षमा करें | अपने अखंड ब्रह्मचर्य की प्रतिज्ञा | मैं कभी नहीं तोड़ सकता।",
+   "pause": 250,
+   "focus": "bhishma"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "कुरुक्षेत्र में महायुद्ध छिड़ गया। | पूरे तेईस दिनों तक | धरती गुरु और शिष्य के बाणों से थर्राती रही।",
+   "pause": 300,
+   "cue": "dhum",
+   "focus": "wide",
+   "fx": [
+    "arrows",
+    "lightning"
+   ]
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "तेईसवें दिन भीष्म ने | वो गुप्त दिव्यास्त्र निकाला | जिसे आज सब भूल चुके हैं— | प्रस्वापास्त्र!",
+   "pause": 300,
+   "cue": "sting",
+   "punch": true,
+   "focus": "bhishma",
+   "prop": "bow"
+  },
+  {
+   "scene": "s3",
+   "who": "bhishma",
+   "text": "यह अस्त्र | मेरे गुरु को गहरी निद्रा में सुला देगा!",
+   "pause": 200,
+   "focus": "bhishma"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "परशुराम चिरनिद्रा में चले जाते | और रणभूमि में उनका घोर अपमान होता।",
+   "pause": 250,
+   "cue": "riser",
+   "focus": "narada"
+  },
+  {
+   "scene": "s4",
+   "who": "narada",
+   "text": "रुकिए भीष्म! | गुरु का ऐसा तिरस्कार मत करो | मर्यादा की रक्षा करो!",
+   "pause": 300,
+   "cue": "hit",
+   "focus": "narada"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "भीष्म ने तुरंत अस्त्र वापस खींच लिया | और परशुराम के चरणों में नतमस्तक हो गए।",
+   "pause": 250,
+   "focus": "wide"
+  },
+  {
+   "scene": "s5",
+   "who": "parashurama",
+   "text": "धन्य हो भीष्म! | इस भूलोक पर तुम्हें कोई नहीं हरा सकता!",
+   "pause": 300,
+   "cue": "swell",
+   "punch": true,
+   "focus": "parashurama"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "परशुराम ने भीष्म की श्रेष्ठता स्वीकार की | और भीष्म ने शस्त्र रोककर | गुरु का मान बचा लिया।",
+   "pause": 300,
+   "focus": "wide"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "सच्चा योद्धा वह नहीं जो विजय छीने | बल्कि वह है जो मर्यादा के लिए विजय त्याग दे।",
+   "pause": 350,
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जब भगवान परशुराम को भीष्म के सामने झुकना पड़ा! 🏹\n\nमहाभारत के उद्योग पर्व में वर्णित है कि अंबा के विवाद पर भगवान परशुराम और भीष्म के बीच कुरुक्षेत्र में 23 दिनों तक भीषण संग्राम चला।\n\nजब भीष्म ने महर्षि वसिष्ठ द्वारा प्रदत्त दुर्लभ 'प्रस्वापास्त्र' संधान किया, जिससे परशुराम चिरनिद्रा में चले जाते, तब देवर्षि नारद ने प्रकट होकर भीष्म को गुरु की मर्यादा का स्मरण कराया। भीष्म ने जीत के द्वार पर खड़े होकर भी अस्त्र वापस ले लिया।\n\nक्या आप प्रस्वापास्त्र के बारे में पहले जानते थे? कमेंट्स में बताएं! 💬\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #bhishma #parashurama #hindumythology #sanatandharma #kahani #reelsindia #mysteriousfacts #vedas #purana #itihas #kurukshetra",
+ "id": "parashuram-bhishma",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

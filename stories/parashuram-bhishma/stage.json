@@ -1,0 +1,184 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "bhishma",
+     "act": "lift",
+     "word": 6
+    },
+    {
+     "id": "parashurama",
+     "act": "fall",
+     "word": 9
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "parashurama",
+     "act": "walk",
+     "word": 7
+    },
+    {
+     "id": "parashurama",
+     "act": "point",
+     "word": 12,
+     "target": "bhishma"
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "parashurama",
+     "act": "point",
+     "word": 10,
+     "target": "bhishma"
+    }
+   ],
+   "hang": [
+    {
+     "item": "axe",
+     "word": 7
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "bhishma",
+     "act": "pray",
+     "word": 1,
+     "target": "parashurama"
+    },
+    {
+     "id": "bhishma",
+     "act": "stop",
+     "word": 10
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "bhishma",
+     "act": "fight",
+     "word": 3,
+     "target": "parashurama"
+    },
+    {
+     "id": "parashurama",
+     "act": "fight",
+     "word": 14,
+     "target": "bhishma"
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 7
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "bhishma",
+     "act": "lift",
+     "word": 6
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 6
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "bhishma",
+     "act": "point",
+     "word": 8,
+     "target": "parashurama"
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "narada",
+     "act": "think",
+     "word": 10
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "narada",
+     "act": "stop",
+     "word": 0
+    },
+    {
+     "id": "narada",
+     "act": "point",
+     "word": 7
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "bhishma",
+     "act": "stop",
+     "word": 5
+    },
+    {
+     "id": "bhishma",
+     "act": "bow",
+     "word": 12,
+     "target": "parashurama"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "parashurama",
+     "act": "bless",
+     "word": 1,
+     "target": "bhishma"
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "parashurama",
+     "act": "heart",
+     "word": 5
+    },
+    {
+     "id": "bhishma",
+     "act": "pray",
+     "word": 15,
+     "target": "parashurama"
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "bhishma",
+     "act": "bow",
+     "word": 15
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
