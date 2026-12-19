@@ -1,0 +1,149 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "ilvala",
+     "act": "hips",
+     "word": 4
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "ilvala",
+     "act": "walk",
+     "word": 5
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "ilvala",
+     "act": "offer",
+     "word": 10
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "ilvala",
+     "act": "lift",
+     "word": 7
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "ilvala",
+     "act": "strike",
+     "word": 5
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "agastya",
+     "act": "bless",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "kamandalu",
+     "word": 7
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "agastya",
+     "act": "think",
+     "word": 2
+    },
+    {
+     "id": "ilvala",
+     "act": "give",
+     "word": 8,
+     "target": "agastya"
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "ilvala",
+     "act": "hips",
+     "word": 3
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "ilvala",
+     "act": "point",
+     "word": 5,
+     "target": "agastya"
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "agastya",
+     "act": "lift",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 5
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "agastya",
+     "act": "point",
+     "word": 2,
+     "target": "ilvala"
+    },
+    {
+     "id": "ilvala",
+     "act": "fall",
+     "word": 8
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "agastya",
+     "act": "lift",
+     "word": 6
+    },
+    {
+     "id": "ilvala",
+     "act": "shrink",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 8
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

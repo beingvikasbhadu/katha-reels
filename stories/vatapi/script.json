@@ -1,0 +1,317 @@
+{
+ "title": "ऋषि ने राक्षस पचाया",
+ "source": "महाभारत, वन पर्व",
+ "keywords": [
+  "इल्वल",
+  "वातापि",
+  "अगस्त्य",
+  "भेड़",
+  "मांस",
+  "जठराग्नि"
+ ],
+ "cast": {
+  "agastya": {
+   "preset": "sage",
+   "name": "महर्षि अगस्त्य"
+  },
+  "ilvala": {
+   "preset": "demon",
+   "name": "इल्वल"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "forest",
+   "tod": "sunset",
+   "music": "mystery",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "ilvala",
+     "at": "center",
+     "size": "close",
+     "pose": "arms_up",
+     "expr": "evil",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "ashram",
+   "tod": "day",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "ilvala",
+     "at": "left",
+     "size": "medium",
+     "pose": "offer",
+     "expr": "evil",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "agastya",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "ashram",
+   "tod": "sunset",
+   "music": "anger",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "ilvala",
+     "at": "left",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "agastya",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "mountain",
+   "tod": "divine",
+   "music": "epic",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "ilvala",
+     "at": "left",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "fear",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "agastya",
+     "at": "right",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "पेट फाड़कर निकलने वाला असुर, | खुद एक ऋषि की खुराक बन गया!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "pose": {
+    "ilvala": "arms_up"
+   },
+   "expr": {
+    "ilvala": "evil"
+   },
+   "focus": "ilvala"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "महाभारत के वन पर्व में | इल्वल और वातापि दो मायावी भाई थे।",
+   "pause": 250,
+   "pose": {
+    "ilvala": "hips"
+   },
+   "expr": {
+    "ilvala": "evil"
+   },
+   "focus": "ilvala"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "वातापि भेड़ बनता और इल्वल | उसका मांस पकाकर ब्राह्मणों को परोस देता।",
+   "pause": 250,
+   "pose": {
+    "ilvala": "offer"
+   },
+   "expr": {
+    "ilvala": "evil"
+   },
+   "focus": "ilvala"
+  },
+  {
+   "scene": "s1",
+   "who": "ilvala",
+   "text": "भोजन के बाद इल्वल पुकारता— | 'वातापि! बाहर निकल आओ!'",
+   "pause": 300,
+   "pose": {
+    "ilvala": "arms_up"
+   },
+   "expr": {
+    "ilvala": "laugh"
+   },
+   "focus": "ilvala"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "और वातापि अतिथि का पेट चीरकर | बाहर आ जाता था।",
+   "pause": 300,
+   "pose": {
+    "ilvala": "fight"
+   },
+   "expr": {
+    "ilvala": "evil"
+   },
+   "focus": "ilvala"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "लेकिन एक दिन उनका सामना | स्वयं महर्षि अगस्त्य से हुआ।",
+   "pause": 250,
+   "pose": {
+    "agastya": "rest",
+    "ilvala": "offer"
+   },
+   "expr": {
+    "agastya": "calm",
+    "ilvala": "evil"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "अगस्त्य सब जानते थे, | फिर भी उन्होंने पूरा भोजन समाप्त कर दिया!",
+   "pause": 300,
+   "cue": "riser",
+   "pose": {
+    "agastya": "dhyana"
+   },
+   "expr": {
+    "agastya": "calm"
+   },
+   "focus": "agastya"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "इल्वल ने कुटिल हँसी के साथ पुकारा—",
+   "pause": 200,
+   "pose": {
+    "ilvala": "fight"
+   },
+   "expr": {
+    "ilvala": "evil"
+   },
+   "focus": "ilvala"
+  },
+  {
+   "scene": "s3",
+   "who": "ilvala",
+   "text": "वातापि! बाहर निकलो, चीर दो इन्हें!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "ilvala": "arms_up"
+   },
+   "expr": {
+    "ilvala": "angry"
+   },
+   "focus": "ilvala"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "तभी अगस्त्य के उदर से | मेघ जैसी भीषण गूँज उठी!",
+   "pause": 300,
+   "cue": "swell",
+   "punch": true,
+   "pose": {
+    "agastya": "stop"
+   },
+   "expr": {
+    "agastya": "stern"
+   },
+   "focus": "agastya"
+  },
+  {
+   "scene": "s3",
+   "who": "agastya",
+   "text": "मुनि मुस्कुराए— | 'इल्वल! तुम्हारा भाई अब पचकर यमलोक पहुँच चुका है!'",
+   "pause": 350,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "agastya": "stop"
+   },
+   "expr": {
+    "agastya": "smile"
+   },
+   "focus": "agastya"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "मायावी छल कितना भी बड़ा हो, | तपोबल की अग्नि उसे भस्म कर देती है।",
+   "pause": 300,
+   "pose": {
+    "ilvala": "knees",
+    "agastya": "bless"
+   },
+   "expr": {
+    "ilvala": "fear",
+    "agastya": "serene"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जब महर्षि अगस्त्य ने पेट फाड़ने वाले राक्षस को ही पचा डाला! 😱\n\nमहाभारत के वन पर्व में कथा आती है कि वातापि मेष (भेड़) बनकर ऋषियों के भोजन में जाता था और इल्वल की पुकार पर उनका पेट चीरकर बाहर निकलता था। परंतु जब महर्षि अगस्त्य ने उसे खाया, तो अपनी तपोबल की जठराग्नि से उसे वहीं भस्म कर दिया।\n\nक्या आप जानते हैं कि महर्षि अगस्त्य ने अकेले ही पूरे समुद्र का जल पी लिया था? कमेंट में बताइए!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #agastya #hindumythology #sanatandharma #kahani #mythologystories #reelsindia #ancientindia #vedas #purana #itihas #storytime #bhakti",
+ "id": "vatapi",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
