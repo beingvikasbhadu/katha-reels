@@ -1,0 +1,294 @@
+{
+ "title": "ब्रह्मांड के पार",
+ "source": "श्रीमद्भागवत पुराण, दशम स्कंध, अध्याय 89",
+ "keywords": [
+  "द्वारका",
+  "महाविष्णु",
+  "गांडीव",
+  "अर्जुन",
+  "श्रीकृष्ण",
+  "सुदर्शन",
+  "वैकुंठ"
+ ],
+ "cast": {
+  "krishna": {
+   "preset": "krishna",
+   "name": "श्रीकृष्ण"
+  },
+  "arjun": {
+   "preset": "arjun",
+   "name": "अर्जुन"
+  },
+  "brahmin": {
+   "preset": "sage",
+   "name": "ब्राह्मण"
+  },
+  "vishnu": {
+   "preset": "vishnu",
+   "name": "महाविष्णु"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "palace",
+   "tod": "day",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "brahmin",
+     "at": "left",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "krishna",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "court",
+   "tod": "sunset",
+   "music": "epic",
+   "fx": [],
+   "chars": [
+    {
+     "id": "brahmin",
+     "at": "left",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "arjun",
+     "at": "right",
+     "size": "medium",
+     "pose": "archer",
+     "expr": "stern",
+     "sit": false,
+     "back": false,
+     "enter": "right"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "night",
+   "tod": "night",
+   "music": "mystery",
+   "fx": [
+    "arrows"
+   ],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "center",
+     "size": "close",
+     "pose": "arms_up",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "cosmic",
+   "tod": "storm",
+   "music": "epic",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "arjun",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "devlok",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "vishnu",
+     "at": "center",
+     "size": "giant",
+     "pose": "bless",
+     "expr": "smile",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    },
+    {
+     "id": "arjun",
+     "at": "left",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "द्वारका के बच्चे | किसी असुर ने नहीं, | साक्षात महाविष्णु ने चुराए थे!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "card": "द्वारका का रहस्य",
+   "focus": "wide"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "एक ब्राह्मण के आठ पुत्र | जन्मते ही रहस्यमयी ढंग से विलीन हो चुके थे।",
+   "pause": 250,
+   "focus": "brahmin"
+  },
+  {
+   "scene": "s1",
+   "who": "brahmin",
+   "text": "हे कृष्ण! | क्या आपके राज्य में | मेरा नौवाँ बालक भी मरेगा?",
+   "pause": 250,
+   "expr": {
+    "brahmin": "sad"
+   },
+   "focus": "brahmin"
+  },
+  {
+   "scene": "s2",
+   "who": "arjun",
+   "text": "चिंता मत करो! | मैं रक्षा करूँगा, | वर्ना जलती चिता में भस्म हो जाऊँगा!",
+   "pause": 300,
+   "prop": "bow",
+   "punch": true,
+   "focus": "arjun"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "अर्जुन ने बाणों का ऐसा किला बनाया | जहाँ वायु भी न पहुँच सके।",
+   "pause": 250,
+   "fx": [
+    "arrows"
+   ],
+   "focus": "arjun"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "मगर शिशु का रोना गूँजते ही, | वह हवा में गायब हो गया!",
+   "pause": 350,
+   "cue": "hit",
+   "punch": true,
+   "expr": {
+    "arjun": "fear"
+   },
+   "focus": "arjun"
+  },
+  {
+   "scene": "s3",
+   "who": "arjun",
+   "text": "गांडीव व्यर्थ हुआ, | अब अग्नि ही मेरा अंतिम प्रायश्चित है।",
+   "pause": 300,
+   "pose": {
+    "arjun": "weep"
+   },
+   "expr": {
+    "arjun": "sad"
+   },
+   "focus": "arjun"
+  },
+  {
+   "scene": "s4",
+   "who": "krishna",
+   "text": "धैर्य रखो सखा! | बाणों का मद छोड़ो, | मेरे साथ रथ पर चलो।",
+   "pause": 250,
+   "focus": "krishna"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "रथ ब्रह्मांड लांघकर | उस घोर अंधकार में पहुँचा जहाँ सूर्य भी नहीं था।",
+   "pause": 300,
+   "cue": "riser",
+   "focus": "wide"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "सुदर्शन चक्र के दिव्य प्रकाश से | वे सीधे वैकुंठ धाम पहुँचे।",
+   "pause": 300,
+   "cue": "swell",
+   "focus": "wide"
+  },
+  {
+   "scene": "s5",
+   "who": "vishnu",
+   "text": "नर और नारायण को देखने की लालसा में, | यह लीला मैंने ही रची थी।",
+   "pause": 350,
+   "punch": true,
+   "focus": "vishnu"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "सभी बालक सकुशल लौट आए, | और अर्जुन का घमंड टूट गया।",
+   "pause": 300,
+   "focus": "arjun"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "द्वारका के नवजात शिशुओं को स्वयं महाविष्णु ने क्यों चुराया था? 🏹✨\n\nजब एक ब्राह्मण के पुत्र जन्म लेते ही गायब होने लगे, तो गांडीवधारी अर्जुन ने चुनौती दी कि वे अगले बालक की रक्षा करेंगे। पर बाणों के अभेद्य पिंजरे से भी जब बालक गायब हो गया, तब श्रीकृष्ण अर्जुन को ब्रह्मांड के उस पार ले गए—जहाँ स्वयं महाविष्णु प्रतीक्षा कर रहे थे।\n\nक्या आपको अर्जुन के इस अज्ञात घमंड-भंग की कथा पता थी? अपने विचार कमेंट्स में लिखें!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#krishna #arjun #mahabharat #bhagavatam #vishnu #sanatandharma #dwarka #hindumythology #kahani #reelsindia #bhagavadgita #unheardstories #mythology",
+ "id": "brahman-putra",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

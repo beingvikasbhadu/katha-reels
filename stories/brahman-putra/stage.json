@@ -1,0 +1,140 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "brahmin",
+     "act": "think",
+     "word": 3
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "brahmin",
+     "act": "weep",
+     "word": 10
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "brahmin",
+     "act": "pray",
+     "word": 0,
+     "target": "krishna"
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "hips",
+     "word": 3
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "shoot",
+     "word": 2
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 2
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "stop",
+     "word": 9
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "kneel",
+     "word": 8
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "stop",
+     "word": 0
+    },
+    {
+     "id": "krishna",
+     "act": "point",
+     "word": 11,
+     "target": "arjun"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "walk",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 1
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "lift",
+     "word": 1
+    }
+   ],
+   "hang": [
+    {
+     "item": "chakra",
+     "word": 1
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "vishnu",
+     "act": "bless",
+     "word": 12,
+     "target": "arjun"
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "bow",
+     "word": 9,
+     "target": "vishnu"
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
