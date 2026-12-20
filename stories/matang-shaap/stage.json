@@ -1,0 +1,138 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "vali",
+     "act": "think",
+     "word": 11
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "vali",
+     "act": "stop",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 0
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "dundubhi",
+     "act": "point",
+     "word": 11,
+     "target": "vali"
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "dundubhi",
+     "act": "fight",
+     "word": 5
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "vali",
+     "act": "hips",
+     "word": 1
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "vali",
+     "act": "strike",
+     "word": 3,
+     "target": "dundubhi"
+    },
+    {
+     "id": "dundubhi",
+     "act": "fall",
+     "word": 9
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "matanga",
+     "act": "meditate",
+     "word": 9
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "matanga",
+     "act": "rise",
+     "word": 10
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "matanga",
+     "act": "point",
+     "word": 13
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "sugriva",
+     "act": "kneel",
+     "word": 13
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 0
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "sugriva",
+     "act": "heart",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "shield",
+     "word": 10
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "sugriva",
+     "act": "think",
+     "word": 11
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

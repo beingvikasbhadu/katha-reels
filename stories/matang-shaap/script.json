@@ -1,0 +1,278 @@
+{
+ "title": "बाली का अभिशप्त पर्वत",
+ "source": "रामायण, किष्किंधा कांड",
+ "keywords": [
+  "बाली",
+  "ऋष्यमूक पर्वत",
+  "दुन्दुभी",
+  "मतंग ऋषि",
+  "सुग्रीव",
+  "श्राप",
+  "अहंकार"
+ ],
+ "cast": {
+  "vali": {
+   "body": "monkey",
+   "skin": "gold",
+   "head": "mukut",
+   "dhoti": "gold",
+   "top": "none",
+   "beard": "none",
+   "mustache": false,
+   "jewelry": "royal",
+   "item_l": "none",
+   "item_r": "none",
+   "name": "बाली"
+  },
+  "dundubhi": {
+   "preset": "demon",
+   "name": "दुन्दुभी"
+  },
+  "matanga": {
+   "preset": "sage",
+   "name": "मतंग ऋषि"
+  },
+  "sugriva": {
+   "body": "monkey",
+   "skin": "brown",
+   "head": "mukut",
+   "dhoti": "yellow",
+   "top": "none",
+   "beard": "none",
+   "mustache": false,
+   "jewelry": "royal",
+   "item_l": "none",
+   "item_r": "none",
+   "name": "सुग्रीव"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "mountain",
+   "tod": "storm",
+   "music": "epic",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "vali",
+     "at": "center",
+     "size": "close",
+     "pose": "hips",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "battlefield",
+   "tod": "day",
+   "music": "battle",
+   "fx": [],
+   "chars": [
+    {
+     "id": "vali",
+     "at": "left",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "dundubhi",
+     "at": "right",
+     "size": "medium",
+     "pose": "arms_up",
+     "expr": "evil",
+     "sit": false,
+     "back": false,
+     "enter": "right"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "ashram",
+   "tod": "sunset",
+   "music": "anger",
+   "fx": [
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "matanga",
+     "at": "center",
+     "size": "close",
+     "pose": "stop",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "mountain",
+   "tod": "dawn",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "sugriva",
+     "at": "center",
+     "size": "close",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "रावण को हराने वाला बाली, | एक पर्वत पर जाने से क्यों डरता था?",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "vali"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "रहस्य छुपा था | रक्त की कुछ बूंदों | और एक भयंकर श्राप में!",
+   "pause": 250,
+   "cue": "rewind",
+   "punch": false,
+   "card": "ऋष्यमूक का रहस्य"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "महिष असुर दुन्दुभी ने | किष्किंधा के द्वार पर आकर बाली को ललकारा।",
+   "pause": 200,
+   "punch": false,
+   "focus": "dundubhi"
+  },
+  {
+   "scene": "s2",
+   "who": "dundubhi",
+   "text": "बाहर आ बाली! | आज तेरा अंत निश्चित है!",
+   "pause": 200,
+   "punch": false,
+   "pose": {
+    "dundubhi": "point"
+   },
+   "focus": "dundubhi"
+  },
+  {
+   "scene": "s2",
+   "who": "vali",
+   "text": "मेरी शक्ति के आगे | तेरा कोई अस्तित्व नहीं!",
+   "pause": 250,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "vali": "fight"
+   },
+   "focus": "vali"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "बाली ने उसका वध कर, | अहंकार में उसका भारी शव मीलों दूर फेंक दिया।",
+   "pause": 300,
+   "punch": true,
+   "fx": [
+    "dust"
+   ],
+   "focus": "wide"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "उस शव से टपकता लहू | सीधे मतंग ऋषि के तपोवन में जा गिरा।",
+   "pause": 250,
+   "cue": "sting",
+   "punch": false,
+   "focus": "matanga"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "पावन आश्रम को अपवित्र देख | मतंग ऋषि क्रोध से कांप उठे।",
+   "pause": 200,
+   "punch": false,
+   "expr": {
+    "matanga": "angry"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "matanga",
+   "text": "बाली! अगर तूने कभी ऋष्यमूक पर्वत पर पैर रखा, | तो तेरा सिर फट जाएगा!",
+   "pause": 350,
+   "cue": "dhum",
+   "punch": true,
+   "pose": {
+    "matanga": "stop"
+   },
+   "focus": "matanga"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "बाद में, जब बाली ने सुग्रीव को खदेड़ा, | तो सुग्रीव इसी पर्वत पर छिपे।",
+   "pause": 250,
+   "punch": false,
+   "focus": "sugriva"
+  },
+  {
+   "scene": "s4",
+   "who": "sugriva",
+   "text": "यहाँ मेरा भाई नहीं आ सकता, | ऋषि का श्राप मेरी ढाल है।",
+   "pause": 250,
+   "punch": false,
+   "pose": {
+    "sugriva": "rest"
+   },
+   "expr": {
+    "sugriva": "smile"
+   },
+   "focus": "sugriva"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "पूरी सृष्टि में अजेय बाली का अहंकार ही | उसकी सबसे बड़ी सीमा बन गया।",
+   "pause": 350,
+   "cue": "swell",
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "रावण को धूल चटाने वाला बाली आख़िर ऋष्यमूक पर्वत पर पैर रखने से क्यों डरता था? 🏔️⚡\n\nवाल्मीकि रामायण के किष्किंधा कांड के अनुसार, बाली ने दुन्दुभी असुर का वध कर उसके विशाल शव को एक योजन दूर उछाल दिया था। उस शव से गिरे रक्त ने मतंग मुनि के पावन आश्रम को अपवित्र कर दिया। क्रुद्ध मतंग ऋषि ने श्राप दिया कि यदि बाली ने कभी ऋष्यमूक पर्वत पर कदम रखा, तो उसका सिर शत-धा (सौ टुकड़ों में) फट जाएगा!\n\nयही कारण था कि प्राण संकट में पड़ने पर सुग्रीव ने इसी पर्वत पर शरण ली थी।\n\nक्या आपको रक्त की बूंदों और मतंग ऋषि के श्राप की यह कथा पहले से पता थी? कमेंट में बताइए! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#ramayan #kishkindha #vali #sugriva #matanga #hindumythology #sanatandharma #kahani #reelsindia #storytime #ramayana #mythologyfacts #indianculture",
+ "id": "matang-shaap",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
