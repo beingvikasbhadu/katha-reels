@@ -1,0 +1,277 @@
+{
+ "title": "स्वर्ग ठुकराने वाले ऋषि",
+ "source": "महाभारत, वन पर्व",
+ "keywords": [
+  "मुद्गल",
+  "दुर्वासा",
+  "देवदूत",
+  "स्वर्ग",
+  "ईर्ष्या",
+  "पुण्य",
+  "मोक्ष"
+ ],
+ "cast": {
+  "mudgala": {
+   "preset": "sage",
+   "name": "ऋषि मुद्गल"
+  },
+  "durvasa": {
+   "preset": "brahma_sage",
+   "name": "ऋषि दुर्वासा"
+  },
+  "duta": {
+   "preset": "indra",
+   "name": "देवदूत"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "devlok",
+   "tod": "divine",
+   "music": "epic",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "mudgala",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "duta",
+     "at": "right",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "ashram",
+   "tod": "day",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "mudgala",
+     "at": "center",
+     "size": "close",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "ashram",
+   "tod": "sunset",
+   "music": "tense",
+   "fx": [
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "durvasa",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false,
+     "enter": "left"
+    },
+    {
+     "id": "mudgala",
+     "at": "right",
+     "size": "medium",
+     "pose": "offer",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "mountain",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "petals",
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "duta",
+     "at": "left",
+     "size": "medium",
+     "pose": "offer",
+     "expr": "smile",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    },
+    {
+     "id": "mudgala",
+     "at": "right",
+     "size": "medium",
+     "pose": "think",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "स्वर्ग में भी रोना और ईर्ष्या है! | ये सच जानकर इस ऋषि ने | स्वर्ग का रथ ठुकरा दिया!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "कुरुक्षेत्र में ऋषि मुद्गल | ज़मीन पर गिरे दाने बीनकर | तप करते थे।",
+   "pause": 250,
+   "cue": "rewind",
+   "card": "ऋषि मुद्गल",
+   "focus": "mudgala"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "चौदह दिनों का जमा अन्न भी | वो भूखे अतिथियों को खिला देते।",
+   "pause": 250,
+   "pose": {
+    "mudgala": "heart"
+   },
+   "focus": "mudgala"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "ऋषि दुर्वासा ने छह बार आकर | उनका सारा भोजन खा लिया।",
+   "pause": 250,
+   "cue": "hit",
+   "focus": "durvasa"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "फिर भी मुद्गल शांत रहे।",
+   "pause": 250,
+   "focus": "mudgala"
+  },
+  {
+   "scene": "s3",
+   "who": "durvasa",
+   "text": "धन्य हो तपस्वी! | तुम्हारी परीक्षा पूर्ण हुई | स्वर्ग का विमान आ गया है!",
+   "pause": 300,
+   "punch": true,
+   "pose": {
+    "durvasa": "bless"
+   },
+   "expr": {
+    "durvasa": "smile"
+   },
+   "focus": "durvasa"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "देवदूत ने कहा— | ऋषिवर चलिए, | स्वर्ग के दिव्य सुख भोगिए!",
+   "pause": 250,
+   "cue": "swell",
+   "focus": "duta"
+  },
+  {
+   "scene": "s4",
+   "who": "mudgala",
+   "text": "देवदूत, सच बताओ | क्या स्वर्ग में कोई दोष भी है?",
+   "pause": 300,
+   "pose": {
+    "mudgala": "ask"
+   },
+   "focus": "mudgala"
+  },
+  {
+   "scene": "s4",
+   "who": "duta",
+   "text": "स्वर्ग में उच्च देवों को देखकर | बाक़ी ईर्ष्या से जलते हैं!",
+   "pause": 250,
+   "expr": {
+    "duta": "sad"
+   },
+   "focus": "duta"
+  },
+  {
+   "scene": "s4",
+   "who": "duta",
+   "text": "और पुण्य घटते ही | सीधे नीचे पटक दिया जाता है!",
+   "pause": 350,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "duta": "stop"
+   },
+   "expr": {
+    "duta": "stern"
+   },
+   "focus": "duta"
+  },
+  {
+   "scene": "s4",
+   "who": "mudgala",
+   "text": "जहाँ पतन का भय हो | मुझे ऐसा किराए का सुख नहीं चाहिए!",
+   "pause": 300,
+   "punch": true,
+   "pose": {
+    "mudgala": "arms_up"
+   },
+   "expr": {
+    "mudgala": "smile"
+   },
+   "focus": "mudgala"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "मुद्गल ने स्वर्ग लौटाया | और सीधे परम मोक्ष पा लिया।",
+   "pause": 300,
+   "focus": "mudgala"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जब एक ऋषि ने स्वर्ग का सुख ठुकरा दिया! 🏹✨\n\nमहाभारत के वन पर्व में कथा आती है कि ऋषि मुद्गल खेतों में गिरे अन्न के दाने चुनकर जीवन बिताते थे। जब दुर्वासा ऋषि ने छह बार आकर उनका सारा भोजन खा लिया, तब भी वे शांत रहे।\n\nउनकी निष्कामता देखकर स्वर्ग से रथ आया। लेकिन जब देवदूत ने बताया कि स्वर्ग में भी ईर्ष्या है और पुण्य ख़त्म होते ही नीचे गिरना पड़ता है, तो मुद्गल ने कहा— 'मुझे किराए का स्वर्ग नहीं, शाश्वत मोक्ष चाहिए!'\n\n'ते तं भुक्त्वा स्वर्गलोकं विशालं क्षीणे पुण्ये मर्त्यलोकं विशन्ति' (भगवद्गीता ९.२१)\n\nक्या आप स्वर्ग चुनते या मोक्ष? अपनी राय कमेंट्स में बताइए!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #sanatandharma #hindumythology #mudgala #durvasa #moksha #kahani #storytime #reelsindia #ancientindia #vedicwisdom #sanatan",
+ "id": "mudgal",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

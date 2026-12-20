@@ -1,0 +1,170 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "duta",
+     "act": "offer",
+     "word": 15,
+     "target": "mudgala"
+    },
+    {
+     "id": "mudgala",
+     "act": "stop",
+     "word": 16,
+     "target": "duta"
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "mudgala",
+     "act": "kneel",
+     "word": 8
+    },
+    {
+     "id": "mudgala",
+     "act": "meditate",
+     "word": 10
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "mudgala",
+     "act": "offer",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "moon",
+     "word": 1
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "durvasa",
+     "act": "walk",
+     "word": 5,
+     "target": "mudgala"
+    },
+    {
+     "id": "mudgala",
+     "act": "give",
+     "word": 8,
+     "target": "durvasa"
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "mudgala",
+     "act": "meditate",
+     "word": 3
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "durvasa",
+     "act": "bless",
+     "word": 0,
+     "target": "mudgala"
+    },
+    {
+     "id": "durvasa",
+     "act": "point",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 9
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "duta",
+     "act": "bow",
+     "word": 3,
+     "target": "mudgala"
+    },
+    {
+     "id": "duta",
+     "act": "offer",
+     "word": 4,
+     "target": "mudgala"
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "mudgala",
+     "act": "ask",
+     "word": 2,
+     "target": "duta"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "duta",
+     "act": "weep",
+     "word": 7
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "duta",
+     "act": "point",
+     "word": 5
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "mudgala",
+     "act": "stop",
+     "word": 10,
+     "target": "duta"
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "duta",
+     "act": "vanish",
+     "word": 3
+    },
+    {
+     "id": "mudgala",
+     "act": "lift",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 7
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
