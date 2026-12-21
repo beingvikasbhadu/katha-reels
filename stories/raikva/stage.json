@@ -1,0 +1,133 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "king",
+     "act": "hips",
+     "word": 9
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "king",
+     "act": "hips",
+     "word": 3
+    }
+   ],
+   "hang": [
+    {
+     "item": "crown",
+     "word": 0
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "king",
+     "act": "shrink",
+     "word": 12
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "king",
+     "act": "walk",
+     "word": 1
+    },
+    {
+     "id": "raikva",
+     "act": "meditate",
+     "word": 6
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "king",
+     "act": "offer",
+     "word": 5,
+     "target": "raikva"
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "raikva",
+     "act": "stop",
+     "word": 3,
+     "target": "king"
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "king",
+     "act": "weep",
+     "word": 10
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "king",
+     "act": "bow",
+     "word": 6
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "king",
+     "act": "pray",
+     "word": 5
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "raikva",
+     "act": "bless",
+     "word": 8,
+     "target": "king"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "raikva",
+     "act": "lift",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "diya",
+     "word": 1
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "king",
+     "act": "bow",
+     "word": 8
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.6-flash"
+}

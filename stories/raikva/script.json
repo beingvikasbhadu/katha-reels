@@ -1,0 +1,281 @@
+{
+ "title": "गाड़ी वाला ज्ञानी",
+ "source": "छांदोग्य उपनिषद, अध्याय 4",
+ "keywords": [
+  "जानश्रुति",
+  "रैकव",
+  "अहंकार",
+  "दान",
+  "शूद्र",
+  "संवर्ग-विद्या",
+  "प्राण"
+ ],
+ "cast": {
+  "king": {
+   "preset": "king",
+   "name": "राजा जानश्रुति"
+  },
+  "raikva": {
+   "body": "elder",
+   "skin": "dark",
+   "head": "hair",
+   "dhoti": "grey",
+   "top": "none",
+   "beard": "white",
+   "mustache": true,
+   "jewelry": "none",
+   "name": "ऋषि रैकव"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "palace",
+   "tod": "night",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "king",
+     "at": "center",
+     "size": "close",
+     "pose": "think",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "plain",
+   "tod": "day",
+   "music": "tense",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "king",
+     "at": "left",
+     "size": "medium",
+     "pose": "offer",
+     "expr": "stern",
+     "sit": false,
+     "back": false,
+     "enter": "left"
+    },
+    {
+     "id": "raikva",
+     "at": "right",
+     "size": "medium",
+     "pose": "dhyana",
+     "expr": "weary",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "village",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [],
+   "chars": [
+    {
+     "id": "king",
+     "at": "left",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "sad",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "raikva",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "mountain",
+   "tod": "dawn",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "king",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "raikva",
+     "at": "right",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "छांदोग्य उपनिषद की वो घटना, | जहाँ एक फकीर ने राजा को | मुँह पर 'शूद्र' कह दिया!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "king"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "राजा जानश्रुति को घमंड था | कि उनसे बड़ा कोई दानवीर नहीं।",
+   "pause": 250,
+   "focus": "king"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "तभी उड़ते हंसों ने कहा— | 'राजा का पुण्य ज्ञानी रैकव के सामने | धूल बराबर है!'",
+   "pause": 350,
+   "cue": "sting",
+   "punch": true,
+   "pose": {
+    "king": "ask"
+   },
+   "expr": {
+    "king": "fear"
+   },
+   "focus": "king"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "राजा ढूँढते हुए | गाड़ी के नीचे बैठे रैकव के पास पहुँचे।",
+   "pause": 300,
+   "cue": "dhum",
+   "focus": "raikva"
+  },
+  {
+   "scene": "s2",
+   "who": "king",
+   "text": "हे रैकव! | ये सौ गाएँ लो | और मुझे ब्रह्मज्ञान दो!",
+   "pause": 300,
+   "pose": {
+    "king": "offer"
+   },
+   "expr": {
+    "king": "stern"
+   },
+   "focus": "king"
+  },
+  {
+   "scene": "s2",
+   "who": "raikva",
+   "text": "अरे ओ शूद्र! | ले जा अपना सोना! | ब्रह्मज्ञान बिकता नहीं!",
+   "pause": 400,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "raikva": "stop"
+   },
+   "expr": {
+    "raikva": "angry"
+   },
+   "focus": "raikva"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "उपनिषद अनुसार यहाँ 'शूद्र' का अर्थ जाति नहीं, | शोक से व्याकुल मन था।",
+   "pause": 300,
+   "focus": "king"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "राजा का अहंकार टूट गया। | उन्होंने नतमस्तक होकर क्षमा माँगी।",
+   "pause": 300,
+   "pose": {
+    "king": "knees"
+   },
+   "expr": {
+    "king": "sad"
+   },
+   "focus": "king"
+  },
+  {
+   "scene": "s3",
+   "who": "king",
+   "text": "महर्षि, | मैं राजा नहीं, | एक याचक बनकर आया हूँ।",
+   "pause": 350,
+   "pose": {
+    "king": "namaste"
+   },
+   "focus": "king"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "सच्चे समर्पण पर | रैकव ने संवर्ग-विद्या का ज्ञान दिया।",
+   "pause": 250,
+   "cue": "swell",
+   "focus": "raikva"
+  },
+  {
+   "scene": "s4",
+   "who": "raikva",
+   "text": "जैसे अग्नि वायु में समाती है, | वैसे ही सम्पूर्ण जगत प्राण में समाया है।",
+   "pause": 350,
+   "pose": {
+    "raikva": "bless"
+   },
+   "expr": {
+    "raikva": "calm"
+   },
+   "focus": "raikva"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "दान से यश मिलता है, | पर ज्ञान अहंकार त्यागने से।",
+   "pause": 400,
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जब एक संत ने राजा को कहा 'शूद्र'! 🛞✨\n\nछांदोग्य उपनिषद (अध्याय 4) की इस कथा में राजा जानश्रुति को अपने दान पर बहुत घमंड था। लेकिन जब वे गाड़ी के नीचे रहने वाले संत रैकव के पास धन लेकर पहुँचे, तो ऋषि ने उन्हें 'शूद्र' कहकर दुत्कार दिया।\n\nऋषि का अर्थ जाति से नहीं, बल्कि शोक (दुःख और अहंकार) में डूबे मन से था। जब राजा ने अहंकार त्याग कर सच्चा समर्पण दिखाया, तब उन्हें संवर्ग-विद्या का परम ज्ञान मिला।\n\nक्या आपने उपनिषद की यह प्रसिद्ध कथा पहले सुनी थी? कमेंट में ज़रूर बताएं!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#upanishad #sanatandharma #hindumythology #vedanta #vedas #kahani #reelsindia #storytime #ancientindia #bhakti #gyan #indianculture",
+ "id": "raikva",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
