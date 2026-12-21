@@ -1,0 +1,294 @@
+{
+ "title": "कृष्ण पर चोरी का इल्ज़ाम",
+ "source": "श्रीमद्भागवत पुराण, दशम स्कंध, अध्याय 56",
+ "keywords": [
+  "स्यमंतक मणि",
+  "श्रीकृष्ण",
+  "सत्राजित",
+  "जाम्बवन्त",
+  "कलंक",
+  "जाम्बवती"
+ ],
+ "cast": {
+  "krishna": {
+   "preset": "krishna",
+   "name": "श्रीकृष्ण"
+  },
+  "satrajit": {
+   "preset": "king",
+   "name": "सत्राजित"
+  },
+  "jambavan": {
+   "body": "elder",
+   "skin": "dark",
+   "head": "jata",
+   "dhoti": "tiger",
+   "top": "none",
+   "beard": "white",
+   "mustache": true,
+   "jewelry": "beads",
+   "name": "जाम्बवन्त"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "court",
+   "tod": "day",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "satrajit",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "krishna",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "cave",
+   "tod": "night",
+   "music": "battle",
+   "fx": [
+    "dark",
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "left",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "stern",
+     "sit": false,
+     "back": false,
+     "enter": "left"
+    },
+    {
+     "id": "jambavan",
+     "at": "right",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "cave",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "jambavan",
+     "at": "left",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "surprised",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "krishna",
+     "at": "right",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "palace",
+   "tod": "day",
+   "music": "triumph",
+   "fx": [
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "center",
+     "size": "close",
+     "pose": "hold",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "द्वारकाधीश कृष्ण पर हत्या और चोरी का आरोप लगा, | और लांछन लगाने वाला था सत्राजित!",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "pose": {
+    "satrajit": "point",
+    "krishna": "rest"
+   },
+   "expr": {
+    "satrajit": "angry",
+    "krishna": "calm"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s1",
+   "who": "satrajit",
+   "text": "स्यमंतक मणि के लोभ में | कृष्ण ने मेरे भाई की हत्या की है!",
+   "pause": 300,
+   "punch": true,
+   "pose": {
+    "satrajit": "point"
+   },
+   "expr": {
+    "satrajit": "angry"
+   },
+   "focus": "satrajit"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "कलंक धोने के लिए कान्हा | बीहड़ जंगल की अंधेरी गुफा में उतरे।",
+   "pause": 200,
+   "focus": "krishna"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "वहां दिव्य स्यमंतक मणि | एक रीछ के बच्चे का खिलौना बनी टंगी थी!",
+   "pause": 250,
+   "cue": "sting",
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "jambavan",
+   "text": "मेरी गुफा से यह मणि | कोई जीवित नहीं ले जा सकता!",
+   "pause": 250,
+   "pose": {
+    "jambavan": "fight"
+   },
+   "expr": {
+    "jambavan": "angry"
+   },
+   "focus": "jambavan"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "फिर शुरू हुआ भीषण द्वंद्व! | बिना रुके, लगातार अट्ठाईस दिनों तक युद्ध चला।",
+   "pause": 300,
+   "cue": "riser",
+   "pose": {
+    "krishna": "fight",
+    "jambavan": "fight"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "अट्ठाईसवें दिन परास्त होते ही, | जाम्बवन्त अचानक चौंककर हाथ जोड़ बैठे!",
+   "pause": 250,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "jambavan": "knees"
+   },
+   "expr": {
+    "jambavan": "surprised"
+   },
+   "focus": "jambavan"
+  },
+  {
+   "scene": "s3",
+   "who": "jambavan",
+   "text": "यह असीम बल | केवल मेरे स्वामी प्रभु श्री राम का है!",
+   "pause": 300,
+   "pose": {
+    "jambavan": "namaste"
+   },
+   "expr": {},
+   "focus": "jambavan"
+  },
+  {
+   "scene": "s3",
+   "who": "krishna",
+   "text": "त्रेतायुग का तुम्हारा मल्ल-युद्ध का वरदान | आज द्वापर में पूरा हुआ, सखा!",
+   "pause": 300,
+   "cue": "swell",
+   "pose": {
+    "krishna": "bless"
+   },
+   "expr": {
+    "krishna": "smile"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "जाम्बवन्त ने अश्रु बहाते हुए मणि | और कन्या जाम्बवती प्रभु को समर्पित की।",
+   "pause": 250,
+   "focus": "wide"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "कृष्ण ने द्वारका में मणि लौटाकर | स्वयं को निष्कलंक सिद्ध किया।",
+   "pause": 200,
+   "focus": "krishna"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "भक्त का अधूरा वचन पूरा करने के लिए, | परमात्मा ने झूठा अपयश भी सहा।",
+   "pause": 400,
+   "punch": true,
+   "focus": "krishna"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जब भगवान श्रीकृष्ण पर लगा चोरी और हत्या का झूठा कलंक! 💎\n\nसत्राजित ने जब द्वारका की भरी सभा में श्रीकृष्ण पर स्यमंतक मणि चुराने और प्रसेन के वध का आरोप लगाया, तो कान्हा अकेले बीहड़ गुफा में उतरे। वहां वह अमूल्य मणि जाम्बवन्त के नन्हे बालक के पालने में खिलौना बनी लटक रही थी!\n\nपरमात्मा ने 28 दिनों तक अंधेरी गुफा में भीषण मल्ल-युद्ध केवल मणि पाने के लिए नहीं, बल्कि त्रेतायुग में अपने परम भक्त जाम्बवन्त को दिए युद्ध के वचन को निभाने के लिए लड़ा था।\n\nक्या आपको पता था कि जाम्बवती भगवान श्रीकृष्ण की पटरानी कैसे बनीं? कमेंट में 'जय श्री कृष्ण' ज़रूर लिखें! 🙏\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#krishna #syamantaka #jambavan #bhagavatam #dwarka #sanatandharma #hindumythology #storytime #kahani #reelsindia #krishnaleela #mahabharat",
+ "id": "shyamantak",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
