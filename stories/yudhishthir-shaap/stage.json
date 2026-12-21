@@ -1,0 +1,144 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "think",
+     "word": 7
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "offer",
+     "word": 9
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "kunti",
+     "act": "weep",
+     "word": 2
+    },
+    {
+     "id": "kunti",
+     "act": "walk",
+     "word": 6
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "kunti",
+     "act": "ask",
+     "word": 8
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "stop",
+     "word": 2
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "kunti",
+     "act": "heart",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 4
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "kneel",
+     "word": 6
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "bow",
+     "word": 9,
+     "target": "kunti"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "point",
+     "word": 0,
+     "target": "kunti"
+    }
+   ],
+   "hang": [
+    {
+     "item": "crown",
+     "word": 6
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "lift",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "kamandalu",
+     "word": 8
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "point",
+     "word": 12
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "weep",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 8
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

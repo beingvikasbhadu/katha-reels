@@ -1,0 +1,305 @@
+{
+ "title": "स्त्री जाति को श्राप",
+ "source": "महाभारत, स्त्री पर्व एवं शांति पर्व",
+ "keywords": [
+  "कर्ण",
+  "कुंती",
+  "युधिष्ठिर",
+  "चरण",
+  "तर्पण",
+  "श्राप",
+  "रहस्य",
+  "गंगा"
+ ],
+ "cast": {
+  "yudhishthira": {
+   "preset": "yudhishthira",
+   "name": "युधिष्ठिर"
+  },
+  "kunti": {
+   "preset": "kunti",
+   "name": "कुंती"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "river",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "yudhishthira",
+     "at": "left",
+     "size": "medium",
+     "pose": "hold",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "kunti",
+     "at": "right",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "river",
+   "tod": "night",
+   "music": "tense",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "kunti",
+     "at": "center",
+     "size": "close",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "river",
+   "tod": "night",
+   "music": "sad",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "yudhishthira",
+     "at": "left",
+     "size": "medium",
+     "pose": "heart",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "kunti",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "river",
+   "tod": "night",
+   "music": "anger",
+   "fx": [
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "yudhishthira",
+     "at": "center",
+     "size": "close",
+     "pose": "arms_up",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "युधिष्ठिर कर्ण के चरण देखकर | हमेशा क्यों चौंक जाते थे? | इस रहस्य ने स्त्री जाति को | भयानक श्राप दिलवाया!",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "pose": {},
+   "expr": {},
+   "focus": "wide",
+   "card": "कर्ण का छुपा रहस्य"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "कुरुक्षेत्र के बाद, | गंगा किनारे पांडव | अपने परिजनों का | तर्पण कर रहे थे।",
+   "pause": 200,
+   "pose": {
+    "yudhishthira": "hold"
+   },
+   "expr": {
+    "yudhishthira": "weary"
+   },
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "तभी कुंती रोते हुए | युधिष्ठिर के सामने आईं।",
+   "pause": 200,
+   "pose": {
+    "kunti": "weep"
+   },
+   "expr": {
+    "kunti": "sad"
+   },
+   "focus": "kunti"
+  },
+  {
+   "scene": "s2",
+   "who": "kunti",
+   "text": "युधिष्ठिर! | दानवीर कर्ण के लिए भी | जल तर्पण करो!",
+   "pause": 300,
+   "cue": "sting",
+   "punch": true,
+   "pose": {
+    "kunti": "ask"
+   },
+   "expr": {
+    "kunti": "sad"
+   },
+   "focus": "kunti"
+  },
+  {
+   "scene": "s3",
+   "who": "yudhishthira",
+   "text": "कर्ण? | वह पापी तो हमारा शत्रु था! | हम उसका तर्पण क्यों करें?",
+   "pause": 250,
+   "pose": {
+    "yudhishthira": "ask"
+   },
+   "expr": {
+    "yudhishthira": "surprised"
+   },
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s3",
+   "who": "kunti",
+   "text": "कर्ण तुम्हारा शत्रु नहीं, | सूर्यपुत्र और तुम्हारा | सबसे बड़ा भाई था!",
+   "pause": 350,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "kunti": "heart"
+   },
+   "expr": {
+    "kunti": "sad"
+   },
+   "focus": "kunti"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "यह सुनते ही | युधिष्ठिर का कलेजा फट गया।",
+   "pause": 200,
+   "pose": {
+    "yudhishthira": "knees"
+   },
+   "expr": {
+    "yudhishthira": "sad"
+   },
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s3",
+   "who": "yudhishthira",
+   "text": "हे माँ! | तभी मुझे कर्ण के चरण | हमेशा आपके चरणों जैसे लगते थे!",
+   "pause": 300,
+   "cue": "sting",
+   "pose": {
+    "yudhishthira": "heart"
+   },
+   "expr": {
+    "yudhishthira": "sad"
+   },
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s3",
+   "who": "yudhishthira",
+   "text": "आपने यह भेद छुपाया, | वरना कर्ण राजा बनता | और यह नरसंहार कभी न होता!",
+   "pause": 300,
+   "pose": {
+    "yudhishthira": "weep"
+   },
+   "expr": {
+    "yudhishthira": "sad"
+   },
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "भाई की हत्या के पश्चाताप में | युधिष्ठिर ने गंगाजल उठाया।",
+   "pause": 200,
+   "pose": {
+    "yudhishthira": "hold"
+   },
+   "expr": {
+    "yudhishthira": "angry"
+   },
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s4",
+   "who": "yudhishthira",
+   "text": "आज से कोई भी स्त्री | अपने मन में | कोई गुप्त बात छुपा नहीं पाएगी!",
+   "pause": 350,
+   "cue": "boom",
+   "punch": true,
+   "pose": {
+    "yudhishthira": "stop"
+   },
+   "expr": {
+    "yudhishthira": "angry"
+   },
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "एक छुपे सच ने | महाभारत का सबसे बड़ा विनाश रच दिया।",
+   "pause": 250,
+   "pose": {
+    "yudhishthira": "rest"
+   },
+   "expr": {
+    "yudhishthira": "weary"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "महाभारत का वह अनसुना सच जिसने स्त्री जाति को श्राप दिलवाया! 💔\n\nमहाभारत युद्ध के दौरान जब भी युधिष्ठिर कर्ण के पैर देखते थे, उन्हें वे अपनी माता कुंती के चरणों जैसे लगते थे। युद्ध समाप्ति पर जब कुंती ने कर्ण के ज्येष्ठ पांडव होने का रहस्य खोला, तो युधिष्ठिर शोक और आत्मग्लानि से टूट गए। यदि कुंती ने यह भेद न छुपाया होता, तो महाभारत का भीषण नरसंहार कभी न होता।\n\nक्या कुंती का यह रहस्य छुपाना विवशता थी या भूल? अपने विचार कमेंट्स में बताएं! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #karna #kunti #yudhishthira #hindumythology #sanatandharma #reelsindia #kahani #mysta #explorepage #viralreels #vedas #factsdaily",
+ "id": "yudhishthir-shaap",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
