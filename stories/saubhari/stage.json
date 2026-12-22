@@ -1,0 +1,133 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "saubhari",
+     "act": "meditate",
+     "word": 1
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "saubhari",
+     "act": "kneel",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 6
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "saubhari",
+     "act": "stand",
+     "word": 14
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "saubhari",
+     "act": "walk",
+     "word": 6
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "mandhata",
+     "act": "point",
+     "word": 2,
+     "target": "saubhari"
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "mandhata",
+     "act": "think",
+     "word": 2
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "saubhari",
+     "act": "grow",
+     "word": 8
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "princess",
+     "act": "heart",
+     "word": 5,
+     "target": "saubhari"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "saubhari",
+     "act": "lift",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "moon",
+     "word": 9
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "saubhari",
+     "act": "think",
+     "word": 4
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "saubhari",
+     "act": "stop",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "diya",
+     "word": 3
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "saubhari",
+     "act": "meditate",
+     "word": 7
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

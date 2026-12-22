@@ -1,0 +1,256 @@
+{
+ "title": "पचास पत्नियों के ऋषि",
+ "source": "श्रीमद्भागवत पुराण, नवम स्कंध",
+ "keywords": [
+  "सौभरि",
+  "मान्धाता",
+  "पचास",
+  "तपस्या",
+  "मछली",
+  "कामदेव",
+  "वासना"
+ ],
+ "cast": {
+  "saubhari": {
+   "preset": "sage",
+   "name": "ऋषि सौभरि"
+  },
+  "mandhata": {
+   "preset": "king",
+   "name": "राजा मान्धाता"
+  },
+  "princess": {
+   "preset": "princess",
+   "name": "राजकुमारी"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "river",
+   "tod": "dawn",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "saubhari",
+     "at": "center",
+     "size": "close",
+     "pose": "dhyana",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "court",
+   "tod": "day",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "saubhari",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "stern",
+     "sit": false,
+     "back": false,
+     "enter": "left"
+    },
+    {
+     "id": "mandhata",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "palace",
+   "tod": "sunset",
+   "music": "divine",
+   "fx": [
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "saubhari",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "princess",
+     "at": "right",
+     "size": "medium",
+     "pose": "heart",
+     "expr": "smile",
+     "sit": false,
+     "back": false,
+     "enter": "right"
+    }
+   ]
+  },
+  "s4": {
+   "bg": "forest",
+   "tod": "night",
+   "music": "sad",
+   "fx": [
+    "fireflies"
+   ],
+   "chars": [
+    {
+     "id": "saubhari",
+     "at": "center",
+     "size": "close",
+     "pose": "think",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "एक ऋषि ने एक साथ | पचास सगी राजकुमारियों से विवाह किया | और पचास दिव्य शरीर बनाए!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "महर्षि सौभरि यमुना के जल में | वर्षों से कठोर समाधि में लीन थे।",
+   "pause": 250
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "पर एक मछली को खेलते देख, | तपस्वी का मन गृहस्थ सुख की ओर भटक गया।",
+   "pause": 300,
+   "cue": "sting"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "वे सीधे चक्रवर्ती राजा मान्धाता के राजदरबार पहुँचे।",
+   "pause": 250
+  },
+  {
+   "scene": "s2",
+   "who": "mandhata",
+   "text": "मुनिवर, अंतःपुर जाइए, | जो पुत्री आपको चुन ले, वह आपकी!",
+   "pause": 350,
+   "cue": "riser",
+   "pose": {
+    "mandhata": "askL"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "राजा ने सोचा, इस वृद्ध तपस्वी को | कोई कन्या नहीं चुनेगी।",
+   "pause": 250
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "लेकिन सौभरि ने योगशक्ति से | कामदेव जैसा रूप धर लिया!",
+   "pause": 300,
+   "cue": "swell",
+   "punch": true,
+   "set": {
+    "saubhari": {
+     "head": "mukut",
+     "jewelry": "royal",
+     "top": "gold"
+    }
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "princess",
+   "text": "हम सब केवल इन्हीं से | विवाह करेंगे!",
+   "pause": 300,
+   "cue": "hit",
+   "pose": {
+    "princess": "heart"
+   },
+   "expr": {
+    "princess": "smile"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "ऋषि ने पचास रूप धारण कर | पचास महलों में भोग विलास किया।",
+   "pause": 300
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "वर्षों बाद, ऋषि की चेतना जागी।",
+   "pause": 250,
+   "card": "आत्मबोध",
+   "set": {
+    "saubhari": {
+     "head": "jata",
+     "jewelry": "beads",
+     "top": "none"
+    }
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "saubhari",
+   "text": "घी डालने से आग नहीं बुझती! | वासना कभी तृप्त नहीं हो सकती।",
+   "pause": 400,
+   "cue": "sting",
+   "punch": true,
+   "pose": {
+    "saubhari": "weep"
+   },
+   "expr": {
+    "saubhari": "sad"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "सब मोह त्यागकर, वे पुनः ईश्वर-भक्ति में लीन हो गए।",
+   "pause": 350,
+   "cue": "dhum"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जल में तपस्या करते ऋषि को एक मछली ने कैसे भटका दिया? 🐟👑\n\nश्रीमद्भागवत पुराण (नवम स्कंध) के अनुसार, महर्षि सौभरि ने यमुना जल में साधना करते हुए एक मछली को देखा और गृहस्थ सुख की लालसा जागी। उन्होंने राजा मान्धाता की 50 पुत्रियों से विवाह करने के लिए योगबल से 50 रूप धारण किए। लेकिन अंत में उन्हें समझ आया कि उपभोग से कामनाएँ कभी शांत नहीं होतीं, जैसे घी से अग्नि और भड़कती है।\n\nक्या मनुष्य कभी अपनी इच्छाओं को सांसारिक भोगों से शांत कर सकता है? अपने विचार कमेंट्स में बताइए!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#bhagavata #saubhari #mandhata #purana #sanatandharma #hindumythology #kahani #reelsindia #storytime #bhakti #ancientwisdom #vedas",
+ "id": "saubhari",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
