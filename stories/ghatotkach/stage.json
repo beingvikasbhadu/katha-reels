@@ -1,0 +1,139 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "weep",
+     "word": 7
+    },
+    {
+     "id": "krishna",
+     "act": "lift",
+     "word": 13
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "ask",
+     "word": 5,
+     "target": "krishna"
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "ghatotkacha",
+     "act": "fight",
+     "word": 3
+    }
+   ],
+   "hang": [
+    {
+     "item": "moon",
+     "word": 1
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "ghatotkacha",
+     "act": "strike",
+     "word": 4
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "lift",
+     "word": 12
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "shoot",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 2
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "ghatotkacha",
+     "act": "grow",
+     "word": 7
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "ghatotkacha",
+     "act": "fall",
+     "word": 3
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "heart",
+     "word": 5,
+     "target": "arjun"
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "point",
+     "word": 0,
+     "target": "arjun"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "pray",
+     "word": 7
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "think",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "shield",
+     "word": 8
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

@@ -1,0 +1,306 @@
+{
+ "title": "श्री कृष्ण क्यों नाचे?",
+ "source": "महाभारत, द्रोण पर्व",
+ "keywords": [
+  "घटोत्कच",
+  "कर्ण",
+  "इंद्र",
+  "एकाघ्नी शक्ति",
+  "अर्जुन",
+  "बलिदान",
+  "कुरुक्षेत्र"
+ ],
+ "cast": {
+  "krishna": {
+   "preset": "krishna",
+   "name": "श्री कृष्ण"
+  },
+  "karna": {
+   "preset": "karna",
+   "name": "कर्ण"
+  },
+  "arjun": {
+   "preset": "arjun",
+   "name": "अर्जुन"
+  },
+  "ghatotkacha": {
+   "body": "demon",
+   "skin": "dark",
+   "head": "horns",
+   "dhoti": "maroon",
+   "top": "none",
+   "beard": "black",
+   "mustache": true,
+   "jewelry": "royal",
+   "item_r": "mace",
+   "name": "घटोत्कच"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "battlefield",
+   "tod": "night",
+   "music": "tense",
+   "fx": [
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "right",
+     "size": "medium",
+     "pose": "arms_up",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "arjun",
+     "at": "left",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "battlefield",
+   "tod": "storm",
+   "music": "battle",
+   "fx": [
+    "lightning",
+    "fire"
+   ],
+   "chars": [
+    {
+     "id": "ghatotkacha",
+     "at": "center",
+     "size": "giant",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "battlefield",
+   "tod": "blood",
+   "music": "anger",
+   "fx": [
+    "embers",
+    "arrows"
+   ],
+   "chars": [
+    {
+     "id": "karna",
+     "at": "center",
+     "size": "close",
+     "pose": "archer",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "battlefield",
+   "tod": "night",
+   "music": "epic",
+   "fx": [
+    "dust",
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "ghatotkacha",
+     "at": "center",
+     "size": "giant",
+     "pose": "arms_up",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "battlefield",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "left",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "arjun",
+     "at": "right",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "घटोत्कच की मृत्यु पर | पूरा पांडव दल रोया, | पर श्री कृष्ण रथ पर नाच उठे!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true
+  },
+  {
+   "scene": "s1",
+   "who": "arjun",
+   "text": "माधव! भीष्म के बाद यह कैसा वज्रपात है, | और आप हंस रहे हैं?",
+   "pause": 250,
+   "pose": {
+    "arjun": "ask"
+   },
+   "expr": {
+    "arjun": "sad"
+   },
+   "focus": "arjun"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "चौदहवीं रात के युद्ध में | घटोत्कच की आसुरी शक्ति से | कौरव सेना थर्रा उठी थी।",
+   "pause": 250,
+   "cue": "rewind",
+   "card": "14वीं रात का युद्ध",
+   "focus": "ghatotkacha"
+  },
+  {
+   "scene": "s2",
+   "who": "ghatotkacha",
+   "text": "आज कौरवों का नामोनिशान | मिटाकर ही लौटूंगा!",
+   "pause": 300,
+   "punch": true,
+   "pose": {
+    "ghatotkacha": "arms_up"
+   },
+   "expr": {
+    "ghatotkacha": "angry"
+   },
+   "focus": "ghatotkacha"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "भयभीत दुर्योधन की पुकार पर कर्ण ने | इंद्र की दी 'एकाघ्नी शक्ति' निकाली।",
+   "pause": 250,
+   "focus": "karna"
+  },
+  {
+   "scene": "s3",
+   "who": "karna",
+   "text": "यह अमोघ अस्त्र अर्जुन के लिए था, | पर अब इसे झेल!",
+   "pause": 300,
+   "cue": "riser",
+   "punch": true,
+   "prop": "bow",
+   "pose": {
+    "karna": "archer"
+   },
+   "expr": {
+    "karna": "stern"
+   },
+   "focus": "karna"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "अस्त्र लगते ही घटोत्कच ने | शरीर को पर्वताकार बना लिया!",
+   "pause": 300,
+   "cue": "hit",
+   "focus": "ghatotkacha"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "और कौरवों पर गिरकर | पूरी एक अक्षौहिणी सेना कुचल डाली!",
+   "pause": 350,
+   "punch": true,
+   "focus": "ghatotkacha"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "तब कृष्ण ने अर्जुन को गले लगाकर कहा-",
+   "pause": 200,
+   "cue": "swell",
+   "focus": "krishna"
+  },
+  {
+   "scene": "s5",
+   "who": "krishna",
+   "text": "पार्थ! इस शक्ति से तुम्हें स्वयं यमराज भी नहीं बचा सकते थे।",
+   "pause": 300,
+   "pose": {
+    "krishna": "point"
+   },
+   "expr": {
+    "krishna": "serene"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s5",
+   "who": "krishna",
+   "text": "घटोत्कच ने अपनी जान देकर | तुम्हारा जीवन बचाया है!",
+   "pause": 350,
+   "punch": true,
+   "pose": {
+    "krishna": "bless"
+   },
+   "expr": {
+    "krishna": "calm"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "उस रात कर्ण जीता नहीं, | अपनी सबसे बड़ी ढाल खो बैठा।",
+   "pause": 300,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "घटोत्कच के बलिदान पर श्री कृष्ण क्यों हर्षित हुए थे? 🏹\n\nमहाभारत के द्रोण पर्व में कर्ण ने इंद्र से प्राप्त 'एकाघ्नी शक्ति' (वासवी शक्ति) घटोत्कच पर चला दी। यह अस्त्र केवल एक बार ही प्रयोग हो सकता था और कर्ण ने इसे अर्जुन के वध के लिए सहेज कर रखा था। घटोत्कच ने अपने प्राण देकर अर्जुन की रक्षा की और गिरते-गिरते एक अक्षौहिणी सेना को कुचल दिया।\n\nक्या आपको पता था कि कर्ण की यह शक्ति अगर अर्जुन पर चलती तो कोई नहीं बचा पाता? अपने विचार कमेंट्स में बताएं! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #krishna #arjuna #karna #ghatotkacha #sanatandharma #hindumythology #dronaparva #kahani #reelsindia #storytime #bhagavadgita #indianhistory #kurukshetra",
+ "id": "ghatotkach",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
