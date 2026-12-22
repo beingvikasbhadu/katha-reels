@@ -1,0 +1,137 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "vindhya",
+     "act": "bow",
+     "word": 11
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "vindhya",
+     "act": "stand",
+     "word": 3
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "vindhya",
+     "act": "hips",
+     "word": 8
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "vindhya",
+     "act": "grow",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 8
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "vindhya",
+     "act": "lift",
+     "word": 7
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "agastya",
+     "act": "meditate",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 3
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "agastya",
+     "act": "bless",
+     "word": 0
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "agastya",
+     "act": "walk",
+     "word": 2
+    },
+    {
+     "id": "vindhya",
+     "act": "kneel",
+     "word": 10,
+     "target": "agastya"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "vindhya",
+     "act": "pray",
+     "word": 0,
+     "target": "agastya"
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "agastya",
+     "act": "point",
+     "word": 2
+    }
+   ]
+  },
+  "10": {
+   "hang": [
+    {
+     "item": "moon",
+     "word": 10
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "vindhya",
+     "act": "shrink",
+     "word": 5
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 8
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

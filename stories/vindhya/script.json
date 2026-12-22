@@ -1,0 +1,272 @@
+{
+ "title": "विंध्याचल का अमर छल",
+ "source": "महाभारत, वन पर्व (अध्याय 104)",
+ "keywords": [
+  "विंध्याचल",
+  "महर्षि अगस्त्य",
+  "मेरु",
+  "सूर्य",
+  "दक्षिण",
+  "वचन",
+  "अहंकार"
+ ],
+ "cast": {
+  "vindhya": {
+   "body": "man",
+   "skin": "gold",
+   "head": "mukut",
+   "dhoti": "saffron",
+   "top": "none",
+   "beard": "black",
+   "mustache": true,
+   "jewelry": "royal",
+   "item_l": "none",
+   "item_r": "none",
+   "halo": "none",
+   "name": "विंध्याचल"
+  },
+  "agastya": {
+   "preset": "sage",
+   "name": "महर्षि अगस्त्य"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "mountain",
+   "tod": "storm",
+   "music": "tense",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "vindhya",
+     "at": "center",
+     "size": "giant",
+     "pose": "hips",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "mountain",
+   "tod": "sunset",
+   "music": "anger",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "vindhya",
+     "at": "center",
+     "size": "giant",
+     "pose": "stop",
+     "expr": "evil",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "ashram",
+   "tod": "day",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "agastya",
+     "at": "center",
+     "size": "close",
+     "pose": "think",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "mountain",
+   "tod": "dawn",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "agastya",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "vindhya",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "mountain",
+   "tod": "day",
+   "music": "sad",
+   "fx": [],
+   "chars": [
+    {
+     "id": "vindhya",
+     "at": "center",
+     "size": "full",
+     "pose": "knees",
+     "expr": "sad",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "एक पर्वत जो हज़ारों साल से | सिर्फ एक वचन के कारण झुका खड़ा है!",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "vindhya"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "यह कथा है विंध्याचल पर्वत | और महर्षि अगस्त्य की।",
+   "pause": 200,
+   "cue": "rewind",
+   "focus": "vindhya"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "मेरु पर्वत की महिमा देखकर | विंध्याचल को भारी ईर्ष्या हुई।",
+   "pause": 200,
+   "pose": {
+    "vindhya": "arms_up"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "उसने आकाश की ओर बढ़ना शुरू किया | और सूर्य का मार्ग ही रोक दिया!",
+   "pause": 250,
+   "cue": "hit",
+   "punch": true,
+   "focus": "vindhya"
+  },
+  {
+   "scene": "s2",
+   "who": "vindhya",
+   "text": "सूर्य देव! | अब आपको मेरु की नहीं, | मेरी परिक्रमा करनी होगी!",
+   "pause": 250,
+   "pose": {
+    "vindhya": "point"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "जब सृष्टि पर संकट आया, | तब देवता महर्षि अगस्त्य की शरण पहुँचे।",
+   "pause": 200,
+   "cue": "riser",
+   "focus": "agastya"
+  },
+  {
+   "scene": "s3",
+   "who": "agastya",
+   "text": "शांत हो जाओ देवगण, | विंध्य मेरा शिष्य है।",
+   "pause": 200,
+   "pose": {
+    "agastya": "bless"
+   },
+   "expr": {
+    "agastya": "calm"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "अगस्त्य मुनि सामने आए, | तो विंध्याचल नतमस्तक होकर चरणों में गिर पड़ा।",
+   "pause": 200,
+   "cue": "swell",
+   "pose": {
+    "vindhya": "knees"
+   },
+   "expr": {
+    "vindhya": "calm"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "vindhya",
+   "text": "गुरुदेव! | आदेश दें, | मैं आपकी क्या सेवा करूँ?",
+   "pause": 200,
+   "pose": {
+    "vindhya": "namaste"
+   },
+   "focus": "vindhya"
+  },
+  {
+   "scene": "s4",
+   "who": "agastya",
+   "text": "वत्स! मुझे दक्षिण जाना है, | जब तक मैं लौट न आऊँ, | तुम झुके ही रहना।",
+   "pause": 300,
+   "punch": true,
+   "pose": {
+    "agastya": "bless"
+   },
+   "focus": "agastya"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "अगस्त्य दक्षिण चले गए, | पर लोक-कल्याण के लिए वे कभी वापस नहीं लौटे!",
+   "pause": 250,
+   "cue": "sting",
+   "punch": true,
+   "focus": "vindhya"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "गुरुभक्ति ने पर्वत का अहंकार तोड़ा, | और वह आज तक सिर नहीं उठा सका।",
+   "pause": 250,
+   "focus": "vindhya"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "एक गुरु का वो वचन जिसने विंध्याचल को हमेशा के लिए झुका दिया! 🏔️☀️\n\nमहाभारत के वन पर्व में कथा आती है कि जब विंध्याचल पर्वत ने सूर्य का मार्ग रोक दिया, तब महर्षि अगस्त्य दक्षिण यात्रा पर निकले। उन्होंने विंध्याचल से कहा कि जब तक वे लौटकर न आएँ, वह झुका ही रहे। महर्षि कभी वापस नहीं लौटे, और विंध्याचल आज भी उसी प्रतीक्षा में नतमस्तक खड़ा है।\n\nक्या विंध्याचल का यह अंत अहंकार का दंड था या गुरु-भक्ति का प्रमाण? कमेंट्स में बताइए!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #agastya #vindhyachal #hindumythology #sanatandharma #kahani #reelsindia #storytime #puran #vedicwisdom #ancientindia #shorts",
+ "id": "vindhya",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
