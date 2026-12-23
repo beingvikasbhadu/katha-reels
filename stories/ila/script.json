@@ -1,0 +1,336 @@
+{
+ "title": "राजा जो बना स्त्री",
+ "source": "श्रीमद्भागवत पुराण, नवम स्कंध",
+ "keywords": [
+  "सुद्युम्न",
+  "इला",
+  "महादेव",
+  "चंद्रवंश",
+  "पुरूरवा",
+  "शाप"
+ ],
+ "cast": {
+  "sudyumna": {
+   "preset": "king",
+   "name": "राजा सुद्युम्न"
+  },
+  "ila": {
+   "preset": "princess",
+   "name": "राजकुमारी इला"
+  },
+  "shiva": {
+   "preset": "shiva",
+   "name": "भगवान शिव"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "forest",
+   "tod": "day",
+   "music": "mystery",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "sudyumna",
+     "at": "center",
+     "size": "close",
+     "pose": "hips",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "cave",
+   "tod": "divine",
+   "music": "tense",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "shiva",
+     "at": "center",
+     "size": "giant",
+     "pose": "stop",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "forest",
+   "tod": "sunset",
+   "music": "tense",
+   "fx": [
+    "fireflies"
+   ],
+   "chars": [
+    {
+     "id": "ila",
+     "at": "center",
+     "size": "close",
+     "pose": "heart",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "kailash",
+   "tod": "night",
+   "music": "divine",
+   "fx": [
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "ila",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "shiva",
+     "at": "right",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "court",
+   "tod": "dawn",
+   "music": "triumph",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "sudyumna",
+     "at": "center",
+     "size": "close",
+     "pose": "arms_up",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "क्या आप जानते हैं, | महाभारत का चंद्रवंश | एक शापित स्त्री से शुरू हुआ था?",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "pose": {
+    "sudyumna": "hips"
+   },
+   "expr": {
+    "sudyumna": "stern"
+   },
+   "focus": "sudyumna"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "सूर्यवंशी राजा सुद्युम्न | शिकार खेलते हुए | महादेव के गुप्त वन में पहुँचे।",
+   "pause": 250,
+   "pose": {
+    "sudyumna": "rest"
+   },
+   "expr": {
+    "sudyumna": "calm"
+   },
+   "focus": "sudyumna"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "उस वन पर | शिवजी का एक विचित्र विधान था।",
+   "pause": 200,
+   "pose": {
+    "shiva": "stop"
+   },
+   "expr": {
+    "shiva": "stern"
+   },
+   "focus": "shiva"
+  },
+  {
+   "scene": "s2",
+   "who": "shiva",
+   "text": "जो भी पुरुष यहाँ आएगा, | वह उसी पल नारी बन जाएगा!",
+   "pause": 350,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "shiva": "point"
+   },
+   "expr": {
+    "shiva": "angry"
+   },
+   "focus": "shiva"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "वन में कदम रखते ही, | राजा सुद्युम्न रूपवती 'इला' बन गए।",
+   "pause": 300,
+   "cue": "sting",
+   "punch": true,
+   "pose": {
+    "ila": "heart"
+   },
+   "expr": {
+    "ila": "surprised"
+   },
+   "focus": "ila"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "अपने बदले रूप को देख, | राजा व्याकुल होकर रो पड़े।",
+   "pause": 250,
+   "pose": {
+    "ila": "weep"
+   },
+   "expr": {
+    "ila": "sad"
+   },
+   "focus": "ila"
+  },
+  {
+   "scene": "s3",
+   "who": "ila",
+   "text": "हे महादेव, | मुझे इस भयानक शाप से मुक्त कीजिए!",
+   "pause": 300,
+   "pose": {
+    "ila": "namaste"
+   },
+   "expr": {
+    "ila": "sad"
+   },
+   "focus": "ila"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "गुरु वशिष्ठ की विनती पर | आशुतोष शिव ने एक समाधान दिया।",
+   "pause": 250,
+   "pose": {
+    "ila": "namaste",
+    "shiva": "rest"
+   },
+   "expr": {
+    "ila": "sad",
+    "shiva": "calm"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s4",
+   "who": "shiva",
+   "text": "तुम एक महीने पुरुष रहोगे, | और अगले महीने स्त्री!",
+   "pause": 350,
+   "cue": "swell",
+   "punch": true,
+   "pose": {
+    "shiva": "bless"
+   },
+   "expr": {
+    "shiva": "serene"
+   },
+   "focus": "shiva"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "पुरुष रूप में स्त्री जीवन भूल जाओगे, | और स्त्री रूप में पुरुष!",
+   "pause": 300,
+   "pose": {
+    "ila": "think"
+   },
+   "expr": {
+    "ila": "serene"
+   },
+   "focus": "ila"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "इसी इला और बुध के मिलन से | महाप्रतापी पुरूरवा का जन्म हुआ।",
+   "pause": 250,
+   "cue": "sting",
+   "pose": {
+    "sudyumna": "rest"
+   },
+   "expr": {
+    "sudyumna": "calm"
+   },
+   "focus": "sudyumna"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "जिनसे आगे चलकर | कौरवों और पांडवों का चंद्रवंश चला।",
+   "pause": 250,
+   "pose": {
+    "sudyumna": "arms_up"
+   },
+   "expr": {
+    "sudyumna": "smile"
+   },
+   "focus": "sudyumna"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "इस तरह एक अनोखे शाप ने | सनातन का महान वंश रच दिया!",
+   "pause": 350,
+   "punch": true,
+   "pose": {
+    "sudyumna": "arms_up"
+   },
+   "expr": {
+    "sudyumna": "smile"
+   },
+   "focus": "sudyumna"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "क्या आप जानते हैं कि महाभारत का चंद्रवंश एक शाप से शुरू हुआ था? 🔱✨\n\nश्रीमद्भागवत पुराण के नवम स्कंध के अनुसार, सूर्यवंशी राजा सुद्युम्न अनजाने में महादेव के गुप्त वन में चले गए। उस वन में प्रवेश करते ही वे रूपवती कन्या 'इला' बन गए। बाद में शिवजी के वरदान से वे एक महीने पुरुष और एक महीने स्त्री रहने लगे। इसी इला और बुध के पुत्र पुरूरवा से संपूर्ण चंद्रवंश आगे बढ़ा!\n\nक्या आप इस अनसुनी पौराणिक कथा के बारे में पहले से जानते थे? कमेंट्स में जरूर बताएं!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#kahani #hindumythology #bhagwatpuran #sanatandharma #shiva #reelsindia #mahabharat #chandravansh #pururava #storytime #bhagavatam #indianculture #viralreels",
+ "id": "ila",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

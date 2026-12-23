@@ -1,0 +1,166 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "sudyumna",
+     "act": "think",
+     "word": 2
+    }
+   ],
+   "hang": [
+    {
+     "item": "moon",
+     "word": 6
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "sudyumna",
+     "act": "shoot",
+     "word": 3
+    },
+    {
+     "id": "sudyumna",
+     "act": "walk",
+     "word": 11
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "meditate",
+     "word": 3
+    }
+   ],
+   "hang": [
+    {
+     "item": "trident",
+     "word": 3
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "point",
+     "word": 8
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "ila",
+     "act": "walk",
+     "word": 2
+    },
+    {
+     "id": "ila",
+     "act": "think",
+     "word": 9
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "ila",
+     "act": "weep",
+     "word": 8
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "ila",
+     "act": "pray",
+     "word": 1
+    },
+    {
+     "id": "ila",
+     "act": "kneel",
+     "word": 7
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "ila",
+     "act": "bow",
+     "word": 3
+    },
+    {
+     "id": "shiva",
+     "act": "bless",
+     "word": 9
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "point",
+     "word": 0
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 2
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "ila",
+     "act": "heart",
+     "word": 5
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "sudyumna",
+     "act": "lift",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "crown",
+     "word": 8
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "sudyumna",
+     "act": "hips",
+     "word": 7
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "sudyumna",
+     "act": "bow",
+     "word": 10
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
