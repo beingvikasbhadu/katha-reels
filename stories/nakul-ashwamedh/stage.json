@@ -1,0 +1,147 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "hips",
+     "word": 10
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "offer",
+     "word": 11
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "stop",
+     "word": 8
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "think",
+     "word": 10
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "brahmin",
+     "act": "kneel",
+     "word": 6
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 4
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "guest",
+     "act": "enter_right",
+     "word": 10
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "guest",
+     "act": "ask",
+     "word": 5
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "brahmin",
+     "act": "bow",
+     "word": 2
+    },
+    {
+     "id": "brahmin",
+     "act": "give",
+     "word": 7,
+     "target": "guest"
+    }
+   ],
+   "hang": [
+    {
+     "item": "lamp",
+     "word": 1
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "brahmin",
+     "act": "fall",
+     "word": 9
+    },
+    {
+     "id": "guest",
+     "act": "bless",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 8
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "think",
+     "word": 9
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "shrink",
+     "word": 8
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "bow",
+     "word": 4
+    },
+    {
+     "id": "yudhishthira",
+     "act": "heart",
+     "word": 6
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

@@ -1,0 +1,252 @@
+{
+ "title": "आधा सोने का नेवला",
+ "source": "महाभारत, आश्वमेधिक पर्व (नकुलोपाख्यान)",
+ "keywords": [
+  "अश्वमेध",
+  "युधिष्ठिर",
+  "नेवला",
+  "सत्तू",
+  "त्याग",
+  "अहंकार",
+  "कुरुक्षेत्र"
+ ],
+ "cast": {
+  "yudhishthira": {
+   "preset": "yudhishthira",
+   "name": "युधिष्ठिर"
+  },
+  "brahmin": {
+   "preset": "sage",
+   "name": "ब्राह्मण"
+  },
+  "guest": {
+   "preset": "brahma_sage",
+   "name": "अतिथि"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "court",
+   "tod": "day",
+   "music": "epic",
+   "fx": [
+    "coins"
+   ],
+   "chars": [
+    {
+     "id": "yudhishthira",
+     "at": "center",
+     "size": "close",
+     "pose": "hips",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "ashram",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "brahmin",
+     "at": "center",
+     "size": "close",
+     "pose": "hold",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "ashram",
+   "tod": "night",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "brahmin",
+     "at": "left",
+     "size": "medium",
+     "pose": "offer",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "guest",
+     "at": "right",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "weary",
+     "sit": false,
+     "back": false,
+     "enter": "right"
+    }
+   ]
+  },
+  "s4": {
+   "bg": "court",
+   "tod": "sunset",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "yudhishthira",
+     "at": "center",
+     "size": "close",
+     "pose": "think",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "करोड़ों के अश्वमेध यज्ञ में | एक नेवले ने | युधिष्ठिर का घमंड तोड़ दिया!",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "महायज्ञ के अंत में | युधिष्ठिर ने ब्राह्मणों को | सोने के पहाड़ दान किए।",
+   "pause": 200,
+   "pose": {
+    "yudhishthira": "arms_up"
+   }
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "तभी नीली आँखों वाला | आधा सोने का नेवला आया | और हँस पड़ा!",
+   "pause": 250,
+   "cue": "hit",
+   "expr": {
+    "yudhishthira": "surprised"
+   }
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "नेवला बोला, | यह यज्ञ उस ब्राह्मण के | एक सेर सत्तू बराबर भी नहीं!",
+   "pause": 300,
+   "cue": "sting",
+   "punch": true,
+   "expr": {
+    "yudhishthira": "stern"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "उस निर्धन परिवार ने | अकाल में भूखे रहकर | मुट्ठी भर जौ का सत्तू जुटाया था।",
+   "pause": 250,
+   "cue": "rewind",
+   "card": "कुरुक्षेत्र"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "जैसे ही वो खाने बैठे, | द्वार पर एक भूखा अतिथि | आ पहुँचा।",
+   "pause": 250,
+   "pose": {
+    "brahmin": "hold"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "guest",
+   "text": "मुझे बहुत भूख लगी है, | क्या कुछ भोजन मिलेगा?",
+   "pause": 200,
+   "focus": "guest"
+  },
+  {
+   "scene": "s3",
+   "who": "brahmin",
+   "text": "अतिथि देवो भव! | मेरा सारा सत्तू | आप ग्रहण करें।",
+   "pause": 250,
+   "pose": {
+    "brahmin": "namaste"
+   },
+   "focus": "brahmin"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "चारों ने अपना अंतिम निवाला देकर | भूखे ही | प्राण त्याग दिए!",
+   "pause": 300,
+   "cue": "swell",
+   "pose": {
+    "guest": "bless"
+   },
+   "expr": {
+    "guest": "smile"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "नेवला बोला, | उनके आँगन के सत्तू से | मेरा आधा शरीर सोना बना।",
+   "pause": 250,
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "पर तुम्हारे महायज्ञ में लोटकर भी | बाकी शरीर | वैसा ही रहा!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "expr": {
+    "yudhishthira": "fear"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "दान धन से नहीं, | त्याग की भावना से | महान होता है।",
+   "pause": 350,
+   "pose": {
+    "yudhishthira": "think"
+   },
+   "expr": {
+    "yudhishthira": "sad"
+   }
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "एक मुट्ठी सत्तू ने सम्राट युधिष्ठिर के अश्वमेध यज्ञ को कैसे छोटा साबित कर दिया? 🌾\n\nमहाभारत के आश्वमेधिक पर्व में नकुलोपाख्यान आता है। कुरुक्षेत्र के एक निर्धन परिवार ने अकाल में भूखे रहकर अपना अंतिम निवाला अतिथि को दान कर दिया। उस सत्तू के स्पर्श से नेवले का आधा अंग स्वर्णमय हो गया, लेकिन युधिष्ठिर के करोड़ों के सोने के यज्ञ में लोटने पर भी उसका बाकी शरीर सोना नहीं बना।\n\nसच्चा दान धन के अंबार से नहीं, बल्कि त्याग के भाव से नापा जाता है।\n\nक्या आपको महाभारत की यह कथा पहले से पता थी? कमेंट में जरूर बताएं!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #yudhishthira #ashwamedha #sanatandharma #hindumythology #reelsindia #kahani #dharmik #vedas #unheardstories #purana #storytime #krishna",
+ "id": "nakul-ashwamedh",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
