@@ -1,0 +1,173 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "pitra",
+     "act": "weep",
+     "word": 10
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "jaratkaru",
+     "act": "meditate",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "kamandalu",
+     "word": 7
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "jaratkaru",
+     "act": "point",
+     "word": 7,
+     "target": "pitra"
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "pitra",
+     "act": "weep",
+     "word": 6
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 10
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "pitra",
+     "act": "pray",
+     "word": 3,
+     "target": "jaratkaru"
+    },
+    {
+     "id": "pitra",
+     "act": "fall",
+     "word": 10
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "jaratkaru",
+     "act": "think",
+     "word": 5
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "jaratkaru",
+     "act": "stop",
+     "word": 0
+    },
+    {
+     "id": "jaratkaru",
+     "act": "hips",
+     "word": 8
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "kanya",
+     "act": "walk",
+     "word": 6
+    },
+    {
+     "id": "kanya",
+     "act": "bow",
+     "word": 8,
+     "target": "jaratkaru"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "jaratkaru",
+     "act": "bless",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 7
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "astika",
+     "act": "stop",
+     "word": 8,
+     "target": "king"
+    },
+    {
+     "id": "king",
+     "act": "bow",
+     "word": 9,
+     "target": "astika"
+    }
+   ],
+   "hang": [
+    {
+     "item": "crown",
+     "word": 2
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "astika",
+     "act": "pray",
+     "word": 5
+    },
+    {
+     "id": "astika",
+     "act": "lift",
+     "word": 11
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "astika",
+     "act": "bow",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 6
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
