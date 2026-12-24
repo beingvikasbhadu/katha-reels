@@ -1,0 +1,248 @@
+{
+ "title": "विदुर का अंतिम रहस्य",
+ "source": "महाभारत, आश्रमवासिक पर्व",
+ "keywords": [
+  "विदुर",
+  "युधिष्ठिर",
+  "धर्मराज",
+  "आश्रमवासिक",
+  "योगबल",
+  "आकाशवाणी",
+  "यमराज"
+ ],
+ "cast": {
+  "yudhishthira": {
+   "preset": "yudhishthira",
+   "name": "युधिष्ठिर"
+  },
+  "vidura": {
+   "body": "elder",
+   "skin": "wheat",
+   "head": "jata",
+   "dhoti": "saffron",
+   "top": "none",
+   "beard": "white",
+   "mustache": true,
+   "jewelry": "none",
+   "name": "विदुर"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "forest",
+   "tod": "night",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "yudhishthira",
+     "at": "center",
+     "size": "close",
+     "pose": "think",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "forest",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [],
+   "chars": [
+    {
+     "id": "vidura",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "yudhishthira",
+     "at": "right",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "sad",
+     "sit": false,
+     "back": false,
+     "enter": "right"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "forest",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "vidura",
+     "at": "left",
+     "size": "medium",
+     "pose": "dhyana",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "yudhishthira",
+     "at": "right",
+     "size": "medium",
+     "pose": "arms_up",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "ashram",
+   "tod": "day",
+   "music": "epic",
+   "fx": [],
+   "chars": [
+    {
+     "id": "yudhishthira",
+     "at": "center",
+     "size": "close",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "महात्मा विदुर का अंतिम संस्कार | कभी क्यों नहीं हुआ?",
+   "pause": 300,
+   "cue": "boom"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "क्योंकि वे मरे नहीं, | जीवित युधिष्ठिर के भीतर | विलीन हो गए थे!",
+   "pause": 350,
+   "cue": "boom",
+   "punch": true
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "महाभारत युद्ध के पंद्रह वर्ष बाद, | युधिष्ठिर वन में | विदुर को खोजने निकले।",
+   "pause": 250
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "गहन वन में विदुर मिले— | घोर तप से कृशकाय, | वृक्ष के सहारे निश्चल।",
+   "pause": 300,
+   "focus": "vidura"
+  },
+  {
+   "scene": "s2",
+   "who": "yudhishthira",
+   "text": "तात विदुर! | आँखें खोलिए... | मैं आपका युधिष्ठिर हूँ!",
+   "pause": 250,
+   "pose": {
+    "yudhishthira": "ask"
+   },
+   "expr": {
+    "yudhishthira": "sad"
+   },
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "पर विदुर कुछ नहीं बोले, | उन्होंने अपनी स्थिर दृष्टि | युधिष्ठिर के नेत्रों में टिका दी।",
+   "pause": 300,
+   "focus": "vidura"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "और योगबल से उनके प्राण, | युधिष्ठिर के भीतर समाने लगे!",
+   "pause": 350,
+   "cue": "swell",
+   "punch": true,
+   "fx": [
+    "divine_light"
+   ]
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "विदुर की देह शांत हो गई, | और युधिष्ठिर का आत्मबल | अलौकिक रूप से बढ़ गया।",
+   "pause": 300,
+   "pose": {
+    "yudhishthira": "arms_up"
+   },
+   "expr": {
+    "yudhishthira": "calm"
+   },
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "जब युधिष्ठिर दाह-संस्कार की तैयारी करने लगे, | तभी आकाशवाणी गूंजी—",
+   "pause": 300,
+   "cue": "sting"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "'राजन! विदुर का दाह मत करो, | वे यतिधर्म पाकर परम पद में लीन हुए हैं!'",
+   "pause": 350,
+   "pose": {
+    "yudhishthira": "namaste"
+   },
+   "expr": {
+    "yudhishthira": "calm"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "मांडव्य ऋषि के शाप से | यमराज ही विदुर बने थे, | और युधिष्ठिर भी यम के अंश थे।",
+   "pause": 300
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "धर्म का तेज, | लौटकर धर्मराज में ही समा गया।",
+   "pause": 400,
+   "punch": true
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "महात्मा विदुर की मृत्यु का सबसे रहस्यमयी सत्य! 👁️✨\n\nमहाभारत के आश्रमवासिक पर्व में वर्णित है कि विदुर जी का भौतिक दाह-संस्कार कभी नहीं हुआ। जब युधिष्ठिर वन में उनसे मिले, तो मौन साध चुके विदुर ने योगबल से अपने संपूर्ण प्राण और ज्ञान युधिष्ठिर के नेत्रों के मार्ग से उनके भीतर प्रविष्ट करा दिए।\n\nजब युधिष्ठिर उनकी देह को अग्नि देने लगे, तब आकाशवाणी ने उन्हें रोक दिया क्योंकि विदुर संन्यासी होकर सीधे धर्मराज में विलीन हो चुके थे।\n\nक्या आप महाभारत के इस अलौकिक प्रसंग के बारे में जानते थे? कमेंट्स में बताएं!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #vidur #yudhishthira #sanatandharma #hindumythology #dharma #vedicwisdom #kahani #reelsindia #storytime #ancientindia #mysticindia #indianhistory",
+ "id": "vidur-ant",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

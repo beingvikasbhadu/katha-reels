@@ -1,0 +1,159 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "ask",
+     "word": 6
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "heart",
+     "word": 7
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "walk",
+     "word": 11
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 4
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "walk",
+     "word": 3
+    },
+    {
+     "id": "vidura",
+     "act": "meditate",
+     "word": 6
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "kneel",
+     "word": 0
+    },
+    {
+     "id": "yudhishthira",
+     "act": "ask",
+     "word": 3,
+     "target": "vidura"
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "vidura",
+     "act": "point",
+     "word": 13,
+     "target": "yudhishthira"
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "pray",
+     "word": 5
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 1
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "vidura",
+     "act": "fall",
+     "word": 3
+    },
+    {
+     "id": "yudhishthira",
+     "act": "lift",
+     "word": 13
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "kneel",
+     "word": 2
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 8
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "stand",
+     "word": 0
+    },
+    {
+     "id": "yudhishthira",
+     "act": "stop",
+     "word": 4
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "bow",
+     "word": 11
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "heart",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 2
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
