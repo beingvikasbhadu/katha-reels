@@ -1,0 +1,174 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "shrink",
+     "word": 4
+    },
+    {
+     "id": "vritra",
+     "act": "pray",
+     "word": 12
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "chitraketu",
+     "act": "point",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 7
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "heart",
+     "word": 8
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "chitraketu",
+     "act": "ask",
+     "word": 8
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "parvati",
+     "act": "hips",
+     "word": 5
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "parvati",
+     "act": "point",
+     "word": 5,
+     "target": "chitraketu"
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "chitraketu",
+     "act": "kneel",
+     "word": 4
+    },
+    {
+     "id": "chitraketu",
+     "act": "pray",
+     "word": 7
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "chitraketu",
+     "act": "heart",
+     "word": 2
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "parvati",
+     "act": "bow",
+     "word": 4
+    },
+    {
+     "id": "shiva",
+     "act": "bless",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 1
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "vritra",
+     "act": "grow",
+     "word": 6
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "vritra",
+     "act": "point",
+     "word": 2,
+     "target": "indra"
+    },
+    {
+     "id": "vritra",
+     "act": "heart",
+     "word": 9
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "strike",
+     "word": 2,
+     "target": "vritra"
+    },
+    {
+     "id": "vritra",
+     "act": "fall",
+     "word": 3
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 7
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "chitraketu",
+     "act": "pray",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "diya",
+     "word": 6
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
