@@ -1,0 +1,150 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "sambara",
+     "act": "point",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 7
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "sambara",
+     "act": "think",
+     "word": 2
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "sambara",
+     "act": "hips",
+     "word": 7
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "sambara",
+     "act": "exit_right",
+     "word": 10
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "mayavati",
+     "act": "walk",
+     "word": 10
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "mayavati",
+     "act": "lift",
+     "word": 6
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "mayavati",
+     "act": "heart",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "lamp",
+     "word": 0
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "pradyumna",
+     "act": "bow",
+     "word": 6
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 4
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "mayavati",
+     "act": "point",
+     "word": 0,
+     "target": "pradyumna"
+    },
+    {
+     "id": "pradyumna",
+     "act": "rise",
+     "word": 1
+    }
+   ],
+   "hang": [
+    {
+     "item": "sword",
+     "word": 9
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "sambara",
+     "act": "ask",
+     "word": 8
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "pradyumna",
+     "act": "hips",
+     "word": 6,
+     "target": "sambara"
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "pradyumna",
+     "act": "strike",
+     "word": 8,
+     "target": "sambara"
+    },
+    {
+     "id": "sambara",
+     "act": "fall",
+     "word": 9
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

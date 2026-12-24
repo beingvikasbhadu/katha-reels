@@ -1,0 +1,252 @@
+{
+ "title": "रसोई में पला काल",
+ "source": "श्रीमद्भागवत महापुराण, दशम स्कंध",
+ "keywords": [
+  "प्रद्युम्न",
+  "शम्बरासुर",
+  "मायावती",
+  "कामदेव",
+  "रति",
+  "मछली"
+ ],
+ "cast": {
+  "sambara": {
+   "preset": "demon",
+   "name": "शम्बरासुर"
+  },
+  "pradyumna": {
+   "preset": "prince",
+   "name": "प्रद्युम्न"
+  },
+  "mayavati": {
+   "preset": "queen",
+   "name": "मायावती"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "ocean",
+   "tod": "storm",
+   "music": "tense",
+   "fx": [
+    "lightning",
+    "rain"
+   ],
+   "chars": [
+    {
+     "id": "sambara",
+     "at": "center",
+     "size": "close",
+     "pose": "fight",
+     "expr": "evil",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "palace",
+   "tod": "night",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "mayavati",
+     "at": "center",
+     "size": "close",
+     "pose": "hold2",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "court",
+   "tod": "day",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "mayavati",
+     "at": "left",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "pradyumna",
+     "at": "right",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "battlefield",
+   "tod": "blood",
+   "music": "battle",
+   "fx": [
+    "fire",
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "sambara",
+     "at": "left",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "pradyumna",
+     "at": "right",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "जिस असुर ने श्रीकृष्ण के शिशु को | समुद्र में फेंका, | उसी की रसोई में कटी मछली से | वो बालक ज़िंदा निकला!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "दैत्य शम्बरासुर जानता था | कि रुक्मिणी का बेटा प्रद्युम्न | उसका अंत करेगा।",
+   "pause": 250
+  },
+  {
+   "scene": "s1",
+   "who": "sambara",
+   "text": "इस नवजात को समुद्र में फेंक दो! | मेरा काल कभी जीवित नहीं बचेगा!",
+   "pause": 300,
+   "pose": {
+    "sambara": "arms_up"
+   },
+   "expr": {
+    "sambara": "laugh"
+   }
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "लहरों में गिरते ही | एक विशाल मछली ने शिशु को निगल लिया।",
+   "pause": 250,
+   "cue": "sting"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "मछुआरों ने वही मछली पकड़ी | और अनजाने में शम्बरासुर के रसोइये को सौंप दी!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true
+  },
+  {
+   "scene": "s2",
+   "who": "mayavati",
+   "text": "मछली के पेट से यह दिव्य बालक? | इसका तेज तो अलौकिक है!",
+   "pause": 300,
+   "pose": {
+    "mayavati": "heart"
+   },
+   "expr": {
+    "mayavati": "surprised"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "रसोई प्रमुख मायावती | साक्षात कामदेव की पत्नी रति थीं, | जो उनका इंतज़ार कर रही थीं।",
+   "pause": 250,
+   "cue": "swell"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "नारद मुनि ने रहस्य बताया— | यह प्रद्युम्न ही कामदेव का नया जन्म है।",
+   "pause": 250,
+   "card": "१६ वर्ष बाद"
+  },
+  {
+   "scene": "s3",
+   "who": "mayavati",
+   "text": "उठो प्रद्युम्न! | महामाया विद्या से | इस पापी शम्बरासुर का वध करो!",
+   "pause": 300,
+   "pose": {
+    "mayavati": "point"
+   },
+   "expr": {
+    "mayavati": "stern"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "sambara",
+   "text": "तू तो जल में मर चुका था! | यहाँ कैसे पहुँचा?",
+   "pause": 300,
+   "pose": {
+    "sambara": "stop"
+   },
+   "expr": {
+    "sambara": "fear"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "pradyumna",
+   "text": "तेरी ही रसोई में पला | तेरा काल हूँ मैं!",
+   "pause": 350,
+   "punch": true,
+   "cue": "hit",
+   "prop": "sword"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "प्रद्युम्न ने मायावी युद्ध में | असुर का शीश काटकर लीला रची।",
+   "pause": 300,
+   "cue": "boom"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जिस असुर ने बालक को समुद्र में फेंका, उसी की रसोई में कटी मछली से वो जीवित निकला! 🌊⚔️\n\nश्रीमद्भागवत महापुराण (दशम स्कंध, अध्याय ५५) के अनुसार, कामदेव ने भगवान श्रीकृष्ण और देवी रुक्मिणी के पुत्र 'प्रद्युम्न' के रूप में जन्म लिया। असुर शम्बरासुर ने शिशु को समुद्र में फिंकवा दिया, जहाँ एक विशाल मछली ने उन्हें निगल लिया। वही मछली असुर की रसोई में कटी, और रसोइये की प्रमुख मायावती (कामदेव की पत्नी देवी रति) ने बालक को पाल-पोसकर बड़ा किया और महामाया विद्या देकर असुर का वध कराया।\n\nक्या आप प्रद्युम्न और देवी रति की इस अद्भुत कथा को पहले से जानते थे? कमेंट में ज़रूर बताएं!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#krishna #pradyumna #shrimadbhagwatam #bhagwatpuran #dwarka #hindumythology #sanatandharma #kahani #reelsindia #storytime #mythologystories #lordkrishna #indianmythology",
+ "id": "pradyumn",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
