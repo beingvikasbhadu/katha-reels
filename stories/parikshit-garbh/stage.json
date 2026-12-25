@@ -1,0 +1,144 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "heart",
+     "word": 14
+    }
+   ],
+   "hang": [
+    {
+     "item": "chakra",
+     "word": 10
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "ashwatthama",
+     "act": "shoot",
+     "word": 14
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "ashwatthama",
+     "act": "hips",
+     "word": 0
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "uttara",
+     "act": "fall",
+     "word": 15
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "uttara",
+     "act": "pray",
+     "word": 12,
+     "target": "krishna"
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "uttara",
+     "act": "weep",
+     "word": 14
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "kneel",
+     "word": 13
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "heart",
+     "word": 10
+    },
+    {
+     "id": "krishna",
+     "act": "lift",
+     "word": 18
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "bless",
+     "word": 11
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 11
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "point",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "crown",
+     "word": 9
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "uttara",
+     "act": "bow",
+     "word": 2,
+     "target": "krishna"
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "meditate",
+     "word": 13
+    }
+   ],
+   "hang": [
+    {
+     "item": "diya",
+     "word": 13
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
