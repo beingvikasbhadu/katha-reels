@@ -1,0 +1,277 @@
+{
+ "title": "उर्वशी का जन्म",
+ "source": "श्रीमद्भागवत पुराण, एकादश स्कंध",
+ "keywords": [
+  "उर्वशी",
+  "नारायण",
+  "इंद्र",
+  "कामदेव",
+  "अप्सरा",
+  "तपस्या",
+  "संयम"
+ ],
+ "cast": {
+  "indra": {
+   "preset": "indra",
+   "name": "देवराज इंद्र"
+  },
+  "narayana": {
+   "body": "man",
+   "skin": "blue",
+   "head": "jata",
+   "dhoti": "saffron",
+   "top": "none",
+   "beard": "none",
+   "jewelry": "beads",
+   "halo": "gold",
+   "name": "भगवान नारायण"
+  },
+  "urvashi": {
+   "body": "woman",
+   "skin": "fair",
+   "head": "tiara",
+   "saree": "gold",
+   "blouse": "pink",
+   "jewelry": "royal",
+   "name": "उर्वशी"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "devlok",
+   "tod": "divine",
+   "music": "tense",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "indra",
+     "at": "center",
+     "size": "close",
+     "pose": "think",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "ashram",
+   "tod": "day",
+   "music": "calm",
+   "fx": [
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "narayana",
+     "at": "center",
+     "size": "close",
+     "pose": "dhyana",
+     "expr": "serene",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "mountain",
+   "tod": "sunset",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "narayana",
+     "at": "left",
+     "size": "medium",
+     "pose": "offer",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "urvashi",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "s4": {
+   "bg": "devlok",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "indra",
+     "at": "left",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "urvashi",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "स्वर्ग की सबसे सुंदर अप्सरा, | किसी स्त्री की कोख से नहीं | भगवान की जांघ से जन्मी थी!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "indra"
+  },
+  {
+   "scene": "s1",
+   "who": "indra",
+   "text": "नारायण की तपस्या से | मेरा सिंहासन छिन जाएगा! | कामदेव, उनका ध्यान भंग करो!",
+   "pause": 250,
+   "pose": {
+    "indra": "point"
+   },
+   "expr": {
+    "indra": "angry"
+   },
+   "focus": "indra"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "इंद्र ने कामदेव और अप्सराओं को | बदरिकाश्रम भेजा।",
+   "pause": 200,
+   "cue": "riser",
+   "focus": "narayana"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "कामदेव ने बाण चलाए, | अप्सराएं नाचीं, | पर नारायण अविचल रहे।",
+   "pause": 250,
+   "focus": "narayana"
+  },
+  {
+   "scene": "s2",
+   "who": "narayana",
+   "text": "आपका यह प्रयास व्यर्थ है। | तनिक मेरा वैभव भी देखिए।",
+   "pause": 250,
+   "pose": {
+    "narayana": "bless"
+   },
+   "expr": {
+    "narayana": "smile"
+   },
+   "focus": "narayana"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "भगवान नारायण ने मुस्कुराकर | केवल अपनी जांघ थपथपाई!",
+   "pause": 300,
+   "cue": "swell",
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "और उसी क्षण, उनकी जांघ से | एक दिव्य सुंदरी प्रकट हुई!",
+   "pause": 250,
+   "cue": "sting",
+   "focus": "urvashi"
+  },
+  {
+   "scene": "s3",
+   "who": "urvashi",
+   "text": "हे प्रभु! | मेरे लिए क्या आज्ञा है?",
+   "pause": 200,
+   "focus": "urvashi"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "उसके अप्रतिम रूप के आगे | अप्सराओं का घमंड | चूर-चूर हो गया!",
+   "pause": 250,
+   "focus": "wide"
+  },
+  {
+   "scene": "s3",
+   "who": "narayana",
+   "text": "'उरु' यानी जांघ से जन्मी यह 'उर्वशी', | देवराज को मेरा उपहार है।",
+   "pause": 300,
+   "punch": true,
+   "focus": "narayana"
+  },
+  {
+   "scene": "s4",
+   "who": "indra",
+   "text": "प्रभु! कामदेव भी पराजित हुआ, | मुझे क्षमा करें!",
+   "pause": 250,
+   "cue": "hit",
+   "pose": {
+    "indra": "namaste"
+   },
+   "expr": {
+    "indra": "sad"
+   },
+   "focus": "indra"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "जिस कामदेव ने संसार जीता, | वह नारायण के आगे नतमस्तक हुआ।",
+   "pause": 250,
+   "focus": "indra"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "वासना पर विजय क्रोध से नहीं, | आत्म-संयम से मिलती है।",
+   "pause": 300,
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "स्वर्ग की सबसे रूपवान अप्सरा उर्वशी का जन्म कैसे हुआ? 🌸✨\n\nश्रीमद्भागवत पुराण (एकादश स्कंध) के अनुसार, जब इंद्र ने बदरिकाश्रम में तपस्या कर रहे भगवान नारायण का ध्यान भटकाने के लिए कामदेव और अप्सराओं को भेजा, तो प्रभु ने क्रोध नहीं किया। उन्होंने केवल अपनी जंघा (उरु) को थपथपाया और प्रकट कीं साक्षात् उर्वशी, जिनके अलौकिक रूप के आगे पूरा देवलोक नतमस्तक हो गया।\n\nक्या आप 'उरु' और 'उर्वशी' के नाम का यह रहस्य जानते थे? कमेंट में 'जय श्री हरि' लिखें! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#bhagavatpuran #urvashi #narayan #indradev #sanatandharma #hindumythology #purana #vedicwisdom #kahani #reelsindia #storytime #badrikashram",
+ "id": "urvashi-janm",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

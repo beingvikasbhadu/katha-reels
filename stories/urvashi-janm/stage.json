@@ -1,0 +1,152 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "think",
+     "word": 2
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 0
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "point",
+     "word": 11
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "narayana",
+     "act": "meditate",
+     "word": 6
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "narayana",
+     "act": "stop",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 2
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "narayana",
+     "act": "lift",
+     "word": 7
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "narayana",
+     "act": "walk",
+     "word": 1
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "urvashi",
+     "act": "appear",
+     "word": 9
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "urvashi",
+     "act": "bow",
+     "word": 1,
+     "target": "narayana"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "urvashi",
+     "act": "hips",
+     "word": 7
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "narayana",
+     "act": "point",
+     "word": 6,
+     "target": "urvashi"
+    },
+    {
+     "id": "narayana",
+     "act": "offer",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 10
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "bow",
+     "word": 0
+    },
+    {
+     "id": "indra",
+     "act": "pray",
+     "word": 6
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "kneel",
+     "word": 9
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "urvashi",
+     "act": "lift",
+     "word": 2
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.6-flash"
+}
