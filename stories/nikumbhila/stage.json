@@ -1,0 +1,166 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "indrajit",
+     "act": "hips",
+     "word": 0
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "indrajit",
+     "act": "meditate",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "diya",
+     "word": 4
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "vibhishan",
+     "act": "walk",
+     "word": 1
+    },
+    {
+     "id": "vibhishan",
+     "act": "point",
+     "word": 9,
+     "target": "lakshman"
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "vibhishan",
+     "act": "pray",
+     "word": 1
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "lakshman",
+     "act": "think",
+     "word": 9
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "lakshman",
+     "act": "strike",
+     "word": 8,
+     "target": "indrajit"
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "indrajit",
+     "act": "rise",
+     "word": 0
+    },
+    {
+     "id": "indrajit",
+     "act": "point",
+     "word": 2
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "lakshman",
+     "act": "point",
+     "word": 7,
+     "target": "indrajit"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "indrajit",
+     "act": "weep",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 8
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "lakshman",
+     "act": "fight",
+     "word": 6,
+     "target": "indrajit"
+    }
+   ],
+   "hang": [
+    {
+     "item": "sword",
+     "word": 6
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "lakshman",
+     "act": "pray",
+     "word": 0
+    },
+    {
+     "id": "lakshman",
+     "act": "shoot",
+     "word": 7,
+     "target": "indrajit"
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 2
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "indrajit",
+     "act": "fall",
+     "word": 10
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "lakshman",
+     "act": "lift",
+     "word": 6
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
