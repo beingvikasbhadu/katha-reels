@@ -1,0 +1,178 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "shuka",
+     "act": "walk",
+     "word": 1
+    },
+    {
+     "id": "apsara",
+     "act": "hips",
+     "word": 5
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "shuka",
+     "act": "walk",
+     "word": 9
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "apsara",
+     "act": "lift",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 0
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "shuka",
+     "act": "exit_right",
+     "word": 5
+    },
+    {
+     "id": "apsara",
+     "act": "stop",
+     "word": 11
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "vyasa",
+     "act": "weep",
+     "word": 1
+    },
+    {
+     "id": "vyasa",
+     "act": "walk",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "kamandalu",
+     "word": 5
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "vyasa",
+     "act": "stop",
+     "word": 3
+    },
+    {
+     "id": "apsara",
+     "act": "shrink",
+     "word": 11
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "vyasa",
+     "act": "think",
+     "word": 1
+    },
+    {
+     "id": "vyasa",
+     "act": "ask",
+     "word": 7
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "vyasa",
+     "act": "point",
+     "word": 6,
+     "target": "apsara"
+    },
+    {
+     "id": "vyasa",
+     "act": "ask",
+     "word": 12
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "apsara",
+     "act": "pray",
+     "word": 0
+    },
+    {
+     "id": "apsara",
+     "act": "heart",
+     "word": 5
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "apsara",
+     "act": "think",
+     "word": 1
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "apsara",
+     "act": "point",
+     "word": 1,
+     "target": "vyasa"
+    },
+    {
+     "id": "vyasa",
+     "act": "bow",
+     "word": 13
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "shuka",
+     "act": "meditate",
+     "word": 5
+    },
+    {
+     "id": "shuka",
+     "act": "lift",
+     "word": 11
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 9
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

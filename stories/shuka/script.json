@@ -1,0 +1,255 @@
+{
+ "title": "शुकदेव का ब्रह्मज्ञान",
+ "source": "महाभारत, शांति पर्व",
+ "keywords": [
+  "शुकदेव",
+  "वेदव्यास",
+  "अप्सराएँ",
+  "ब्रह्मज्ञान",
+  "दृष्टि",
+  "संन्यास",
+  "भेदभाव"
+ ],
+ "cast": {
+  "vyasa": {
+   "preset": "sage",
+   "name": "महर्षि वेदव्यास"
+  },
+  "shuka": {
+   "body": "boy",
+   "skin": "wheat",
+   "head": "jata",
+   "dhoti": "orange",
+   "top": "none",
+   "beard": "none",
+   "mustache": false,
+   "jewelry": "beads",
+   "name": "शुकदेव"
+  },
+  "apsara": {
+   "preset": "princess",
+   "name": "अप्सरा"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "river",
+   "tod": "day",
+   "music": "mystery",
+   "chars": [
+    {
+     "id": "apsara",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "shuka",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ],
+   "fx": []
+  },
+  "s2": {
+   "bg": "river",
+   "tod": "sunset",
+   "music": "tense",
+   "chars": [
+    {
+     "id": "apsara",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "vyasa",
+     "at": "left",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "surprised",
+     "sit": false,
+     "back": false,
+     "enter": "left"
+    }
+   ],
+   "fx": []
+  },
+  "s3": {
+   "bg": "forest",
+   "tod": "sunset",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "vyasa",
+     "at": "left",
+     "size": "medium",
+     "pose": "think",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "apsara",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "cosmic",
+   "tod": "divine",
+   "music": "triumph",
+   "chars": [
+    {
+     "id": "shuka",
+     "at": "center",
+     "size": "close",
+     "pose": "dhyana",
+     "expr": "serene",
+     "sit": true,
+     "back": false
+    }
+   ],
+   "fx": []
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "नग्न युवा को देखकर अप्सराएँ शांत रहीं, | पर बूढ़े महर्षि को देखते ही छिप गईं!",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "वेदव्यास के पुत्र शुकदेव | संन्यास लेकर वन की ओर बढ़ रहे थे।",
+   "pause": 200,
+   "focus": "shuka"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "सरोवर में स्वर्ग की अप्सराएँ | निर्वस्त्र होकर जल-क्रीड़ा कर रही थीं।",
+   "pause": 200,
+   "focus": "apsara"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "शुकदेव उनके पास से नग्न गुजरे, | लेकिन किसी अप्सरा ने लज्जा नहीं की।",
+   "pause": 250,
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "तभी विलाप करते हुए | पिता वेदव्यास वहाँ दौड़े चले आए।",
+   "pause": 200,
+   "cue": "sting",
+   "focus": "vyasa"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "पूरे वस्त्र पहने महर्षि को देखते ही | अप्सराएँ तुरंत वस्त्रों में सिमट गईं!",
+   "pause": 250,
+   "punch": true,
+   "focus": "apsara"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "वेदव्यास चकित रह गए | और क्रोध में पूछ बैठे—",
+   "pause": 200,
+   "focus": "vyasa"
+  },
+  {
+   "scene": "s2",
+   "who": "vyasa",
+   "text": "मेरा युवा पुत्र नग्न निकला, | तब तुम नहीं झिझकीं! | मुझसे यह पर्दा क्यों?",
+   "pause": 250,
+   "cue": "hit",
+   "pose": {
+    "vyasa": "point"
+   },
+   "expr": {
+    "vyasa": "stern"
+   },
+   "focus": "vyasa"
+  },
+  {
+   "scene": "s3",
+   "who": "apsara",
+   "text": "ऋषिवर! | आपका पुत्र देहमोह से मुक्त है।",
+   "pause": 250,
+   "cue": "swell",
+   "focus": "apsara"
+  },
+  {
+   "scene": "s3",
+   "who": "apsara",
+   "text": "उनकी दृष्टि में | न कोई पुरुष है, न कोई स्त्री!",
+   "pause": 250,
+   "focus": "apsara"
+  },
+  {
+   "scene": "s3",
+   "who": "apsara",
+   "text": "पर आप महाज्ञानी होकर भी | अब तक स्त्री और पुरुष का भेद देखते हैं!",
+   "pause": 300,
+   "punch": true,
+   "focus": "apsara"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "व्यास का अहंकार टूट गया— | संन्यास केवल वेशभूषा नहीं, दृष्टि की शुद्धि है।",
+   "pause": 300,
+   "punch": true,
+   "focus": "shuka"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "ऋषि वेदव्यास को अप्सराओं ने दिया जीवन का सबसे बड़ा ज्ञान! 👁️✨\n\nमहाभारत के शांति पर्व की यह कथा बताती है कि जब युवा शुकदेव स्नान करती अप्सराओं के पास से गुजरे, तो अप्सराओं ने लज्जा नहीं की। पर जब उनके वृद्ध पिता वेदव्यास वस्त्र पहने आए, तो वे छिप गईं।\n\nअप्सराओं ने कहा: 'आपके पुत्र के लिए कोई स्त्री या पुरुष नहीं, केवल आत्मा है; पर आपमें अब भी देह-भेद जीवित है!'\n\nक्या सच्चा ज्ञान किताबों से आता है या दृष्टि की पवित्रता से? अपने विचार कमेंट्स में लिखें!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #vedvyas #shukadev #sanatandharma #hindumythology #reelsindia #storytime #bhagavatam #spirituality #gyan #vedas #itihas #brahmagyan",
+ "id": "shuka",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
