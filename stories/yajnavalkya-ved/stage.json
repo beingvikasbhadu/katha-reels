@@ -1,0 +1,151 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "vaishampayana",
+     "act": "think",
+     "word": 2
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "vaishampayana",
+     "act": "weep",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 7
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "yajnavalkya",
+     "act": "walk",
+     "word": 3
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "yajnavalkya",
+     "act": "hips",
+     "word": 8
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "vaishampayana",
+     "act": "rise",
+     "word": 5
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "vaishampayana",
+     "act": "point",
+     "word": 2,
+     "target": "yajnavalkya"
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "yajnavalkya",
+     "act": "kneel",
+     "word": 4
+    },
+    {
+     "id": "yajnavalkya",
+     "act": "give",
+     "word": 9,
+     "target": "vaishampayana"
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 6
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "vaishampayana",
+     "act": "bow",
+     "word": 9
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "vaishampayana",
+     "act": "think",
+     "word": 6
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "yajnavalkya",
+     "act": "meditate",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 3
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "surya",
+     "act": "bless",
+     "word": 6,
+     "target": "yajnavalkya"
+    },
+    {
+     "id": "yajnavalkya",
+     "act": "bow",
+     "word": 9,
+     "target": "surya"
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "yajnavalkya",
+     "act": "lift",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 6
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
