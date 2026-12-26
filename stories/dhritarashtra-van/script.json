@@ -1,0 +1,346 @@
+{
+ "title": "कुंती का अंतिम त्याग",
+ "source": "महाभारत, आश्रमवासिक पर्व",
+ "keywords": [
+  "कुंती",
+  "दावानल",
+  "धृतराष्ट्र",
+  "गांधारी",
+  "त्याग",
+  "मोक्ष",
+  "युधिष्ठिर"
+ ],
+ "cast": {
+  "kunti": {
+   "preset": "kunti",
+   "name": "माता कुंती"
+  },
+  "dhritarashtra": {
+   "body": "elder",
+   "skin": "fair",
+   "head": "hair",
+   "dhoti": "saffron",
+   "top": "saffron",
+   "beard": "white",
+   "mustache": true,
+   "jewelry": "beads",
+   "item_l": "staff",
+   "item_r": "none",
+   "name": "धृतराष्ट्र"
+  },
+  "gandhari": {
+   "preset": "gandhari",
+   "name": "गांधारी"
+  },
+  "yudhishthira": {
+   "preset": "yudhishthira",
+   "name": "युधिष्ठिर"
+  },
+  "narada": {
+   "preset": "narada",
+   "name": "देवर्षि नारद"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "forest",
+   "tod": "blood",
+   "music": "tense",
+   "fx": [
+    "fire",
+    "embers",
+    "smoke"
+   ],
+   "chars": [
+    {
+     "id": "kunti",
+     "at": "left",
+     "size": "medium",
+     "pose": "dhyana",
+     "expr": "serene",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "dhritarashtra",
+     "at": "center",
+     "size": "medium",
+     "pose": "dhyana",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "gandhari",
+     "at": "right",
+     "size": "medium",
+     "pose": "dhyana",
+     "expr": "serene",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "palace",
+   "tod": "day",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "yudhishthira",
+     "at": "left",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "kunti",
+     "at": "right",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "ashram",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [],
+   "chars": [
+    {
+     "id": "dhritarashtra",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "gandhari",
+     "at": "center",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "kunti",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "forest",
+   "tod": "blood",
+   "music": "epic",
+   "fx": [
+    "fire",
+    "embers",
+    "smoke"
+   ],
+   "chars": [
+    {
+     "id": "kunti",
+     "at": "left",
+     "size": "medium",
+     "pose": "dhyana",
+     "expr": "serene",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "dhritarashtra",
+     "at": "center",
+     "size": "medium",
+     "pose": "dhyana",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "gandhari",
+     "at": "right",
+     "size": "medium",
+     "pose": "dhyana",
+     "expr": "serene",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "court",
+   "tod": "day",
+   "music": "sad",
+   "fx": [],
+   "chars": [
+    {
+     "id": "narada",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "yudhishthira",
+     "at": "right",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "जिस माँ के बेटों ने दुनिया जीती, | उसने सोने का महल छोड़ | आग में जलना क्यों चुना?",
+   "pause": 350,
+   "cue": "boom",
+   "punch": true,
+   "focus": "kunti"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "महाभारत युद्ध के पंद्रह वर्ष बाद, | पांडवों का पूरी पृथ्वी पर अखंड राज था।",
+   "pause": 300,
+   "cue": "rewind",
+   "card": "15 वर्ष बाद"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "परंतु वृद्ध धृतराष्ट्र और गांधारी ने | वानप्रस्थ लेकर वन जाने का निर्णय लिया।",
+   "pause": 300
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "तभी राजमाता कुंती भी | सारा राजवैभव त्यागकर उनके पीछे चल पड़ीं!",
+   "pause": 350,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "kunti": "rest"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "yudhishthira",
+   "text": "युधिष्ठिर रो पड़े— | \"माँ, पूरे जीवन कष्ट सहा, | अब राजसुख छोड़कर वन क्यों?\"",
+   "pause": 350,
+   "pose": {
+    "yudhishthira": "ask"
+   },
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s2",
+   "who": "kunti",
+   "text": "कुंती बोलीं— | \"मैंने युद्ध तुम्हारे अधिकार के लिए कराया, | अपने भोग के लिए नहीं!\"",
+   "pause": 400,
+   "punch": true,
+   "pose": {
+    "kunti": "bless"
+   },
+   "focus": "kunti"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "गंगा किनारे तीनों ने | तीन वर्षों तक अत्यंत कठोर तपस्या की।",
+   "pause": 300,
+   "card": "कठोर तपस्या"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "अचानक हरिद्वार के वनों में | भयंकर दावानल धधक उठा!",
+   "pause": 350,
+   "cue": "riser",
+   "punch": true
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "संजय ने भागने की विनती की, | पर धृतराष्ट्र ने मना कर दिया।",
+   "pause": 300
+  },
+  {
+   "scene": "s4",
+   "who": "dhritarashtra",
+   "text": "धृतराष्ट्र बोले— | \"संजय, तुम निकल जाओ! | हमारा अंतिम समय आ गया है।\"",
+   "pause": 350,
+   "focus": "dhritarashtra"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "कुंती, गांधारी और धृतराष्ट्र | पूर्व दिशा की ओर समाधि में बैठ गए।",
+   "pause": 350,
+   "cue": "dhum"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "तीनों ने पवित्र दावानल में | योगबल से अपने प्राण त्याग दिए।",
+   "pause": 400,
+   "punch": true
+  },
+  {
+   "scene": "s5",
+   "who": "narada",
+   "text": "देवर्षि नारद ने हस्तिनापुर आकर | पांडवों को यह समाचार दिया।",
+   "pause": 350,
+   "focus": "narada"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "युधिष्ठिर बिलख पड़े, | पर कुंती ने जीत के बाद भी | संसार को वैराग्य का पाठ पढ़ा दिया।",
+   "pause": 400,
+   "punch": true,
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जिस माँ के बेटों ने पूरी दुनिया जीती, उसने सोने का महल छोड़कर जंगल की आग में समाधि क्यों ली? 💔🔥\n\nमहाभारत युद्ध के 15 साल बाद जब युधिष्ठिर चक्रवर्ती राजा थे, तब माता कुंती ने सारा राजसुख त्याग कर वृद्ध धृतराष्ट्र और गांधारी के साथ वन जाने का फैसला किया।\n\nजब युधिष्ठिर ने रोते हुए रोकने की कोशिश की, तो कुंती ने कहा: \"मैंने तुम्हें युद्ध की प्रेरणा इसलिए दी थी ताकि पांडवों का मान बचे, इसलिए नहीं कि मैं राजभोग का सुख भोगूँ!\"\n\nहरिद्वार के जंगलों में जब भीषण दावानल भड़का, तो तीनों ने भागने के बजाय शांत चित्त से पूर्व दिशा की ओर मुँह कर योग समाधि में प्राण त्याग दिए।\n\nक्या आप माता कुंती के इस अंतिम त्याग के बारे में जानते थे? अपने विचार कमेंट्स में लिखें।\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #kunti #yudhishthira #pandavas #dhritarashtra #hindumythology #sanatandharma #vedas #kahani #reelsindia #storytime #bhagavadgita #itihas",
+ "id": "dhritarashtra-van",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

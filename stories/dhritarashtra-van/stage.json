@@ -1,0 +1,197 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "kunti",
+     "act": "heart",
+     "word": 1
+    },
+    {
+     "id": "kunti",
+     "act": "pray",
+     "word": 14
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "hips",
+     "word": 12
+    }
+   ],
+   "hang": [
+    {
+     "item": "crown",
+     "word": 12
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "kunti",
+     "act": "think",
+     "word": 11
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "kunti",
+     "act": "walk",
+     "word": 9
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "weep",
+     "word": 1
+    },
+    {
+     "id": "yudhishthira",
+     "act": "ask",
+     "word": 12,
+     "target": "kunti"
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "kunti",
+     "act": "point",
+     "word": 4,
+     "target": "yudhishthira"
+    },
+    {
+     "id": "kunti",
+     "act": "stop",
+     "word": 13
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "dhritarashtra",
+     "act": "meditate",
+     "word": 9
+    },
+    {
+     "id": "kunti",
+     "act": "pray",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 4
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "gandhari",
+     "act": "stop",
+     "word": 6
+    },
+    {
+     "id": "dhritarashtra",
+     "act": "stand",
+     "word": 7
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "dhritarashtra",
+     "act": "stop",
+     "word": 9
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "dhritarashtra",
+     "act": "point",
+     "word": 4
+    },
+    {
+     "id": "dhritarashtra",
+     "act": "heart",
+     "word": 8
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "kunti",
+     "act": "meditate",
+     "word": 8
+    },
+    {
+     "id": "dhritarashtra",
+     "act": "kneel",
+     "word": 10
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "kunti",
+     "act": "fall",
+     "word": 9
+    },
+    {
+     "id": "dhritarashtra",
+     "act": "fall",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 9
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "narada",
+     "act": "give",
+     "word": 9,
+     "target": "yudhishthira"
+    }
+   ]
+  },
+  "13": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "weep",
+     "word": 1
+    },
+    {
+     "id": "yudhishthira",
+     "act": "bow",
+     "word": 14
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
