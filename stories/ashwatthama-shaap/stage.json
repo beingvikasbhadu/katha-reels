@@ -1,0 +1,168 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "ashwatthama",
+     "act": "walk",
+     "word": 0
+    },
+    {
+     "id": "ashwatthama",
+     "act": "think",
+     "word": 13
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 13
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "ashwatthama",
+     "act": "lift",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "sword",
+     "word": 4
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "ashwatthama",
+     "act": "strike",
+     "word": 8
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "ashwatthama",
+     "act": "shoot",
+     "word": 12
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 11
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "point",
+     "word": 5,
+     "target": "ashwatthama"
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "strike",
+     "word": 14,
+     "target": "ashwatthama"
+    },
+    {
+     "id": "ashwatthama",
+     "act": "fall",
+     "word": 15
+    }
+   ],
+   "hang": [
+    {
+     "item": "chakra",
+     "word": 5
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "point",
+     "word": 11,
+     "target": "ashwatthama"
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "ashwatthama",
+     "act": "weep",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "moon",
+     "word": 3
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "stop",
+     "word": 0
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "ashwatthama",
+     "act": "kneel",
+     "word": 0
+    },
+    {
+     "id": "ashwatthama",
+     "act": "pray",
+     "word": 4,
+     "target": "krishna"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "point",
+     "word": 9,
+     "target": "ashwatthama"
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "ashwatthama",
+     "act": "weep",
+     "word": 7
+    },
+    {
+     "id": "krishna",
+     "act": "vanish",
+     "word": 10
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.7-flash"
+}

@@ -1,0 +1,323 @@
+{
+ "title": "अश्वत्थामा का श्राप",
+ "source": "महाभारत, सौप्तिक पर्व",
+ "keywords": [
+  "अश्वत्थामा",
+  "श्रीकृष्ण",
+  "श्राप",
+  "ब्रह्मास्त्र",
+  "मणि",
+  "तीन हज़ार वर्ष"
+ ],
+ "cast": {
+  "ashwatthama": {
+   "body": "man",
+   "skin": "wheat",
+   "head": "jata",
+   "dhoti": "maroon",
+   "top": "none",
+   "beard": "black",
+   "mustache": true,
+   "jewelry": "beads",
+   "item_l": "sword",
+   "name": "अश्वत्थामा"
+  },
+  "krishna": {
+   "preset": "krishna",
+   "name": "श्रीकृष्ण"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "forest",
+   "tod": "night",
+   "music": "mystery",
+   "fx": [
+    "fireflies",
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "ashwatthama",
+     "at": "center",
+     "size": "close",
+     "pose": "rest",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "battlefield",
+   "tod": "storm",
+   "music": "anger",
+   "fx": [
+    "fire",
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "ashwatthama",
+     "at": "center",
+     "size": "close",
+     "pose": "fight",
+     "expr": "evil",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "river",
+   "tod": "dawn",
+   "music": "epic",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "ashwatthama",
+     "at": "left",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "fear",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "krishna",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "cave",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [
+    "smoke"
+   ],
+   "chars": [
+    {
+     "id": "ashwatthama",
+     "at": "left",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "krishna",
+     "at": "right",
+     "size": "medium",
+     "pose": "point",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "अश्वत्थामा सदा के लिए अमर नहीं है! | उसे केवल तीन हज़ार वर्ष का श्राप मिला था।",
+   "pause": 350,
+   "cue": "boom",
+   "punch": true,
+   "pose": {
+    "ashwatthama": "rest"
+   },
+   "expr": {
+    "ashwatthama": "weary"
+   },
+   "focus": "ashwatthama"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "महाभारत के अंत में, | प्रतिशोध की आग में वह अंधा हो चुका था।",
+   "pause": 250,
+   "cue": "rewind",
+   "card": "कुरुक्षेत्र का अंत",
+   "pose": {
+    "ashwatthama": "fight"
+   },
+   "expr": {
+    "ashwatthama": "angry"
+   },
+   "focus": "ashwatthama"
+  },
+  {
+   "scene": "s2",
+   "who": "ashwatthama",
+   "text": "मैं पांडवों के समूचे कुल को | आज ही मिटा दूँगा!",
+   "pause": 300,
+   "pose": {
+    "ashwatthama": "arms_up"
+   },
+   "expr": {
+    "ashwatthama": "evil"
+   },
+   "focus": "ashwatthama"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "सोते हुए शिबिर पर प्रहार करके, | उसने उत्तरा के गर्भ पर ब्रह्मास्त्र छोड़ दिया!",
+   "pause": 350,
+   "cue": "hit",
+   "fx": [
+    "fire"
+   ],
+   "pose": {
+    "ashwatthama": "fight"
+   },
+   "expr": {
+    "ashwatthama": "evil"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s3",
+   "who": "krishna",
+   "text": "अजन्मे शिशु पर ऐसा नीच वार, | अश्वत्थामा!",
+   "pause": 300,
+   "cue": "hit",
+   "pose": {
+    "krishna": "point"
+   },
+   "expr": {
+    "krishna": "angry"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "श्रीकृष्ण ने उस बालक की रक्षा की, | और अश्वत्थामा के माथे से दिव्य मणि नोच ली!",
+   "pause": 350,
+   "punch": true,
+   "prop": "chakra",
+   "pose": {
+    "ashwatthama": "knees",
+    "krishna": "stop"
+   },
+   "expr": {
+    "ashwatthama": "fear",
+    "krishna": "stern"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "s3",
+   "who": "krishna",
+   "text": "जिस जीवन पर तुझे घमंड था, | वही अब तेरी सबसे बड़ी सज़ा बनेगी!",
+   "pause": 300,
+   "pose": {
+    "krishna": "stop"
+   },
+   "expr": {
+    "krishna": "stern"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s3",
+   "who": "krishna",
+   "text": "तू तीन हज़ार वर्ष इस धरती पर भटकेगा, | घावों से पीब और रक्त बहता रहेगा!",
+   "pause": 350,
+   "cue": "riser",
+   "punch": true,
+   "pose": {
+    "krishna": "point"
+   },
+   "expr": {
+    "krishna": "stern"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s3",
+   "who": "krishna",
+   "text": "न कोई तुझसे बात करेगा, | न कोई तुझे अन्न या आश्रय देगा!",
+   "pause": 300,
+   "pose": {
+    "krishna": "point"
+   },
+   "expr": {
+    "krishna": "stern"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s4",
+   "who": "ashwatthama",
+   "text": "मुझे मृत्यु दे दो वासुदेव, | यह असहनीय पीड़ा मुझसे नहीं सही जाती!",
+   "pause": 300,
+   "pose": {
+    "ashwatthama": "weep"
+   },
+   "expr": {
+    "ashwatthama": "sad"
+   },
+   "focus": "ashwatthama"
+  },
+  {
+   "scene": "s4",
+   "who": "krishna",
+   "text": "मृत्यु तो मुक्ति है, | तुझे तो हर पल तड़पकर जीना होगा!",
+   "pause": 300,
+   "cue": "sting",
+   "pose": {
+    "krishna": "stop"
+   },
+   "expr": {
+    "krishna": "calm"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "अधर्म का मार्ग, | जीवन को भी असहनीय नरक बना देता है।",
+   "pause": 350,
+   "pose": {
+    "ashwatthama": "knees"
+   },
+   "expr": {
+    "ashwatthama": "sad"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "क्या अश्वत्थामा सचमुच हमेशा के लिए अमर है? 🏹\n\nलोककथाओं में माना जाता है कि अश्वत्थामा अनंत काल तक भटकता रहेगा, लेकिन महाभारत के सौप्तिक पर्व (16.14) में भगवान श्रीकृष्ण ने उसे केवल 3,000 वर्षों तक निर्जन वनों में भटकने का श्राप दिया था। माथे की मणि निकल जाने के बाद वह दुर्गंध, रक्त और एकाकीपन की असहनीय पीड़ा सहता रहा।\n\n'त्रीणि वर्षसहस्राणि चरिष्यसि महीमिमाम्।'\n(महाभारत, सौप्तिक पर्व)\n\nक्या आप यह प्रामाणिक तथ्य पहले से जानते थे? कमेंट्स में अपनी राय ज़रूर लिखें!\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #ashwatthama #krishna #hindumythology #sanatandharma #mystery #kahani #reelsindia #mythologystories #lordkrishna #history #viralreels",
+ "id": "ashwatthama-shaap",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
