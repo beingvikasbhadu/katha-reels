@@ -1,0 +1,265 @@
+{
+ "title": "बर्बरीक का शीश दान",
+ "source": "स्कंद पुराण, माहेश्वर खंड",
+ "keywords": [
+  "बर्बरीक",
+  "महाभारत",
+  "श्रीकृष्ण",
+  "शीश दान",
+  "खाटू श्याम",
+  "तीन बाण"
+ ],
+ "cast": {
+  "krishna": {
+   "preset": "krishna",
+   "name": "श्रीकृष्ण"
+  },
+  "barbarik": {
+   "preset": "prince",
+   "name": "बर्बरीक"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "battlefield",
+   "tod": "blood",
+   "music": "epic",
+   "fx": [
+    "arrows"
+   ],
+   "chars": [
+    {
+     "id": "barbarik",
+     "at": "center",
+     "size": "close",
+     "pose": "archer",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "forest",
+   "tod": "day",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "barbarik",
+     "at": "right",
+     "size": "medium",
+     "pose": "hold",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "plain",
+   "tod": "sunset",
+   "music": "tense",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "barbarik",
+     "at": "right",
+     "size": "medium",
+     "pose": "think",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "mountain",
+   "tod": "dawn",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "left",
+     "size": "giant",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "barbarik",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "महाभारत का सबसे भयानक योद्धा | घटोत्कच का पुत्र बर्बरीक था!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "barbarik"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "तीन बाणों से | वो पूरी महाभारत पल भर में समाप्त कर सकता था!",
+   "pause": 350,
+   "cue": "sting",
+   "punch": false,
+   "focus": "barbarik"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "उसने माता को वचन दिया था— | मैं हमेशा हारते पक्ष का साथ दूंगा।",
+   "pause": 350,
+   "focus": "barbarik"
+  },
+  {
+   "scene": "s2",
+   "who": "barbarik",
+   "text": "जो युद्ध में हारेगा, | मेरा बाण उसी की रक्षा करेगा!",
+   "pause": 350,
+   "pose": {
+    "barbarik": "archer"
+   },
+   "expr": {
+    "barbarik": "stern"
+   },
+   "focus": "barbarik",
+   "prop": "bow"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "श्रीकृष्ण समझ गए, | इसमें संपूर्ण सृष्टि का विनाश छिपा था!",
+   "pause": 300,
+   "focus": "krishna"
+  },
+  {
+   "scene": "s2",
+   "who": "krishna",
+   "text": "कौरव हारे तो तुम पांडवों को मारोगे, | और पांडव हारे तो कौरवों को!",
+   "pause": 350,
+   "pose": {
+    "krishna": "point"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "तुम बार-बार पाला बदलते | और अंत में सब मिट जाता!",
+   "pause": 400,
+   "cue": "riser",
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "संसार बचाने के लिए | कृष्ण ने दान में बर्बरीक का शीश माँग लिया!",
+   "pause": 400,
+   "cue": "hit",
+   "focus": "wide"
+  },
+  {
+   "scene": "s4",
+   "who": "barbarik",
+   "text": "शीश हाजिर है प्रभु, | पर मुझे पूरा युद्ध देखना है!",
+   "pause": 400,
+   "pose": {
+    "barbarik": "namaste"
+   },
+   "expr": {
+    "barbarik": "calm"
+   },
+   "focus": "barbarik"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "कृष्ण ने मस्तक पहाड़ी पर रखा, | जहाँ से बर्बरीक ने पूरा युद्ध देखा।",
+   "pause": 350,
+   "fx": [
+    "divine_light"
+   ],
+   "focus": "wide"
+  },
+  {
+   "scene": "s4",
+   "who": "barbarik",
+   "text": "उन्होंने बताया— केवल सुदर्शन चक्र चल रहा था, | किसी योद्धा ने अकेले युद्ध नहीं जीता!",
+   "pause": 400,
+   "pose": {
+    "barbarik": "namaste"
+   },
+   "expr": {
+    "barbarik": "serene"
+   },
+   "focus": "barbarik"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "कृष्ण ने वरदान दिया— | कलयुग में तुम 'खाटू श्याम' के रूप में पूजे जाओगे!",
+   "pause": 400,
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "महाभारत का सबसे बड़ा त्याग! 🏹✨\nक्या आप जानते हैं कि बर्बरीक के 'हारते का सहारा' बनने के वचन में पूरी सृष्टि का विनाश छिपा था? श्रीकृष्ण ने दान में शीश मांगकर संसार की रक्षा की। अंत में बर्बरीक ने खुलासा किया कि युद्ध केवल सुदर्शन चक्र ने जीता था!\n\nक्या आपको खाटू श्याम जी का यह प्रसंग पता था? कमेंट्स में 'जय श्री श्याम' लिखें! 🙏\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #krishna #barbarik #khatushyam #sanatandharma #hindumythology #kahani #reelsindia #skandapurana #storytime #puran #mythology",
+ "id": "barbarik-sheesh",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

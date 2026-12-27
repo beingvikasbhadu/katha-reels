@@ -1,0 +1,140 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "barbarik",
+     "act": "hips",
+     "word": 4
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "barbarik",
+     "act": "shoot",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 1
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "barbarik",
+     "act": "heart",
+     "word": 3
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "barbarik",
+     "act": "point",
+     "word": 5
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "think",
+     "word": 1
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "point",
+     "word": 3,
+     "target": "barbarik"
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "barbarik",
+     "act": "walk",
+     "word": 3
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "ask",
+     "word": 11,
+     "target": "barbarik"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "barbarik",
+     "act": "kneel",
+     "word": 1
+    },
+    {
+     "id": "barbarik",
+     "act": "pray",
+     "word": 3,
+     "target": "krishna"
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "lift",
+     "word": 5
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "barbarik",
+     "act": "point",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "chakra",
+     "word": 4
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "bless",
+     "word": 3,
+     "target": "barbarik"
+    }
+   ],
+   "hang": [
+    {
+     "item": "diya",
+     "word": 12
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
