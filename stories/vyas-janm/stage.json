@@ -1,0 +1,161 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "vyasa",
+     "act": "pray",
+     "word": 3
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "vyasa",
+     "act": "grow",
+     "word": 6
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "parashara",
+     "act": "think",
+     "word": 1
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "satyavati",
+     "act": "walk",
+     "word": 1
+    },
+    {
+     "id": "satyavati",
+     "act": "weep",
+     "word": 10
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "parashara",
+     "act": "point",
+     "word": 10,
+     "target": "satyavati"
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "parashara",
+     "act": "bless",
+     "word": 0,
+     "target": "satyavati"
+    },
+    {
+     "id": "satyavati",
+     "act": "pray",
+     "word": 7
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "satyavati",
+     "act": "ask",
+     "word": 0,
+     "target": "parashara"
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 7
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "parashara",
+     "act": "lift",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 9
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "parashara",
+     "act": "give",
+     "word": 10,
+     "target": "satyavati"
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 9
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "vyasa",
+     "act": "rise",
+     "word": 5
+    },
+    {
+     "id": "vyasa",
+     "act": "grow",
+     "word": 10
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "vyasa",
+     "act": "bow",
+     "word": 0,
+     "target": "satyavati"
+    },
+    {
+     "id": "vyasa",
+     "act": "heart",
+     "word": 4
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "vyasa",
+     "act": "meditate",
+     "word": 6
+    },
+    {
+     "id": "vyasa",
+     "act": "lift",
+     "word": 12
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

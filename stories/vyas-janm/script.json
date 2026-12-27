@@ -1,0 +1,313 @@
+{
+ "title": "द्वीप पर जन्मा ऋषि",
+ "source": "महाभारत, आदि पर्व",
+ "keywords": [
+  "वेदव्यास",
+  "सत्यवती",
+  "पराशर",
+  "यमुना",
+  "द्वैपायन",
+  "कुहरा",
+  "महाभारत"
+ ],
+ "cast": {
+  "parashara": {
+   "preset": "sage",
+   "name": "ऋषि पराशर"
+  },
+  "satyavati": {
+   "body": "woman",
+   "skin": "brown",
+   "head": "hair",
+   "saree": "teal",
+   "jewelry": "simple",
+   "name": "सत्यवती"
+  },
+  "vyasa": {
+   "body": "man",
+   "skin": "dark",
+   "head": "jata",
+   "dhoti": "orange",
+   "beard": "black",
+   "mustache": true,
+   "jewelry": "beads",
+   "name": "वेदव्यास"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "river",
+   "tod": "day",
+   "music": "mystery",
+   "fx": [
+    "smoke"
+   ],
+   "chars": [
+    {
+     "id": "vyasa",
+     "at": "center",
+     "size": "close",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "river",
+   "tod": "sunset",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "satyavati",
+     "at": "left",
+     "size": "medium",
+     "pose": "hold",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "parashara",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "river",
+   "tod": "storm",
+   "music": "tense",
+   "fx": [
+    "smoke"
+   ],
+   "chars": [
+    {
+     "id": "satyavati",
+     "at": "left",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "parashara",
+     "at": "right",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "river",
+   "tod": "dawn",
+   "music": "divine",
+   "fx": [
+    "petals",
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "satyavati",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "vyasa",
+     "at": "right",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "smile",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "s5": {
+   "bg": "forest",
+   "tod": "day",
+   "music": "epic",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "vyasa",
+     "at": "center",
+     "size": "close",
+     "pose": "dhyana",
+     "expr": "serene",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "महाभारत के रचयिता वेदव्यास | नौ महीने नहीं, | पलक झपकते ही पैदा हुए थे!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "vyasa"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "और जन्म लेते ही | तुरंत एक वयस्क तपस्वी बन गए!",
+   "pause": 250,
+   "cue": "hit",
+   "focus": "vyasa"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "यह रहस्य शुरू हुआ | यमुना की एक साधारण नाव पर।",
+   "pause": 200,
+   "cue": "rewind",
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "नाव चला रही थीं सत्यवती, | जिनके तन से मछली जैसी दुर्गंध आती थी।",
+   "pause": 250,
+   "pose": {
+    "satyavati": "hold2"
+   },
+   "focus": "satyavati"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "नाव पर सवार ऋषि पराशर ने | उनके गर्भ का अलौकिक भविष्य देखा।",
+   "pause": 250,
+   "pose": {
+    "parashara": "point"
+   },
+   "focus": "parashara"
+  },
+  {
+   "scene": "s3",
+   "who": "parashara",
+   "text": "कल्याणी, तुम्हारे गर्भ से | संसार का महान ज्ञानी जन्मेगा!",
+   "pause": 300,
+   "cue": "riser",
+   "punch": true,
+   "pose": {
+    "parashara": "bless"
+   },
+   "expr": {
+    "parashara": "serene"
+   },
+   "focus": "parashara"
+  },
+  {
+   "scene": "s3",
+   "who": "satyavati",
+   "text": "ऋषिवर, दोनों तटों पर लोग हैं, | भरी दोपहरी में यह कैसे संभव है?",
+   "pause": 250,
+   "pose": {
+    "satyavati": "stop"
+   },
+   "expr": {
+    "satyavati": "fear"
+   },
+   "focus": "satyavati"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "तब पराशर मुनि ने तपोबल से | नदी पर घना कुहरा फैला दिया!",
+   "pause": 300,
+   "cue": "hit",
+   "fx": [
+    "smoke"
+   ],
+   "focus": "wide"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "सत्यवती का मत्स्यगंध मिटाकर | उन्हें मीलों तक महकने वाली सुगंध दी।",
+   "pause": 250,
+   "cue": "swell",
+   "pose": {
+    "satyavati": "heart"
+   },
+   "expr": {
+    "satyavati": "smile"
+   },
+   "focus": "satyavati"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "यमुना के द्वीप पर बालक जन्मा, | और जन्मते ही महामुनि बन गया!",
+   "pause": 350,
+   "cue": "dhum",
+   "punch": true,
+   "card": "द्वीप पर जन्म",
+   "focus": "vyasa"
+  },
+  {
+   "scene": "s4",
+   "who": "vyasa",
+   "text": "माँ, जब भी मुझे स्मरण करोगी, | मैं तत्काल उपस्थित हो जाऊँगा।",
+   "pause": 300,
+   "pose": {
+    "vyasa": "bless"
+   },
+   "expr": {
+    "vyasa": "serene"
+   },
+   "focus": "vyasa"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "द्वीप पर जन्म लेने से वे द्वैपायन, | और वेदों के विभाजन से वेदव्यास कहलाए।",
+   "pause": 300,
+   "punch": true,
+   "focus": "vyasa"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "वेदव्यास जी के जन्म का वह रहस्य जो बहुत कम लोग जानते हैं! ✨\n\nयमुना के शांत जल में नाव खेने वाली सत्यवती और त्रिकालदर्शी ऋषि पराशर की भेंट ने सनातन इतिहास को बदल दिया। भरी दोपहरी में पराशर मुनि ने तपोबल से कुहरा रचकर मर्यादा की रक्षा की और सत्यवती को योजनगंधा बना दिया।\n\nयमुना के द्वीप पर जन्मे वही बालक तुरंत वयस्क होकर 'कृष्ण द्वैपायन वेदव्यास' कहलाए।\n\nक्या आप जानते थे कि वेदव्यास का जन्म गर्भ में नौ महीने रहे बिना हुआ था? अपने विचार कमेंट्स में लिखें! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #vedvyas #satyavati #hindumythology #sanatandharma #kahani #reelsindia #storytime #adi_parva #ancientindia #vedas #krishna",
+ "id": "vyas-janm",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
