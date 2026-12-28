@@ -1,0 +1,173 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "duryodhana",
+     "act": "hips",
+     "word": 9
+    },
+    {
+     "id": "vidura",
+     "act": "think",
+     "word": 14
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "vidura",
+     "act": "bow",
+     "word": 8
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "vidura",
+     "act": "lift",
+     "word": 14
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 14
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "duryodhana",
+     "act": "stop",
+     "word": 11
+    },
+    {
+     "id": "vidura",
+     "act": "point",
+     "word": 14,
+     "target": "duryodhana"
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "duryodhana",
+     "act": "point",
+     "word": 0,
+     "target": "vidura"
+    },
+    {
+     "id": "duryodhana",
+     "act": "hips",
+     "word": 4
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "vidura",
+     "act": "bow",
+     "word": 1
+    },
+    {
+     "id": "duryodhana",
+     "act": "point",
+     "word": 5,
+     "target": "vidura"
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "dhritarashtra",
+     "act": "think",
+     "word": 3
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "vidura",
+     "act": "heart",
+     "word": 1
+    },
+    {
+     "id": "vidura",
+     "act": "stop",
+     "word": 9
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "vidura",
+     "act": "lift",
+     "word": 1
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 1
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "vidura",
+     "act": "strike",
+     "word": 14
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "vidura",
+     "act": "stop",
+     "word": 9
+    },
+    {
+     "id": "vidura",
+     "act": "exit_left",
+     "word": 10
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "vidura",
+     "act": "meditate",
+     "word": 16
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 0
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "vidura",
+     "act": "think",
+     "word": 0
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.6-flash"
+}

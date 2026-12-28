@@ -1,0 +1,286 @@
+{
+ "title": "विदुर का धनुष",
+ "source": "महाभारत, उद्योग पर्व",
+ "keywords": [
+  "महाभारत",
+  "विदुर",
+  "धनुष",
+  "दुर्योधन",
+  "धृतराष्ट्र",
+  "कौरव",
+  "अहंकार"
+ ],
+ "cast": {
+  "duryodhana": {
+   "preset": "duryodhana",
+   "name": "दुर्योधन"
+  },
+  "dhritarashtra": {
+   "preset": "king",
+   "name": "धृतराष्ट्र"
+  },
+  "vidura": {
+   "body": "elder",
+   "skin": "wheat",
+   "head": "turban",
+   "dhoti": "white",
+   "top": "white",
+   "beard": "white",
+   "mustache": true,
+   "jewelry": "simple",
+   "name": "विदुर"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "court",
+   "tod": "day",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "vidura",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "duryodhana",
+     "at": "right",
+     "size": "medium",
+     "pose": "hips",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "court",
+   "tod": "storm",
+   "music": "anger",
+   "fx": [
+    "smoke"
+   ],
+   "chars": [
+    {
+     "id": "dhritarashtra",
+     "at": "left",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "sad",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "duryodhana",
+     "at": "center",
+     "size": "medium",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "vidura",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "gate",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "vidura",
+     "at": "center",
+     "size": "close",
+     "pose": "hold2",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "ashram",
+   "tod": "dawn",
+   "music": "calm",
+   "fx": [
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "vidura",
+     "at": "center",
+     "size": "close",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "क्या आप जानते हैं | महाभारत युद्ध से ठीक पहले | कौरवों का एक महारथी युद्ध छोड़कर चला गया?",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "वह कोई और नहीं, | धर्म के प्रतीक महात्मा विदुर थे!",
+   "pause": 200,
+   "focus": "vidura"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "विदुर न केवल महान नीतिज्ञ थे, | बल्कि भीष्म और द्रोण के समान ही | श्रेष्ठ धनुर्धर भी थे।",
+   "pause": 220,
+   "expr": {
+    "vidura": "stern"
+   }
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "जब शांति वार्ता विफल हुई, | तो विदुर ने दुर्योधन को अधर्म रोकने की अंतिम चेतावनी दी।",
+   "pause": 220,
+   "pose": {
+    "vidura": "ask"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "duryodhana",
+   "text": "तुम हमारे टुकड़ों पर पलते हो, | और गुणगान पांडवों का गाते हो!",
+   "pause": 250,
+   "cue": "hit",
+   "pose": {
+    "duryodhana": "point"
+   },
+   "expr": {
+    "duryodhana": "angry"
+   },
+   "focus": "duryodhana"
+  },
+  {
+   "scene": "s2",
+   "who": "duryodhana",
+   "text": "दासीपुत्र! | चुपचाप इस राजसभा से निकल जाओ!",
+   "pause": 250,
+   "punch": true,
+   "pose": {
+    "duryodhana": "stop"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "अंधे राजा धृतराष्ट्र मौन रहे, | और भरी सभा इस महापाप की साक्षी बनी।",
+   "pause": 220,
+   "expr": {
+    "dhritarashtra": "sad"
+   },
+   "focus": "dhritarashtra"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "अपमान से व्यथित विदुर ने | क्रोध में आकर शस्त्र नहीं उठाया।",
+   "pause": 200,
+   "focus": "vidura"
+  },
+  {
+   "scene": "s3",
+   "who": "vidura",
+   "text": "जिस धनुष का उपयोग धर्म की रक्षा में न हो सके, | वह व्यर्थ है!",
+   "pause": 250,
+   "cue": "riser",
+   "expr": {
+    "vidura": "angry"
+   },
+   "pose": {
+    "vidura": "hold2"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "राजद्वार पर खड़े होकर विदुर ने | अपने उस दिव्यास्त्र धनुष को दो टुकड़ों में तोड़ दिया!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "prop": "bow"
+  },
+  {
+   "scene": "s3",
+   "who": "vidura",
+   "text": "अब मैं कुरुक्षेत्र में | किसी भी पक्ष से युद्ध नहीं लडूंगा।",
+   "pause": 250,
+   "expr": {
+    "vidura": "weary"
+   },
+   "pose": {
+    "vidura": "stop"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "विदुर के धनुष तोड़ने से | कौरवों ने अपना एक अजय योद्धा खो दिया, | जिससे पांडवों की रक्षा हुई।",
+   "pause": 250,
+   "pose": {
+    "vidura": "namaste"
+   },
+   "focus": "vidura"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "अहंकार जब सिर पर चढ़ता है, | तो इंसान अपने ही रक्षकों को शत्रु बना लेता है।",
+   "pause": 300,
+   "punch": true
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जब विदुर ने तोड़ा अपना दिव्य धनुष! 🏹\n\nमहाभारत उद्योग पर्व की घटना है। दुर्योधन ने जब भरी सभा में महात्मा विदुर को 'दासीपुत्र' कहकर अपमानित किया, तो विदुर ने कुरुक्षेत्र युद्ध में भाग न लेने का निर्णय लिया। उन्होंने राजद्वार पर अपना धनुष तोड़ दिया और तीर्थयात्रा पर चले गए।\n\n\"अहंकार जब सिर पर चढ़ता है, तो इंसान अपने ही रक्षकों को शत्रु बना लेता है।\"\n\nक्या विदुर के युद्ध न लड़ने से महाभारत का परिणाम बदला? अपनी राय कमेंट्स में बताएं! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #vidura #duryodhana #krishna #hindumythology #sanatandharma #kahani #storytime #reelsindia #epicstories #kurukshetra #itihas #unheardstories",
+ "id": "vidura-dhanush",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
