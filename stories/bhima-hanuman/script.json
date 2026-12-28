@@ -1,0 +1,281 @@
+{
+ "title": "भीम और हनुमान की पूँछ",
+ "source": "महाभारत, वन पर्व",
+ "keywords": [
+  "भीम",
+  "हनुमान",
+  "सौगंधिक कमल",
+  "कदाली वन",
+  "अहंकार",
+  "पांडव"
+ ],
+ "cast": {
+  "bhima": {
+   "preset": "bhima",
+   "name": "भीम"
+  },
+  "hanuman": {
+   "preset": "hanuman",
+   "name": "हनुमान"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "forest",
+   "tod": "day",
+   "music": "epic",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "bhima",
+     "at": "center",
+     "size": "close",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "mountain",
+   "tod": "sunset",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "bhima",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "stern",
+     "sit": false,
+     "back": false,
+     "enter": "left"
+    },
+    {
+     "id": "hanuman",
+     "at": "right",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "mountain",
+   "tod": "night",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "bhima",
+     "at": "left",
+     "size": "medium",
+     "pose": "hold",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "hanuman",
+     "at": "right",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "smile",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "devlok",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "bhima",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "hanuman",
+     "at": "center",
+     "size": "giant",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "भीम हनुमान की पूँछ हिला भी न सके! | पर इसके पीछे एक अनोखा रहस्य था।",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "bhima",
+   "prop": "mace"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "द्रौपदी के लिए सौगंधिक कमल लेने | भीम गंधमादन पर्वत के कदाली वन पहुँचे।",
+   "pause": 250,
+   "focus": "bhima",
+   "card": "कदाली वन"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "वहाँ संकरे रास्ते पर | एक वृद्ध वानर अपनी पूँछ बिछाकर लेटा था।",
+   "pause": 250,
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "bhima",
+   "text": "ऐ वानर! रास्ते से हट जा, | मैं महाबली पांडव भीम हूँ!",
+   "pause": 300,
+   "punch": false,
+   "pose": {
+    "bhima": "point"
+   },
+   "expr": {
+    "bhima": "angry"
+   },
+   "focus": "bhima"
+  },
+  {
+   "scene": "s2",
+   "who": "hanuman",
+   "text": "मैं बहुत वृद्ध हूँ। | मेरी पूँछ हटाकर आगे बढ़ जाओ।",
+   "pause": 300,
+   "punch": false,
+   "pose": {
+    "hanuman": "ask"
+   },
+   "expr": {
+    "hanuman": "calm"
+   },
+   "focus": "hanuman"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "भीम ने घमंड में | एक हाथ से पूँछ उठानी चाही।",
+   "pause": 250,
+   "punch": false,
+   "focus": "bhima"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "पर पूँछ टस से मस न हुई!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "focus": "bhima"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "दोनों हाथों की पूरी ताकत लगाने पर भी | पूँछ तिल भर न हिली!",
+   "pause": 350,
+   "punch": false,
+   "pose": {
+    "bhima": "hold"
+   },
+   "expr": {
+    "bhima": "weary"
+   },
+   "focus": "bhima"
+  },
+  {
+   "scene": "s3",
+   "who": "bhima",
+   "text": "आप साधारण वानर नहीं हैं! | कृपया अपना परिचय दीजिए।",
+   "pause": 300,
+   "punch": false,
+   "pose": {
+    "bhima": "namaste"
+   },
+   "expr": {
+    "bhima": "surprised"
+   },
+   "focus": "bhima"
+  },
+  {
+   "scene": "s4",
+   "who": "hanuman",
+   "text": "मैं तुम्हारा भाई हनुमान हूँ! | आगे कुबेर के यक्षों का क्षेत्र था, | जहाँ बिना अनुमति जाना विनाशकारी था।",
+   "pause": 350,
+   "cue": "swell",
+   "punch": true,
+   "pose": {
+    "hanuman": "bless"
+   },
+   "expr": {
+    "hanuman": "serene"
+   },
+   "focus": "hanuman",
+   "fx": [
+    "divine_light",
+    "petals"
+   ]
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "हनुमान जी ने भीम का घमंड भी तोड़ा | और अपने छोटे भाई की जान भी बचा ली!",
+   "pause": 300,
+   "punch": false,
+   "focus": "wide"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "वास्तविक शक्ति बल में नहीं, | सदैव विनम्रता में होती है।",
+   "pause": 300,
+   "punch": false,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "क्या आप जानते थे कि हनुमान जी ने भीम का मार्ग केवल अहंकार तोड़ने के लिए नहीं रोका था? 🚩\n\nमहाभारत के वन पर्व में गंधमादन पर्वत पर जब भीम सौगंधिक कमल की तलाश में थे, तब आगे कुबेर के क्रोधवश यक्षों का भयानक क्षेत्र था। हनुमान जी ने वृद्ध रूप धरकर भीम की रक्षा भी की और उन्हें शक्ति के अहंकार से मुक्त भी किया।\n\nवास्तविक शक्ति बल में नहीं, सदैव विनम्रता में होती है।\n\nक्या आपको महाभारत का यह अनसुना तथ्य पहले से पता था? कमेंट्स में जय बजरंगबली ज़रूर लिखें! 🙏\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #hanuman #bhima #sanatandharma #hindumythology #kahani #reelsindia #viralreels #unheardstories #krishna #pawanputra #jaihanuman #storytime #vedas",
+ "id": "bhima-hanuman",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

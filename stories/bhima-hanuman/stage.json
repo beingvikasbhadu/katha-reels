@@ -1,0 +1,162 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "bhima",
+     "act": "think",
+     "word": 13
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "bhima",
+     "act": "walk",
+     "word": 6
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 4
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "hanuman",
+     "act": "sleep",
+     "word": 10
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "bhima",
+     "act": "point",
+     "word": 4,
+     "target": "hanuman"
+    },
+    {
+     "id": "bhima",
+     "act": "hips",
+     "word": 9
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "hanuman",
+     "act": "offer",
+     "word": 6,
+     "target": "bhima"
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "bhima",
+     "act": "lift",
+     "word": 8
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "bhima",
+     "act": "stop",
+     "word": 5
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "bhima",
+     "act": "lift",
+     "word": 5
+    },
+    {
+     "id": "bhima",
+     "act": "fall",
+     "word": 12
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "bhima",
+     "act": "bow",
+     "word": 5,
+     "target": "hanuman"
+    },
+    {
+     "id": "bhima",
+     "act": "ask",
+     "word": 8,
+     "target": "hanuman"
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "hanuman",
+     "act": "stand",
+     "word": 3
+    },
+    {
+     "id": "hanuman",
+     "act": "point",
+     "word": 16
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 16
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "hanuman",
+     "act": "bless",
+     "word": 0,
+     "target": "bhima"
+    },
+    {
+     "id": "bhima",
+     "act": "bow",
+     "word": 12,
+     "target": "hanuman"
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "bhima",
+     "act": "kneel",
+     "word": 6
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 1
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.6-flash"
+}
