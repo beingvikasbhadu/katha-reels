@@ -1,0 +1,275 @@
+{
+ "title": "गांधारी का भयानक श्राप",
+ "source": "महाभारत, स्त्री पर्व",
+ "keywords": [
+  "श्राप",
+  "गांधारी",
+  "श्रीकृष्ण",
+  "यदुवंश",
+  "कुरुक्षेत्र",
+  "तपोबल"
+ ],
+ "cast": {
+  "krishna": {
+   "preset": "krishna",
+   "name": "श्रीकृष्ण"
+  },
+  "gandhari": {
+   "preset": "gandhari",
+   "name": "माता गांधारी"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "battlefield",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [
+    "smoke",
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "gandhari",
+     "at": "left",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "krishna",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "battlefield",
+   "tod": "blood",
+   "music": "anger",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "gandhari",
+     "at": "left",
+     "size": "close",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "krishna",
+     "at": "right",
+     "size": "close",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "battlefield",
+   "tod": "night",
+   "music": "mystery",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "gandhari",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "krishna",
+     "at": "right",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "cosmic",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "center",
+     "size": "close",
+     "pose": "rest",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "गांधारी का भयानक श्राप | असल में श्रीकृष्ण की ही | रची हुई लीला थी!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "कुरुक्षेत्र में सौ पुत्रों के शव देखकर | गांधारी चीख उठीं।",
+   "pause": 250,
+   "pose": {
+    "gandhari": "arms_up"
+   },
+   "expr": {
+    "gandhari": "sad"
+   }
+  },
+  {
+   "scene": "s1",
+   "who": "gandhari",
+   "text": "हे कृष्ण! समर्थ होकर भी | तुमने यह कुलविनाश नहीं रोका!",
+   "pause": 350,
+   "cue": "sting",
+   "pose": {
+    "gandhari": "point"
+   },
+   "expr": {
+    "gandhari": "angry"
+   },
+   "focus": "gandhari"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "क्रोध में कांपती माता ने | अपने घोर तपोबल का जल उठाया।",
+   "pause": 200,
+   "cue": "dhum"
+  },
+  {
+   "scene": "s2",
+   "who": "gandhari",
+   "text": "छत्तीसवें वर्ष तुम्हारे यदुवंशी भी | इसी तरह आपस में कटकर मरेंगे!",
+   "pause": 350,
+   "punch": true,
+   "pose": {
+    "gandhari": "stop"
+   },
+   "expr": {
+    "gandhari": "angry"
+   },
+   "focus": "gandhari"
+  },
+  {
+   "scene": "s2",
+   "who": "gandhari",
+   "text": "और तुम खुद | एक लाचार की भांति | वन में मारे जाओगे!",
+   "pause": 300,
+   "cue": "hit",
+   "pose": {
+    "gandhari": "point"
+   },
+   "expr": {
+    "gandhari": "stern"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "यह सुनकर सब कांप उठे, | लेकिन केशव?",
+   "pause": 250,
+   "cue": "riser",
+   "focus": "krishna"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "उनके चेहरे पर | एक अलौकिक मुस्कान खिल उठी!",
+   "pause": 300,
+   "punch": true,
+   "pose": {
+    "krishna": "bless"
+   },
+   "expr": {
+    "krishna": "smile"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s3",
+   "who": "krishna",
+   "text": "प्रभु बोले, माते! आपने वह किया | जो कोई देवता नहीं कर सकता था।",
+   "pause": 350,
+   "pose": {
+    "krishna": "namaste"
+   },
+   "expr": {
+    "krishna": "serene"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "सच यह था कि यदुवंश को | देव, दानव या कोई अस्त्र | नहीं मार सकता था।",
+   "pause": 250,
+   "cue": "swell",
+   "focus": "krishna"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "उनका विनाश केवल | एक महासती के तपोबल से ही | संभव था!",
+   "pause": 300,
+   "punch": true
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "गांधारी जिसे अपना प्रतिशोध समझीं, | वह नारायण की अंतिम योजना थी!",
+   "pause": 350
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "गांधारी के श्राप पर क्यों मुस्कुराए थे भगवान श्रीकृष्ण? 😱⚡\n\nमहाभारत के स्त्री पर्व (अध्याय २५) के अनुसार, कुरुक्षेत्र में अपने सौ पुत्रों के शव देखकर शोकाकुल गांधारी ने श्रीकृष्ण को यदुवंश के सर्वनाश का श्राप दिया।\n\nलेकिन रहस्य यह था कि अजेय यदुवंशियों को देवता या दानव भी नहीं मार सकते थे। पृथ्वी का भार उतारने के लिए केवल एक महासती का तपोबल ही उनका अंत कर सकता था। श्रीकृष्ण ने मुस्कुराकर इस श्राप को स्वीकार कर अपनी अंतिम लीला पूर्ण की!\n\nक्या आप यह रहस्य पहले से जानते थे? कमेंट्स में 'जय श्री कृष्ण' ज़रूर लिखें! 🙏\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #krishna #gandhari #hindumythology #sanatandharma #mystery #katha #kahani #reelsindia #storytime #dwarka #yadav #lordkrishna",
+ "id": "gandhari-shaap",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

@@ -1,0 +1,157 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "gandhari",
+     "act": "point",
+     "word": 3,
+     "target": "krishna"
+    },
+    {
+     "id": "krishna",
+     "act": "think",
+     "word": 9
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "gandhari",
+     "act": "weep",
+     "word": 8
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "gandhari",
+     "act": "point",
+     "word": 5,
+     "target": "krishna"
+    },
+    {
+     "id": "krishna",
+     "act": "stop",
+     "word": 8
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "gandhari",
+     "act": "lift",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "kamandalu",
+     "word": 9
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "gandhari",
+     "act": "point",
+     "word": 2,
+     "target": "krishna"
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 0
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "gandhari",
+     "act": "point",
+     "word": 1,
+     "target": "krishna"
+    },
+    {
+     "id": "krishna",
+     "act": "bow",
+     "word": 9
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "gandhari",
+     "act": "shrink",
+     "word": 3
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "bless",
+     "word": 6
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "bow",
+     "word": 2,
+     "target": "gandhari"
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "hips",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "chakra",
+     "word": 10
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "think",
+     "word": 6
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "grow",
+     "word": 6
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 9
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
