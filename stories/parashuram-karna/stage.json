@@ -1,0 +1,151 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "think",
+     "word": 0
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "bow",
+     "word": 6,
+     "target": "parashurama"
+    },
+    {
+     "id": "parashurama",
+     "act": "bless",
+     "word": 11,
+     "target": "karna"
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 9
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "kneel",
+     "word": 3
+    },
+    {
+     "id": "parashurama",
+     "act": "sleep",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 1
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "shrink",
+     "word": 10
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "pray",
+     "word": 10
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "parashurama",
+     "act": "rise",
+     "word": 7
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "parashurama",
+     "act": "point",
+     "word": 8,
+     "target": "karna"
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "bow",
+     "word": 0
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "parashurama",
+     "act": "point",
+     "word": 8,
+     "target": "karna"
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "lift",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 8
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "think",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 11
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "karna",
+     "act": "fall",
+     "word": 7
+    }
+   ]
+  }
+ },
+ "model": "gemini-flash-latest"
+}

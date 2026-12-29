@@ -1,0 +1,288 @@
+{
+ "title": "परशुराम का भयानक श्राप",
+ "source": "महाभारत, शांति पर्व",
+ "keywords": [
+  "परशुराम",
+  "कर्ण",
+  "ब्रह्मास्त्र",
+  "श्राप",
+  "दंश",
+  "असुर",
+  "सत्य"
+ ],
+ "cast": {
+  "karna": {
+   "preset": "karna",
+   "name": "कर्ण"
+  },
+  "parashurama": {
+   "body": "elder",
+   "skin": "wheat",
+   "head": "jata",
+   "dhoti": "saffron",
+   "top": "none",
+   "beard": "white",
+   "mustache": true,
+   "jewelry": "beads",
+   "item_r": "axe",
+   "name": "परशुराम"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "mountain",
+   "tod": "dawn",
+   "music": "mystery",
+   "fx": [
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "parashurama",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "karna",
+     "at": "right",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "fear",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "ashram",
+   "tod": "day",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "parashurama",
+     "at": "left",
+     "size": "medium",
+     "pose": "dhyana",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "karna",
+     "at": "center",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "ashram",
+   "tod": "sunset",
+   "music": "anger",
+   "fx": [
+    "fire"
+   ],
+   "chars": [
+    {
+     "id": "parashurama",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "karna",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "devlok",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "karna",
+     "at": "center",
+     "size": "close",
+     "pose": "think",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "battlefield",
+   "tod": "storm",
+   "music": "sad",
+   "fx": [
+    "dust",
+    "arrows"
+   ],
+   "chars": [
+    {
+     "id": "karna",
+     "at": "center",
+     "size": "close",
+     "pose": "knees",
+     "expr": "weary",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "कर्ण को डसने वाला कीड़ा | कोई साधारण कीट नहीं, | एक शापित असुर था!",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "karna"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "महेंद्र पर्वत पर कर्ण ने | ब्राह्मण बनकर | परशुराम से ब्रह्मास्त्र विद्या पाई।",
+   "pause": 200,
+   "card": "महेंद्र पर्वत"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "एक दोपहर, | परशुराम कर्ण की जांघ पर | सिर रखकर सो रहे थे।",
+   "pause": 200
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "तभी दंश नाम के कीट ने | कर्ण के मांस को चीर दिया।",
+   "pause": 200,
+   "expr": {
+    "karna": "stern"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "गुरु की नींद न टूटे, | इसलिए कर्ण ने भयानक पीड़ा | चुपचाप सही।",
+   "pause": 200
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "पर गर्म रक्त के स्पर्श से | परशुराम जाग उठे!",
+   "pause": 250,
+   "cue": "hit",
+   "punch": true
+  },
+  {
+   "scene": "s3",
+   "who": "parashurama",
+   "text": "इतनी पीड़ा केवल क्षत्रिय सह सकता है! | सच कहो, कौन हो?",
+   "pause": 250,
+   "pose": {
+    "parashurama": "point"
+   },
+   "expr": {
+    "parashurama": "angry"
+   },
+   "focus": "parashurama"
+  },
+  {
+   "scene": "s3",
+   "who": "karna",
+   "text": "क्षमा प्रभु! | मैं सूतपुत्र हूँ, ज्ञान पाने के लिए झूठ बोला।",
+   "pause": 200,
+   "pose": {
+    "karna": "namaste"
+   },
+   "expr": {
+    "karna": "sad"
+   },
+   "focus": "karna"
+  },
+  {
+   "scene": "s3",
+   "who": "parashurama",
+   "text": "छल से पाया ज्ञान व्यर्थ होगा! | अंतिम समय तू ब्रह्मास्त्र भूल जाएगा!",
+   "pause": 300,
+   "cue": "sting",
+   "punch": true,
+   "pose": {
+    "parashurama": "stop"
+   },
+   "expr": {
+    "parashurama": "angry"
+   },
+   "fx": [
+    "fire",
+    "red"
+   ]
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "वह कीट तो शापमुक्त होकर | दिव्य रूप में स्वर्ग चला गया,",
+   "pause": 250,
+   "cue": "swell",
+   "focus": "karna"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "पर छल की नींव पर खड़ा ज्ञान | कुरुक्षेत्र में कर्ण का काल बना।",
+   "pause": 250,
+   "focus": "karna"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "असत्य से अर्जित विद्या | संकट में साथ छोड़ देती है।",
+   "pause": 300,
+   "punch": true
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "क्या कर्ण को मिला श्राप न्यायसंगत था? 🏹\n\nमहाभारत के शांति पर्व के अनुसार, कर्ण की जांघ काटने वाला जीव कोई साधारण कीट नहीं बल्कि 'दंश' नाम का एक शापित दानव था, जो कर्ण के असीम धैर्य से मुक्त होकर दिव्य रूप में आकाश चला गया।\n\nपरशुराम ने क्रोध में कर्ण को श्राप दिया कि जिस ब्रह्मास्त्र को उसने झूठ बोलकर प्राप्त किया है, अंतकाल में मृत्यु के सम्मुख वह उसके काम नहीं आएगा।\n\nक्या ज्ञान पाने के लिए बोला गया झूठ क्षम्य होना चाहिए? अपने विचार कमेंट्स में लिखें!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #karna #parashurama #brahmastra #hindumythology #sanatandharma #shantiparva #kahani #reelsindia #storytime #kurukshetra #indianmythology #vedas",
+ "id": "parashuram-karna",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
