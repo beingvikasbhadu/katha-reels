@@ -1,0 +1,273 @@
+{
+ "title": "परीक्षित की अंतिम मुक्ति",
+ "source": "श्रीमद्भागवत महापुराण, प्रथम एवं द्वादश स्कंध",
+ "keywords": [
+  "परीक्षित",
+  "तक्षक",
+  "शृंगी",
+  "शुकदेव",
+  "भागवत",
+  "मोक्ष"
+ ],
+ "cast": {
+  "parikshit": {
+   "preset": "king",
+   "name": "राजा परीक्षित"
+  },
+  "shringi": {
+   "preset": "brahmin_boy",
+   "name": "ऋषि शृंगी"
+  },
+  "shuka": {
+   "preset": "sage",
+   "name": "शुकदेव जी"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "palace",
+   "tod": "night",
+   "music": "tense",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "parikshit",
+     "at": "center",
+     "size": "close",
+     "pose": "think",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "ashram",
+   "tod": "storm",
+   "music": "anger",
+   "fx": [
+    "lightning"
+   ],
+   "chars": [
+    {
+     "id": "shringi",
+     "at": "center",
+     "size": "close",
+     "pose": "stop",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "river",
+   "tod": "sunset",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "parikshit",
+     "at": "center",
+     "size": "close",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "river",
+   "tod": "dawn",
+   "music": "divine",
+   "fx": [
+    "fireflies"
+   ],
+   "chars": [
+    {
+     "id": "parikshit",
+     "at": "left",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "shuka",
+     "at": "right",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "mountain",
+   "tod": "sunset",
+   "music": "epic",
+   "fx": [
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "parikshit",
+     "at": "center",
+     "size": "close",
+     "pose": "dhyana",
+     "expr": "serene",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "क्या आप जानते हैं, | तक्षक के डसने से पहले ही | परीक्षित मोक्ष पा चुके थे?",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "parikshit"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "सात दिन में मौत तय थी, | फिर भी उन्होंने बचने का | कोई जतन नहीं किया!",
+   "pause": 200,
+   "punch": false,
+   "focus": "parikshit"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "ऋषि शमीक पर मृत सर्प देख, | शृंगी मुनि ने कौशिकी जल लेकर | शाप दिया था—",
+   "pause": 220,
+   "cue": "riser",
+   "punch": false,
+   "focus": "shringi",
+   "pose": {
+    "shringi": "arms_up"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "shringi",
+   "text": "सातवें दिन | तक्षक नाग का विष | इस राजा का काल बनेगा!",
+   "pause": 280,
+   "cue": "hit",
+   "punch": true,
+   "focus": "shringi",
+   "pose": {
+    "shringi": "point"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "शाप सुनकर राजा भागे नहीं, | बल्कि राजपाट छोड़ | गंगा तट पर आ गए।",
+   "pause": 200,
+   "punch": false,
+   "focus": "parikshit"
+  },
+  {
+   "scene": "s3",
+   "who": "parikshit",
+   "text": "यह शाप नहीं, | संसार के मोह से मुक्ति का | परम अवसर है।",
+   "pause": 250,
+   "punch": false,
+   "focus": "parikshit",
+   "pose": {
+    "parikshit": "heart"
+   },
+   "expr": {
+    "parikshit": "serene"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "तभी वहाँ महर्षि व्यास के पुत्र | अवधूत शुकदेव जी पधारे।",
+   "pause": 200,
+   "cue": "swell",
+   "punch": false,
+   "focus": "shuka"
+  },
+  {
+   "scene": "s4",
+   "who": "parikshit",
+   "text": "हे गुरुदेव! | मरणासन्न प्राणी के लिए | सबसे बड़ा धर्म क्या है?",
+   "pause": 250,
+   "punch": false,
+   "focus": "parikshit",
+   "pose": {
+    "parikshit": "ask"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "shuka",
+   "text": "शुकदेव बोले—'मैं मरूँगा' यह भ्रम छोड़ो, | तुम तो अविनाशी आत्मा हो!",
+   "pause": 300,
+   "punch": true,
+   "focus": "shuka",
+   "pose": {
+    "shuka": "bless"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "सात दिन-रात परीक्षित ने | भागवत कथा का | दिव्य अमृत पिया।",
+   "pause": 220,
+   "punch": false,
+   "focus": "wide"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "सातवें दिन तक्षक के आने से पहले ही, | राजा समाधिस्थ होकर ब्रह्मलीन हो गए!",
+   "pause": 260,
+   "cue": "dhum",
+   "punch": true,
+   "focus": "parikshit"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "तक्षक के विष ने सिर्फ मिट्टी जलाई, | परीक्षित तो पहले ही मुक्त थे!",
+   "pause": 300,
+   "cue": "sting",
+   "punch": false,
+   "focus": "parikshit"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "क्या आप जानते हैं कि तक्षक नाग के डसने से पहले ही परीक्षित मुक्त हो चुके थे? 🐍✨\n\nजब ऋषि शृंगी ने राजा परीक्षित को सातवें दिन तक्षक के दंश से मृत्यु का शाप दिया, तो राजा ने बचने के लिए कोई दुर्ग नहीं बनवाया। वे गंगा तट पर आमरण अनशन पर बैठ गए और महर्षि शुकदेव जी से श्रीमद्भागवत कथा का श्रवण किया। कथा के अंत में वे समाधिस्थ होकर ब्रह्मलीन हो गए। तक्षक का विष केवल उनके नश्वर देह को जला सका!\n\n'त्वं तु राजन् मरिष्येति पशुबुद्धिमिमां जहि।'\n— श्रीमद्भागवत महापुराण (१२.५.५)\n\nक्या आपको मृत्यु से मुक्ति का यह रहस्य पहले पता था? कमेंट्स में 'हरि ॐ' लिखें।\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#bhagavatam #parikshit #shukadeva #sanatandharma #krishna #hindumythology #reelsindia #storytime #kahani #vedicwisdom #ancientindia #spiritual",
+ "id": "parikshit-takshak",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

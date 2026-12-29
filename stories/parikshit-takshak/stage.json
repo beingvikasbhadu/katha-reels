@@ -1,0 +1,139 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "parikshit",
+     "act": "think",
+     "word": 11
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "parikshit",
+     "act": "stop",
+     "word": 13
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "shringi",
+     "act": "point",
+     "word": 12
+    }
+   ],
+   "hang": [
+    {
+     "item": "kamandalu",
+     "word": 10
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "shringi",
+     "act": "lift",
+     "word": 9
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "parikshit",
+     "act": "walk",
+     "word": 11
+    }
+   ],
+   "hang": [
+    {
+     "item": "crown",
+     "word": 6
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "parikshit",
+     "act": "heart",
+     "word": 7
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "shuka",
+     "act": "walk",
+     "word": 8
+    },
+    {
+     "id": "parikshit",
+     "act": "bow",
+     "word": 9,
+     "target": "shuka"
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "parikshit",
+     "act": "ask",
+     "word": 9,
+     "target": "shuka"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "shuka",
+     "act": "bless",
+     "word": 10,
+     "target": "parikshit"
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "parikshit",
+     "act": "meditate",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 0
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "parikshit",
+     "act": "meditate",
+     "word": 9
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "parikshit",
+     "act": "fall",
+     "word": 6
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
