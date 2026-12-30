@@ -1,0 +1,171 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "urvashi",
+     "act": "walk",
+     "word": 4
+    },
+    {
+     "id": "arjun",
+     "act": "think",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "lamp",
+     "word": 8
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "think",
+     "word": 10
+    },
+    {
+     "id": "arjun",
+     "act": "heart",
+     "word": 13
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "urvashi",
+     "act": "walk",
+     "word": 12
+    }
+   ],
+   "hang": [
+    {
+     "item": "moon",
+     "word": 6
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "urvashi",
+     "act": "heart",
+     "word": 4
+    },
+    {
+     "id": "urvashi",
+     "act": "offer",
+     "word": 8
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "pray",
+     "word": 4
+    },
+    {
+     "id": "arjun",
+     "act": "kneel",
+     "word": 8,
+     "target": "urvashi"
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "bow",
+     "word": 11,
+     "target": "urvashi"
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "urvashi",
+     "act": "hips",
+     "word": 1
+    },
+    {
+     "id": "urvashi",
+     "act": "strike",
+     "word": 6
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "stop",
+     "word": 2
+    },
+    {
+     "id": "urvashi",
+     "act": "point",
+     "word": 12,
+     "target": "arjun"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "weep",
+     "word": 1
+    },
+    {
+     "id": "indra",
+     "act": "bless",
+     "word": 7,
+     "target": "arjun"
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "bless",
+     "word": 3,
+     "target": "arjun"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "bow",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 5
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "lift",
+     "word": 9
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
