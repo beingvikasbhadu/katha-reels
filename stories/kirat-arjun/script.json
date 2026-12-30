@@ -1,0 +1,309 @@
+{
+ "title": "किरात और अर्जुन",
+ "source": "महाभारत, वन पर्व",
+ "keywords": [
+  "अक्षय तूणीर",
+  "इंद्रकील पर्वत",
+  "मूक दानव",
+  "किरात",
+  "शिवलिंग",
+  "पाशुपतास्त्र",
+  "महादेव"
+ ],
+ "cast": {
+  "arjun": {
+   "preset": "arjun",
+   "name": "अर्जुन"
+  },
+  "kirat": {
+   "body": "man",
+   "skin": "brown",
+   "head": "hair",
+   "dhoti": "tiger",
+   "top": "none",
+   "beard": "black",
+   "mustache": true,
+   "jewelry": "none",
+   "item_l": "bow",
+   "item_r": "none",
+   "name": "किरात"
+  },
+  "shiva": {
+   "preset": "shiva",
+   "name": "महादेव"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "mountain",
+   "tod": "day",
+   "music": "epic",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "center",
+     "size": "close",
+     "pose": "archer",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "forest",
+   "tod": "day",
+   "music": "battle",
+   "fx": [],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "left",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "kirat",
+     "at": "right",
+     "size": "medium",
+     "pose": "archer",
+     "expr": "angry",
+     "sit": false,
+     "back": false,
+     "enter": "right"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "mountain",
+   "tod": "sunset",
+   "music": "tense",
+   "fx": [
+    "arrows"
+   ],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "left",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "kirat",
+     "at": "right",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "mountain",
+   "tod": "night",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "left",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "sad",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "kirat",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "devlok",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "petals",
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "arjun",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "shiva",
+     "at": "center",
+     "size": "giant",
+     "pose": "bless",
+     "expr": "smile",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "अर्जुन का कभी न खाली होने वाला | अक्षय तूणीर आखिर किसने खाली किया था?",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "इंद्रकील पर्वत पर तपस्यारत अर्जुन पर | मूक दानव ने वराह बनकर प्रहार किया।",
+   "pause": 200,
+   "cue": "rewind"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "अर्जुन और एक किरात शिकारी का बाण | उस पर एक साथ लगा!",
+   "pause": 200
+  },
+  {
+   "scene": "s2",
+   "who": "kirat",
+   "text": "यह मेरा शिकार है! | तुमने बाण क्यों चलाया?",
+   "pause": 250,
+   "pose": {
+    "kirat": "point"
+   },
+   "expr": {
+    "kirat": "angry"
+   }
+  },
+  {
+   "scene": "s2",
+   "who": "arjun",
+   "text": "गांडीवधारी के सामने | कोई दूसरा दावा नहीं कर सकता!",
+   "pause": 250,
+   "punch": true,
+   "pose": {
+    "arjun": "archer"
+   },
+   "expr": {
+    "arjun": "angry"
+   }
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "भीषण युद्ध छिड़ गया, | पर किरात ने अर्जुन के सारे बाण निगल लिए।",
+   "pause": 250,
+   "fx": [
+    "arrows"
+   ]
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "अर्जुन का अक्षय तूणीर खाली हो गया | और किरात ने उन्हें धरती पर पटक दिया!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "arjun": "knees"
+   },
+   "expr": {
+    "arjun": "weary"
+   }
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "लहूलुहान अर्जुन ने मिट्टी का शिवलिंग बना | उस पर पुष्प अर्पित किए।",
+   "pause": 250,
+   "prop": "lotus"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "मुड़कर देखा, तो वही पुष्प | उस किरात के मस्तक पर सुशोभित थे!",
+   "pause": 350,
+   "cue": "sting",
+   "punch": true,
+   "pose": {
+    "arjun": "hold2"
+   },
+   "expr": {
+    "arjun": "surprised"
+   }
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "वो किरात कोई और नहीं, | स्वयं देवाधिदेव महादेव थे!",
+   "pause": 300,
+   "cue": "swell"
+  },
+  {
+   "scene": "s5",
+   "who": "shiva",
+   "text": "पार्थ, तुम्हारी वीरता से मैं प्रसन्न हूँ, | यह पाशुपतास्त्र ग्रहण करो।",
+   "pause": 250,
+   "pose": {
+    "shiva": "bless"
+   },
+   "expr": {
+    "shiva": "smile"
+   }
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "समर्पण के आगे ही | संसार की सबसे बड़ी शक्ति प्रकट होती है।",
+   "pause": 300,
+   "fx": [
+    "divine_light"
+   ]
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जब अर्जुन का कभी न खाली होने वाला 'अक्षय तूणीर' भी खाली हो गया! 🏹🔱\n\nमहाभारत के वन पर्व में अर्जुन दिव्यास्त्रों के लिए इंद्रकील पर्वत पर तप कर रहे थे। वहाँ महादेव ने किरात का रूप धरकर अर्जुन के पराक्रम और भक्ति की अंतिम परीक्षा ली।\n\nजब तक अहंकार था, अर्जुन पराजित हुए; पर जैसे ही शिवलिंग पर पुष्प अर्पित किए, वही पुष्प किरात के सिर पर मिले!\n\n\"समर्पण के आगे ही संसार की सबसे बड़ी शक्ति प्रकट होती है।\"\n\nक्या आप जानते थे कि पाशुपतास्त्र महादेव ने अर्जुन को इसी युद्ध के बाद दिया था? कमेंट्स में 'हर हर महादेव' लिखें! 🕉️\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #mahadev #shiva #arjun #pashupatastra #hindumythology #sanatandharma #kahani #storytime #bhakti #reelsindia #viralreels",
+ "id": "kirat-arjun",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

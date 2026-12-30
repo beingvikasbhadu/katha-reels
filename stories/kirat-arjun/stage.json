@@ -1,0 +1,183 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "think",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 8
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "meditate",
+     "word": 3
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "shoot",
+     "word": 6
+    },
+    {
+     "id": "kirat",
+     "act": "shoot",
+     "word": 10
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "kirat",
+     "act": "point",
+     "word": 4,
+     "target": "arjun"
+    },
+    {
+     "id": "kirat",
+     "act": "ask",
+     "word": 6
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "hips",
+     "word": 0
+    },
+    {
+     "id": "arjun",
+     "act": "stop",
+     "word": 6
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "fight",
+     "word": 1,
+     "target": "kirat"
+    },
+    {
+     "id": "kirat",
+     "act": "stop",
+     "word": 11
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "kirat",
+     "act": "strike",
+     "word": 9,
+     "target": "arjun"
+    },
+    {
+     "id": "arjun",
+     "act": "fall",
+     "word": 13
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "kneel",
+     "word": 1
+    },
+    {
+     "id": "arjun",
+     "act": "offer",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 9
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "arjun",
+     "act": "stand",
+     "word": 0
+    },
+    {
+     "id": "arjun",
+     "act": "point",
+     "word": 6,
+     "target": "kirat"
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "grow",
+     "word": 7
+    },
+    {
+     "id": "arjun",
+     "act": "bow",
+     "word": 8,
+     "target": "shiva"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "give",
+     "word": 9,
+     "target": "arjun"
+    },
+    {
+     "id": "arjun",
+     "act": "pray",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "trident",
+     "word": 8
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "bless",
+     "word": 9,
+     "target": "arjun"
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
