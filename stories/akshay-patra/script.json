@@ -1,0 +1,305 @@
+{
+ "title": "अक्षय पात्र और दुर्वासा",
+ "source": "महाभारत, वन पर्व",
+ "keywords": [
+  "अक्षय पात्र",
+  "दुर्वासा",
+  "द्रौपदी",
+  "श्रीकृष्ण",
+  "शाक",
+  "दुर्योधन",
+  "श्राप"
+ ],
+ "cast": {
+  "duryodhana": {
+   "preset": "duryodhana",
+   "name": "दुर्योधन"
+  },
+  "sage": {
+   "preset": "sage",
+   "name": "दुर्वासा ऋषि"
+  },
+  "draupadi": {
+   "preset": "draupadi",
+   "name": "द्रौपदी"
+  },
+  "krishna": {
+   "preset": "krishna",
+   "name": "श्रीकृष्ण"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "court",
+   "tod": "night",
+   "music": "tense",
+   "fx": [
+    "fire"
+   ],
+   "chars": [
+    {
+     "id": "duryodhana",
+     "at": "center",
+     "size": "close",
+     "pose": "hips",
+     "expr": "evil",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "forest",
+   "tod": "day",
+   "music": "anger",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "sage",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "angry",
+     "sit": false,
+     "back": false,
+     "enter": "left"
+    },
+    {
+     "id": "draupadi",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "forest",
+   "tod": "sunset",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "draupadi",
+     "at": "left",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "krishna",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "smile",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "s4": {
+   "bg": "river",
+   "tod": "sunset",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "sage",
+     "at": "center",
+     "size": "close",
+     "pose": "arms_up",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "cosmic",
+   "tod": "divine",
+   "music": "triumph",
+   "fx": [
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "center",
+     "size": "giant",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "दुर्योधन ने पांडवों के नाश के लिए | दस हज़ार भूखे ऋषियों का जाल बुना!",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "duryodhana"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "अक्षय पात्र का नियम था | द्रौपदी के भोजन करते ही वह रिक्त हो जाता।",
+   "pause": 250,
+   "focus": "duryodhana"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "दुर्योधन ने दुर्वासा को तब भेजा | जब द्रौपदी थाली धो चुकी थी!",
+   "pause": 300,
+   "focus": "duryodhana"
+  },
+  {
+   "scene": "s2",
+   "who": "sage",
+   "text": "हम स्नान से लौटें | तब तक दस हज़ार शिष्यों का भोजन तैयार मिले!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "sage": "point"
+   },
+   "expr": {
+    "sage": "angry"
+   },
+   "focus": "sage"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "खाली पात्र देख द्रौपदी काँप उठी | दुर्वासा का श्राप निश्चित था।",
+   "pause": 250,
+   "pose": {
+    "draupadi": "weep"
+   },
+   "expr": {
+    "draupadi": "fear"
+   },
+   "focus": "draupadi"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "द्रौपदी की पुकार पर | श्रीकृष्ण तुरंत प्रकट हुए।",
+   "pause": 200,
+   "cue": "swell",
+   "focus": "krishna"
+  },
+  {
+   "scene": "s3",
+   "who": "krishna",
+   "text": "सखी, मुझे भूख लगी है | तुरंत कुछ खिलाओ!",
+   "pause": 250,
+   "pose": {
+    "krishna": "ask"
+   },
+   "expr": {
+    "krishna": "smile"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s3",
+   "who": "draupadi",
+   "text": "प्रभु, पात्र धुल चुका है | इसमें एक तिनका भी नहीं बचा!",
+   "pause": 250,
+   "pose": {
+    "draupadi": "arms_up"
+   },
+   "expr": {
+    "draupadi": "sad"
+   },
+   "focus": "draupadi"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "कृष्ण ने धुले पात्र से | शाक का एक नन्हा पत्ता ढूँढ निकाला।",
+   "pause": 300,
+   "focus": "krishna"
+  },
+  {
+   "scene": "s3",
+   "who": "krishna",
+   "text": "यह एक पत्ता | संपूर्ण जगत को तृप्त करे!",
+   "pause": 350,
+   "cue": "riser",
+   "punch": true,
+   "pose": {
+    "krishna": "bless"
+   },
+   "expr": {
+    "krishna": "serene"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "उधर नदी में डुबकी लगाते ही | ऋषियों के पेट डकारों से फटने लगे!",
+   "pause": 300,
+   "cue": "sting",
+   "pose": {
+    "sage": "arms_up"
+   },
+   "expr": {
+    "sage": "surprised"
+   },
+   "focus": "sage"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "भय और लज्जा से दुर्वासा | शिष्यों सहित चुपचाप भाग खड़े हुए!",
+   "pause": 300,
+   "focus": "sage"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "सच्चा समर्पण हो | तो ईश्वर एक कण से भी ब्रह्मांड तृप्त कर देते हैं।",
+   "pause": 400,
+   "punch": true,
+   "focus": "krishna"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "अक्षय पात्र का वो गुप्त नियम जिससे पांडवों पर श्राप का संकट आ गया था! 😱\n\nमहाभारत के वन पर्व में दुर्वासा ऋषि का दस हज़ार शिष्यों के साथ आना कोई संयोग नहीं, बल्कि दुर्योधन का रचा हुआ षड्यंत्र था। सूर्यदेव के वरदान के अनुसार अक्षय पात्र तभी तक अन्न देता था जब तक द्रौपदी भोजन न कर ले। द्रौपदी के पात्र धोते ही वह उस दिन के लिए खाली हो जाता था।\n\nजब सब रास्ते बंद हो गए, तब श्रीकृष्ण ने धुले पात्र में बचे शाक (साग) के एक छोटे से अंश को ग्रहण कर पूरे ब्रह्मांड को तृप्त कर दिया।\n\nक्या आप जानते थे कि कृष्ण ने चावल का दाना नहीं बल्कि शाक का पत्ता खाया था? कमेंट्स में बताएं! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #krishna #draupadi #durvasa #hindumythology #sanatandharma #kahani #reelsindia #storytime #bhagavadgita #indianhistory #vedas #arjun",
+ "id": "akshay-patra",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
