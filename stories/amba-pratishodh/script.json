@@ -1,0 +1,298 @@
+{
+ "title": "अंबा का भयानक प्रतिशोध",
+ "source": "महाभारत, उद्योग पर्व",
+ "keywords": [
+  "भीष्म",
+  "अंबा",
+  "परशुराम",
+  "शिखंडी",
+  "महादेव",
+  "प्रतिशोध"
+ ],
+ "cast": {
+  "bhishma": {
+   "preset": "bhishma",
+   "name": "भीष्म"
+  },
+  "amba": {
+   "preset": "princess",
+   "name": "अंबा"
+  },
+  "shiva": {
+   "preset": "shiva",
+   "name": "महादेव"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "battlefield",
+   "tod": "blood",
+   "music": "epic",
+   "fx": [
+    "arrows",
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "bhishma",
+     "at": "center",
+     "size": "close",
+     "pose": "rest",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "court",
+   "tod": "day",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "amba",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false,
+     "enter": "left"
+    },
+    {
+     "id": "bhishma",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "forest",
+   "tod": "night",
+   "music": "sad",
+   "fx": [
+    "fire"
+   ],
+   "chars": [
+    {
+     "id": "amba",
+     "at": "center",
+     "size": "close",
+     "pose": "dhyana",
+     "expr": "sad",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "mountain",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "amba",
+     "at": "left",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "shiva",
+     "at": "right",
+     "size": "giant",
+     "pose": "bless",
+     "expr": "calm",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "s5": {
+   "bg": "battlefield",
+   "tod": "sunset",
+   "music": "battle",
+   "fx": [
+    "arrows"
+   ],
+   "chars": [
+    {
+     "id": "bhishma",
+     "at": "center",
+     "size": "close",
+     "pose": "stop",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "स्वयं परशुराम भी जिस भीष्म को नहीं हरा सके, | उनका अंत एक राजकुमारी ने लिखा।",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "bhishma"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "काशी के स्वयंवर से | भीष्म अंबा का हरण कर लाए थे।",
+   "pause": 200,
+   "cue": "rewind",
+   "punch": false,
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "जब प्रेमी शाल्व ने अंबा को त्यागा, | तो वह भीष्म से न्याय मांगने पहुंची।",
+   "pause": 250,
+   "punch": false,
+   "focus": "amba"
+  },
+  {
+   "scene": "s2",
+   "who": "amba",
+   "text": "भीष्म! तुमने मेरा संसार उजाड़ा है, | मुझसे विवाह करो!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "amba": "point"
+   },
+   "expr": {
+    "amba": "angry"
+   },
+   "focus": "amba"
+  },
+  {
+   "scene": "s2",
+   "who": "bhishma",
+   "text": "असंभव! मैं अपनी ब्रह्मचर्य की प्रतिज्ञा | कभी नहीं तोड़ूंगा।",
+   "pause": 300,
+   "punch": false,
+   "pose": {
+    "bhishma": "stop"
+   },
+   "expr": {
+    "bhishma": "stern"
+   },
+   "focus": "bhishma"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "अंबा गुरु परशुराम के पास गई, | पर भीष्म उनसे भी पराजित नहीं हुए।",
+   "pause": 300,
+   "cue": "dhum",
+   "punch": false,
+   "focus": "wide"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "निराश अंबा ने वनों में जाकर | महादेव की घोर तपस्या की।",
+   "pause": 200,
+   "punch": false,
+   "focus": "amba"
+  },
+  {
+   "scene": "s3",
+   "who": "amba",
+   "text": "हे महादेव! मुझे भीष्म के संहार का वरदान दो!",
+   "pause": 350,
+   "cue": "riser",
+   "punch": true,
+   "pose": {
+    "amba": "arms_up"
+   },
+   "expr": {
+    "amba": "angry"
+   },
+   "focus": "amba"
+  },
+  {
+   "scene": "s4",
+   "who": "shiva",
+   "text": "तथास्तु! अगले जन्म में तुम ही | भीष्म के पतन का कारण बनोगी।",
+   "pause": 300,
+   "cue": "swell",
+   "punch": true,
+   "pose": {
+    "shiva": "bless"
+   },
+   "expr": {
+    "shiva": "calm"
+   },
+   "focus": "shiva"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "अंबा ने अग्नि में देह त्यागी | और शिखंडी बनकर कुरुक्षेत्र पहुंची।",
+   "pause": 250,
+   "punch": false,
+   "focus": "wide"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "सामने शिखंडी को देखकर भीष्म ने | अपने शस्त्र नीचे रख दिए।",
+   "pause": 300,
+   "cue": "dhum",
+   "punch": false,
+   "pose": {
+    "bhishma": "rest"
+   },
+   "expr": {
+    "bhishma": "weary"
+   },
+   "focus": "bhishma"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "प्रतिज्ञा जब न्याय से बड़ी बन जाए, | तो विनाश निश्चित है।",
+   "pause": 350,
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "स्वयं परशुराम भी जिस भीष्म को नहीं हरा सके, उनका अंत एक स्त्री ने तय किया! ⚔️🔥\n\nमहाभारत के उद्योग पर्व में वर्णित है कि जब भीष्म ने अंबा को अस्वीकार किया, तो अंबा न्याय के लिए भगवान परशुराम के पास पहुंचीं। परशुराम और भीष्म के बीच 23 दिनों तक भीषण युद्ध हुआ, पर भीष्म अविजित रहे। तब अंबा ने महादेव की तपस्या कर भीष्म के वध का वरदान पाया और अगले जन्म में शिखंडी बनीं।\n\nक्या भीष्म की प्रतिज्ञा अंबा के न्याय से बड़ी थी? अपने विचार कमेंट्स में लिखें! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #bhishma #amba #shikhandi #parashurama #lordshiva #sanatandharma #hindumythology #kahani #reelsindia #storytime #kurukshetra #mythologyfacts",
+ "id": "amba-pratishodh",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

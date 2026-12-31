@@ -1,0 +1,151 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "bhishma",
+     "act": "hips",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 4
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "bhishma",
+     "act": "walk",
+     "word": 4
+    },
+    {
+     "id": "amba",
+     "act": "weep",
+     "word": 7
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "amba",
+     "act": "ask",
+     "word": 12,
+     "target": "bhishma"
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "amba",
+     "act": "point",
+     "word": 0,
+     "target": "bhishma"
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "bhishma",
+     "act": "stop",
+     "word": 0,
+     "target": "amba"
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "amba",
+     "act": "exit_right",
+     "word": 5
+    },
+    {
+     "id": "bhishma",
+     "act": "hips",
+     "word": 11
+    }
+   ],
+   "hang": [
+    {
+     "item": "axe",
+     "word": 2
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "amba",
+     "act": "meditate",
+     "word": 9
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "amba",
+     "act": "pray",
+     "word": 1
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "bless",
+     "word": 0,
+     "target": "amba"
+    }
+   ],
+   "hang": [
+    {
+     "item": "trident",
+     "word": 0
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "amba",
+     "act": "enter_left",
+     "word": 10
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "bhishma",
+     "act": "kneel",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "sword",
+     "word": 7
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "bhishma",
+     "act": "fall",
+     "word": 8
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
