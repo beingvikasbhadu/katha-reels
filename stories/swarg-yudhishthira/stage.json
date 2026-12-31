@@ -1,0 +1,140 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "stop",
+     "word": 10
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "weep",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 7
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "walk",
+     "word": 9
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "lift",
+     "word": 7
+    }
+   ],
+   "hang": [
+    {
+     "item": "crown",
+     "word": 2
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "point",
+     "word": 2,
+     "target": "yudhishthira"
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "heart",
+     "word": 1
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "stop",
+     "word": 6
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "point",
+     "word": 2,
+     "target": "yudhishthira"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "stop",
+     "word": 4
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "yama",
+     "act": "lift",
+     "word": 8
+    },
+    {
+     "id": "yudhishthira",
+     "act": "bow",
+     "word": 9,
+     "target": "yama"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "yama",
+     "act": "bless",
+     "word": 8,
+     "target": "yudhishthira"
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 8
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "yudhishthira",
+     "act": "pray",
+     "word": 1
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

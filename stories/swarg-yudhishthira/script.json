@@ -1,0 +1,321 @@
+{
+ "title": "युधिष्ठिर की अंतिम परीक्षा",
+ "source": "महाभारत, महाप्रस्थानिक पर्व",
+ "keywords": [
+  "युधिष्ठिर",
+  "इंद्र",
+  "धर्मराज",
+  "स्वर्ग",
+  "कुत्ता",
+  "द्वैतवन",
+  "ब्रह्महत्या"
+ ],
+ "cast": {
+  "yudhishthira": {
+   "preset": "yudhishthira",
+   "name": "युधिष्ठिर"
+  },
+  "indra": {
+   "preset": "indra",
+   "name": "देवराज इंद्र"
+  },
+  "yama": {
+   "preset": "yama",
+   "name": "धर्मराज"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "mountain",
+   "tod": "storm",
+   "music": "sad",
+   "fx": [
+    "snow"
+   ],
+   "chars": [
+    {
+     "id": "yudhishthira",
+     "at": "center",
+     "size": "close",
+     "pose": "rest",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "mountain",
+   "tod": "divine",
+   "music": "tense",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "indra",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "calm",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    },
+    {
+     "id": "yudhishthira",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "gate",
+   "tod": "sunset",
+   "music": "epic",
+   "fx": [],
+   "chars": [
+    {
+     "id": "indra",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "yudhishthira",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "devlok",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "petals",
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "yama",
+     "at": "left",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "smile",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    },
+    {
+     "id": "yudhishthira",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "स्वर्ग का रथ सामने था, | पर युधिष्ठिर ने चढ़ने से इंकार कर दिया!",
+   "pause": 350,
+   "cue": "boom",
+   "punch": true,
+   "pose": {
+    "yudhishthira": "stop"
+   },
+   "expr": {
+    "yudhishthira": "weary"
+   },
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "हिमालय में चारों भाई और द्रौपदी | प्राण त्याग चुके थे।",
+   "pause": 300,
+   "pose": {
+    "yudhishthira": "weep"
+   },
+   "expr": {
+    "yudhishthira": "sad"
+   },
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "बचा था तो सिर्फ़ एक बेसहारा कुत्ता, | जो साथ चलता रहा।",
+   "pause": 300,
+   "pose": {
+    "yudhishthira": "rest"
+   },
+   "expr": {
+    "yudhishthira": "weary"
+   },
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "तभी देवराज इंद्र अपना दिव्य रथ लेकर | प्रकट हुए।",
+   "pause": 300,
+   "cue": "riser",
+   "pose": {
+    "indra": "offer"
+   },
+   "expr": {
+    "indra": "calm"
+   },
+   "focus": "indra"
+  },
+  {
+   "scene": "s2",
+   "who": "indra",
+   "text": "रथ पर बैठो राजन, | तुम सशरीर स्वर्ग चलो!",
+   "pause": 350,
+   "pose": {
+    "indra": "point"
+   },
+   "expr": {
+    "indra": "smile"
+   },
+   "focus": "indra"
+  },
+  {
+   "scene": "s2",
+   "who": "yudhishthira",
+   "text": "यह निष्ठावान प्राणी भी | मेरे साथ ही जाएगा।",
+   "pause": 300,
+   "pose": {
+    "yudhishthira": "ask"
+   },
+   "expr": {
+    "yudhishthira": "serene"
+   },
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s3",
+   "who": "indra",
+   "text": "कुत्ते की छाया मात्र से | स्वर्ग अपवित्र होता है!",
+   "pause": 350,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "indra": "stop"
+   },
+   "expr": {
+    "indra": "angry"
+   },
+   "focus": "indra"
+  },
+  {
+   "scene": "s3",
+   "who": "indra",
+   "text": "इसे पीछे छोड़ो, | तभी स्वर्ग का द्वार मिलेगा!",
+   "pause": 300,
+   "pose": {
+    "indra": "point"
+   },
+   "expr": {
+    "indra": "stern"
+   },
+   "focus": "indra"
+  },
+  {
+   "scene": "s3",
+   "who": "yudhishthira",
+   "text": "शरण में आए का त्याग | ब्रह्महत्या समान पाप है!",
+   "pause": 400,
+   "cue": "dhum",
+   "punch": true,
+   "pose": {
+    "yudhishthira": "stop"
+   },
+   "expr": {
+    "yudhishthira": "stern"
+   },
+   "focus": "yudhishthira"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "तभी वह कुत्ता ओझल हुआ | और साक्षात धर्मराज प्रकट हुए!",
+   "pause": 350,
+   "cue": "swell",
+   "pose": {
+    "yama": "bless"
+   },
+   "expr": {
+    "yama": "smile"
+   },
+   "focus": "yama"
+  },
+  {
+   "scene": "s4",
+   "who": "yama",
+   "text": "द्वैतवन के बाद आज तुमने | आख़िरी परीक्षा भी जीत ली!",
+   "pause": 350,
+   "punch": true,
+   "pose": {
+    "yama": "arms_up"
+   },
+   "expr": {
+    "yama": "smile"
+   },
+   "focus": "yama"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "सच्चा धर्म वही है, | जो निर्बल के लिए स्वर्ग भी ठुकरा दे।",
+   "pause": 300,
+   "pose": {
+    "yudhishthira": "namaste"
+   },
+   "expr": {
+    "yudhishthira": "serene"
+   },
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "जब युधिष्ठिर ने एक बेजुबान के लिए सशरीर स्वर्ग का सुख ठुकरा दिया! 🐕✨\n\nमहाभारत के महाप्रस्थानिक पर्व में जब इंद्र ने कहा कि स्वर्ग में कुत्ते के लिए कोई स्थान नहीं, तब युधिष्ठिर ने कहा कि शरण में आए जीव का त्याग ब्रह्महत्या के बराबर पाप है।\n\nसाक्षात धर्मराज ने प्रकट होकर याद दिलाया कि पहली परीक्षा द्वैतवन के सरोवर पर हुई थी, और आज इस मूक साथी के लिए स्वर्ग त्यागकर उन्होंने अंतिम परीक्षा भी उत्तीर्ण कर ली।\n\nक्या आज के युग में कोई अपने सबसे बड़े सुख का त्याग किसी असहाय जीव के लिए कर सकता है? अपने विचार कमेंट्स में ज़रूर बताएं।\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #yudhishthira #hindumythology #sanatandharma #kahani #dharma #storytime #reelsindia #indianmythology #vedicstories #viralreels #spirituality",
+ "id": "swarg-yudhishthira",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
