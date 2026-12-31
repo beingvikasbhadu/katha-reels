@@ -1,0 +1,339 @@
+{
+ "title": "गंगा का गुप्त रहस्य",
+ "source": "महाभारत, आदि पर्व",
+ "keywords": [
+  "गंगा",
+  "शांतनु",
+  "अष्ट वसु",
+  "कामधेनु",
+  "भीष्म",
+  "शाप",
+  "मुक्ति"
+ ],
+ "cast": {
+  "ganga": {
+   "body": "woman",
+   "skin": "fair",
+   "head": "tiara",
+   "saree": "white",
+   "blouse": "white",
+   "jewelry": "royal",
+   "halo": "blue",
+   "name": "देवी गंगा"
+  },
+  "shantanu": {
+   "preset": "king",
+   "name": "राजा शांतनु"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "river",
+   "tod": "night",
+   "music": "mystery",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "ganga",
+     "at": "center",
+     "size": "close",
+     "pose": "hold2",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "forest",
+   "tod": "sunset",
+   "music": "calm",
+   "fx": [],
+   "chars": [
+    {
+     "id": "shantanu",
+     "at": "left",
+     "size": "medium",
+     "pose": "heart",
+     "expr": "smile",
+     "sit": false,
+     "back": false,
+     "enter": "left"
+    },
+    {
+     "id": "ganga",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "calm",
+     "sit": false,
+     "back": false,
+     "enter": "right"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "river",
+   "tod": "storm",
+   "music": "sad",
+   "fx": [
+    "rain",
+    "lightning"
+   ],
+   "chars": [
+    {
+     "id": "shantanu",
+     "at": "left",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "ganga",
+     "at": "right",
+     "size": "medium",
+     "pose": "offer",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "river",
+   "tod": "dawn",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "shantanu",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "ganga",
+     "at": "right",
+     "size": "medium",
+     "pose": "hold2",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "devlok",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light",
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "ganga",
+     "at": "center",
+     "size": "close",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false,
+     "enter": "rise"
+    }
+   ]
+  },
+  "s6": {
+   "bg": "battlefield",
+   "tod": "sunset",
+   "music": "epic",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "shantanu",
+     "at": "center",
+     "size": "close",
+     "pose": "think",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "गंगा ने अपने ही सात नवजात पुत्रों को | नदी में क्यों डुबोया? |",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "ganga"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "इस भयानक रहस्य के पीछे | कामधेनु की चोरी थी! |",
+   "pause": 250,
+   "cue": "sting",
+   "punch": true,
+   "focus": "ganga"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "शांतनु के सम्मुख | गंगा ने एक कठोर शर्त रखी। |",
+   "pause": 250,
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "ganga",
+   "text": "मैं आपकी होऊँगी, | पर मेरे किसी कार्य पर | कभी प्रश्न मत करना! |",
+   "pause": 300,
+   "pose": {
+    "ganga": "point"
+   },
+   "expr": {
+    "ganga": "stern"
+   },
+   "focus": "ganga"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "विवाह हुआ, | और पहला बालक होते ही | नदी में बहा दिया! |",
+   "pause": 350,
+   "cue": "hit",
+   "punch": true,
+   "focus": "ganga"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "शांतनु तड़पते रहे, | और सात पुत्र विसर्जित कर दिए गए। |",
+   "pause": 300,
+   "pose": {
+    "shantanu": "weep"
+   },
+   "expr": {
+    "shantanu": "sad"
+   },
+   "focus": "shantanu"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "आठवें बालक पर | शांतनु का धैर्य टूट गया। |",
+   "pause": 250,
+   "focus": "wide"
+  },
+  {
+   "scene": "s4",
+   "who": "shantanu",
+   "text": "ठहरो! | यह कैसी निर्दयता है? | अपने ही पुत्र को मत मारो! |",
+   "pause": 300,
+   "cue": "dhum",
+   "punch": true,
+   "pose": {
+    "shantanu": "stop"
+   },
+   "expr": {
+    "shantanu": "angry"
+   },
+   "focus": "shantanu"
+  },
+  {
+   "scene": "s4",
+   "who": "ganga",
+   "text": "राजन, आपने वचन तोड़ा! | अब मैं यह बालक लेकर जाती हूँ। |",
+   "pause": 300,
+   "pose": {
+    "ganga": "ask"
+   },
+   "expr": {
+    "ganga": "sad"
+   },
+   "focus": "ganga"
+  },
+  {
+   "scene": "s5",
+   "who": "ganga",
+   "text": "ये बालक शापित अष्ट वसु थे, | जिन्होंने वशिष्ठ की गौ चुराई थी। |",
+   "pause": 300,
+   "cue": "swell",
+   "punch": true,
+   "pose": {
+    "ganga": "bless"
+   },
+   "expr": {
+    "ganga": "serene"
+   },
+   "focus": "ganga"
+  },
+  {
+   "scene": "s5",
+   "who": "ganga",
+   "text": "सात को मैंने | जल में बहाकर तुरंत मुक्ति दिला दी! |",
+   "pause": 300,
+   "focus": "ganga"
+  },
+  {
+   "scene": "s5",
+   "who": "ganga",
+   "text": "पर मुख्य दोषी इस आठवें को | आजीवन धरती पर तड़पना होगा! |",
+   "pause": 350,
+   "cue": "hit",
+   "punch": true,
+   "focus": "ganga"
+  },
+  {
+   "scene": "s6",
+   "who": "narrator",
+   "text": "यही बालक आगे चलकर कहलाया— | भीष्म पितामह! |",
+   "pause": 350,
+   "cue": "sting",
+   "punch": true,
+   "card": "देवव्रत भीष्म",
+   "focus": "shantanu"
+  },
+  {
+   "scene": "s6",
+   "who": "narrator",
+   "text": "जिसे संसार ने क्रूरता समझा, | वह एक गुप्त वरदान था। |",
+   "pause": 300,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "गंगा ने अपने 7 पुत्रों को क्यों विसर्जित किया था? 🌊\n\nमहाभारत (आदि पर्व) के अनुसार, देवी गंगा कोई निर्दयी माँ नहीं थीं। वे महर्षि वशिष्ठ की दिव्य गौ 'नन्दिनी' को चुराने वाले शापित 'अष्ट वसुओं' को मानव देह के कष्ट से तुरंत मुक्ति दिला रही थीं।\n\nचोरी की मुख्य योजना आठवें वसु 'द्यु' (प्रभास) ने बनाई थी, इसलिए महर्षि ने उन्हें दीर्घकाल तक पृथ्वी पर निःसंतान रहकर अपार वेदना सहने का शाप दिया—वही आठवें वसु आगे चलकर बने देवव्रत यानी भीष्म पितामह!\n\nक्या आपको भीष्म के इस पूर्वजन्म की कथा पहले से पता थी? अपनी राय कमेंट्स में बताइए!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #bhishma #ganga #shantanu #hindumythology #sanatandharma #kahani #storytime #reelsindia #mythologyfacts #ashtavasu #itihas #adi_parva",
+ "id": "ganga-shantanu",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

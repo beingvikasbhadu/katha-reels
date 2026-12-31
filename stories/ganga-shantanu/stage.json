@@ -1,0 +1,180 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "ganga",
+     "act": "ask",
+     "word": 10
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "ganga",
+     "act": "think",
+     "word": 2
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 5
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "ganga",
+     "act": "point",
+     "word": 7,
+     "target": "shantanu"
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "ganga",
+     "act": "heart",
+     "word": 1
+    },
+    {
+     "id": "ganga",
+     "act": "stop",
+     "word": 10,
+     "target": "shantanu"
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "ganga",
+     "act": "kneel",
+     "word": 8
+    },
+    {
+     "id": "shantanu",
+     "act": "weep",
+     "word": 9
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "shantanu",
+     "act": "weep",
+     "word": 1
+    }
+   ],
+   "hang": [
+    {
+     "item": "moon",
+     "word": 4
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "shantanu",
+     "act": "walk",
+     "word": 3
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "shantanu",
+     "act": "stop",
+     "word": 0,
+     "target": "ganga"
+    },
+    {
+     "id": "shantanu",
+     "act": "pray",
+     "word": 9,
+     "target": "ganga"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "ganga",
+     "act": "point",
+     "word": 3,
+     "target": "shantanu"
+    },
+    {
+     "id": "ganga",
+     "act": "vanish",
+     "word": 9
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "ganga",
+     "act": "lift",
+     "word": 3
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 4
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "ganga",
+     "act": "bless",
+     "word": 7
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "ganga",
+     "act": "point",
+     "word": 4
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "shantanu",
+     "act": "bow",
+     "word": 5
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 5
+    }
+   ]
+  },
+  "13": {
+   "acts": [
+    {
+     "id": "shantanu",
+     "act": "pray",
+     "word": 8
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
