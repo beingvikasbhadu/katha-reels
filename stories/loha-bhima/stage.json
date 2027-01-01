@@ -1,0 +1,186 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "dhritarashtra",
+     "act": "think",
+     "word": 11
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "bhima",
+     "act": "walk",
+     "word": 4
+    },
+    {
+     "id": "dhritarashtra",
+     "act": "ask",
+     "word": 7
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "dhritarashtra",
+     "act": "weep",
+     "word": 0
+    },
+    {
+     "id": "dhritarashtra",
+     "act": "point",
+     "word": 7,
+     "target": "bhima"
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "dhritarashtra",
+     "act": "lift",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "crown",
+     "word": 0
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "dhritarashtra",
+     "act": "ask",
+     "word": 0
+    },
+    {
+     "id": "dhritarashtra",
+     "act": "offer",
+     "word": 7
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "bhima",
+     "act": "walk",
+     "word": 1
+    },
+    {
+     "id": "krishna",
+     "act": "stop",
+     "word": 8,
+     "target": "bhima"
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "point",
+     "word": 9,
+     "target": "dhritarashtra"
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "think",
+     "word": 2
+    }
+   ],
+   "hang": [
+    {
+     "item": "mace",
+     "word": 6
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "dhritarashtra",
+     "act": "strike",
+     "word": 9
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "dhritarashtra",
+     "act": "fall",
+     "word": 8
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "dhritarashtra",
+     "act": "kneel",
+     "word": 0
+    },
+    {
+     "id": "dhritarashtra",
+     "act": "weep",
+     "word": 9
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "stop",
+     "word": 0,
+     "target": "dhritarashtra"
+    },
+    {
+     "id": "krishna",
+     "act": "bless",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "flute",
+     "word": 0
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "dhritarashtra",
+     "act": "bow",
+     "word": 9,
+     "target": "krishna"
+    },
+    {
+     "id": "krishna",
+     "act": "heart",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 9
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

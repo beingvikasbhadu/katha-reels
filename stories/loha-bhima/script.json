@@ -1,0 +1,292 @@
+{
+ "title": "लोहे का भीम",
+ "source": "महाभारत, स्त्री पर्व",
+ "keywords": [
+  "भीम",
+  "धृतराष्ट्र",
+  "श्रीकृष्ण",
+  "दुर्योधन",
+  "प्रतिमा",
+  "लोहा",
+  "हस्तिनापुर"
+ ],
+ "cast": {
+  "dhritarashtra": {
+   "body": "elder",
+   "skin": "wheat",
+   "head": "mukut",
+   "dhoti": "maroon",
+   "top": "gold",
+   "beard": "white",
+   "mustache": true,
+   "jewelry": "royal",
+   "item_l": "none",
+   "item_r": "none",
+   "name": "धृतराष्ट्र"
+  },
+  "krishna": {
+   "preset": "krishna",
+   "name": "श्रीकृष्ण"
+  },
+  "bhima": {
+   "preset": "bhima",
+   "name": "भीम"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "palace",
+   "tod": "sunset",
+   "music": "mystery",
+   "fx": [],
+   "chars": [
+    {
+     "id": "dhritarashtra",
+     "at": "center",
+     "size": "close",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "court",
+   "tod": "night",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "bhima",
+     "at": "center",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "dhritarashtra",
+     "at": "right",
+     "size": "medium",
+     "pose": "ask",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "court",
+   "tod": "night",
+   "music": "anger",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "dhritarashtra",
+     "at": "center",
+     "size": "close",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "court",
+   "tod": "night",
+   "music": "sad",
+   "fx": [],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "left",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "dhritarashtra",
+     "at": "right",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "sad",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "भीम की जान किसी वरदान ने नहीं, | दुर्योधन की एक पुरानी चाल ने बचाई!",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "dhritarashtra"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "युद्ध समाप्त होते ही, | पांडव अंधे राजा धृतराष्ट्र के सामने पहुंचे।",
+   "pause": 200,
+   "cue": "rewind",
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "पुत्र-शोक में जलते धृतराष्ट्र | केवल भीम का अंत चाहते थे।",
+   "pause": 250,
+   "focus": "dhritarashtra"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "धृतराष्ट्र के पास | दस हज़ार हाथियों की प्रचंड शक्ति थी।",
+   "pause": 250,
+   "focus": "dhritarashtra"
+  },
+  {
+   "scene": "s2",
+   "who": "dhritarashtra",
+   "text": "कहाँ है भीम? | आओ, अपने तात के गले लगो!",
+   "pause": 300,
+   "pose": {
+    "dhritarashtra": "ask"
+   },
+   "expr": {
+    "dhritarashtra": "angry"
+   },
+   "focus": "dhritarashtra"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "भीम आगे बढ़े, | तभी श्रीकृष्ण ने उनका हाथ पीछे खींचा।",
+   "pause": 250,
+   "pose": {
+    "krishna": "stop",
+    "bhima": "hold"
+   },
+   "expr": {
+    "krishna": "stern",
+    "bhima": "surprised"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "और धृतराष्ट्र के आगे | लोहे की एक भारी मूर्ति खड़ी कर दी!",
+   "pause": 300,
+   "cue": "sting",
+   "focus": "wide"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "यह मूर्ति दुर्योधन ने | भीम पर गदा-अभ्यास के लिए बनवाई थी।",
+   "pause": 300,
+   "cue": "riser",
+   "focus": "wide"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "धृतराष्ट्र ने भीम समझकर | उस प्रतिमा को बाहों में भींच दिया!",
+   "pause": 250,
+   "pose": {
+    "dhritarashtra": "fight"
+   },
+   "expr": {
+    "dhritarashtra": "angry"
+   },
+   "focus": "dhritarashtra"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "एक ही झटके में, | लोहे का वह पुतला चकनाचूर हो गया!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "fx": [
+    "dust"
+   ],
+   "focus": "dhritarashtra"
+  },
+  {
+   "scene": "s4",
+   "who": "dhritarashtra",
+   "text": "हा भीम! | मैंने अपने ही कुल के बालक को मार दिया!",
+   "pause": 300,
+   "pose": {
+    "dhritarashtra": "weep"
+   },
+   "expr": {
+    "dhritarashtra": "sad"
+   },
+   "focus": "dhritarashtra"
+  },
+  {
+   "scene": "s4",
+   "who": "krishna",
+   "text": "शांत होइए तात! | भीम सुरक्षित है, आपने केवल लोहा तोड़ा है।",
+   "pause": 300,
+   "pose": {
+    "krishna": "bless"
+   },
+   "expr": {
+    "krishna": "serene"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "दुर्योधन की नफ़रत ने ही, | अनजाने में भीम की रक्षा कर दी।",
+   "pause": 300,
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "दुर्योधन की नफ़रत ने कैसे बचाई भीम की जान? ⚡\n\nमहाभारत युद्ध के बाद धृतराष्ट्र भीम को आलिंगन में दबाकर मारना चाहते थे, क्योंकि उनके पास दस हज़ार हाथियों का बल था।\n\nपरन्तु श्रीकृष्ण ने ऐन वक्त पर भीम की जगह लोहे की वही प्रतिमा आगे बढ़ा दी, जिस पर दुर्योधन प्रतिदिन गदा से प्रहार करने का अभ्यास करता था।\n\nक्या आपको महाभारत का यह प्रसंग पहले से पता था? कमेंट में बताएं! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #krishna #bhima #dhritarashtra #hindumythology #sanatandharma #kahani #storytime #reelsindia #indianmythology #mythologyfacts #vedas",
+ "id": "loha-bhima",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
