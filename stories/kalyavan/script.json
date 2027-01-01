@@ -1,0 +1,288 @@
+{
+ "title": "रणछोड़ का असली रहस्य",
+ "source": "श्रीमद्भागवत महापुराण, दशम स्कंध",
+ "keywords": [
+  "रणछोड़",
+  "कालयवन",
+  "मुचुकुंद",
+  "पीतांबर",
+  "महादेव",
+  "भस्म"
+ ],
+ "cast": {
+  "krishna": {
+   "preset": "krishna",
+   "name": "श्रीकृष्ण"
+  },
+  "kalyavan": {
+   "preset": "demon",
+   "name": "कालयवन"
+  },
+  "muchukund": {
+   "preset": "king",
+   "name": "राजा मुचुकुंद"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "battlefield",
+   "tod": "sunset",
+   "music": "battle",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "kalyavan",
+     "at": "right",
+     "size": "medium",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "cave",
+   "tod": "night",
+   "music": "tense",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "muchukund",
+     "at": "center",
+     "size": "medium",
+     "pose": "dhyana",
+     "expr": "calm",
+     "sit": true,
+     "back": false
+    },
+    {
+     "id": "krishna",
+     "at": "left",
+     "size": "close",
+     "pose": "offer",
+     "expr": "smile",
+     "sit": false,
+     "back": false,
+     "enter": "left"
+    }
+   ]
+  },
+  "s3": {
+   "bg": "cave",
+   "tod": "storm",
+   "music": "anger",
+   "fx": [
+    "fire",
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "muchukund",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "kalyavan",
+     "at": "right",
+     "size": "medium",
+     "pose": "weep",
+     "expr": "fear",
+     "sit": false,
+     "back": false,
+     "enter": "right"
+    }
+   ]
+  },
+  "s4": {
+   "bg": "cave",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "krishna",
+     "at": "left",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "muchukund",
+     "at": "right",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "surprised",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "क्या श्रीकृष्ण कायर बनकर | रणभूमि छोड़ भागे थे?",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "krishna"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "दुनिया ने 'रणछोड़' कहा, | पर यह एक भयंकर रणनीति थी।",
+   "pause": 250,
+   "focus": "krishna"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "कालयवन को शिवजी का वरदान था— | कोई यदुवंशी उसे मार नहीं सकता।",
+   "pause": 300,
+   "cue": "dhum",
+   "focus": "kalyavan"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "कृष्ण निहत्थे भागे, | और उसे एक अंधेरी गुफ़ा में ले आए।",
+   "pause": 300,
+   "focus": "krishna"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "अंदर सोए राजा मुचुकुंद को | देवों का वरदान था—",
+   "pause": 250,
+   "focus": "muchukund"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "जिस पर भी मुचुकुंद की पहली दृष्टि पड़ेगी, | वह तुरंत भस्म हो जाएगा!",
+   "pause": 350,
+   "cue": "riser",
+   "punch": true,
+   "focus": "muchukund"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "चतुर कृष्ण ने अपना पीतांबर | सोए हुए राजा पर ओढ़ा दिया।",
+   "pause": 300,
+   "focus": "krishna"
+  },
+  {
+   "scene": "s3",
+   "who": "kalyavan",
+   "text": "तो तू यहाँ छुपकर सो रहा है कायर!",
+   "pause": 250,
+   "pose": {
+    "kalyavan": "point"
+   },
+   "expr": {
+    "kalyavan": "evil"
+   },
+   "focus": "kalyavan"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "उसने मुचुकुंद को ज़ोर से लात मारी!",
+   "pause": 250,
+   "cue": "hit",
+   "punch": true,
+   "focus": "kalyavan"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "राजा के नेत्र खुलते ही, | कालयवन तड़पकर राख का ढेर बन गया!",
+   "pause": 400,
+   "cue": "boom",
+   "punch": true,
+   "fx": [
+    "fire",
+    "embers"
+   ],
+   "focus": "muchukund"
+  },
+  {
+   "scene": "s4",
+   "who": "muchukund",
+   "text": "प्रभु! | क्या यह सब आपकी ही लीला थी?",
+   "pause": 300,
+   "pose": {
+    "muchukund": "namaste"
+   },
+   "expr": {
+    "muchukund": "surprised"
+   },
+   "focus": "muchukund"
+  },
+  {
+   "scene": "s4",
+   "who": "krishna",
+   "text": "बिना अस्त्र उठाए अधर्म का नाश | केवल तुम्हारी दृष्टि से संभव था।",
+   "pause": 350,
+   "pose": {
+    "krishna": "bless"
+   },
+   "expr": {
+    "krishna": "serene"
+   },
+   "focus": "krishna"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "हर पीछे हटना पराजय नहीं, | कभी-कभी महाविनाश का जाल होता है।",
+   "pause": 400,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "क्या श्रीकृष्ण सच में रणभूमि छोड़कर डर से भागे थे? 🏹🔥\n\nजब अजेय कालयवन ने मथुरा को घेरा, तो महादेव के वरदान के कारण कोई भी यादव उसे शस्त्र से नहीं मार सकता था। तब भगवान श्रीकृष्ण ने उसे समाप्त करने के लिए राजा मुचुकुंद की निद्रा और देवराज इंद्र के वरदान का ऐसा गुप्त उपयोग किया कि इतिहास चकित रह गया!\n\nक्या आपको मुचुकुंद की इस गुप्त निद्रा का रहस्य पहले से पता था? कमेंट्स में 'जय श्रीकृष्ण' लिखकर बताएं! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#krishna #ranchhod #कालयवन #मुचुकुंद #bhagwatpuran #hindumythology #sanatandharma #reelsindia #kahani #lordkrishna #mythology #pauranik",
+ "id": "kalyavan",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}

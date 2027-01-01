@@ -1,0 +1,172 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "kalyavan",
+     "act": "point",
+     "word": 2,
+     "target": "krishna"
+    },
+    {
+     "id": "krishna",
+     "act": "walk",
+     "word": 6
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "kalyavan",
+     "act": "hips",
+     "word": 3
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "kalyavan",
+     "act": "lift",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "trident",
+     "word": 2
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "walk",
+     "word": 9
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "muchukund",
+     "act": "sleep",
+     "word": 1
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 7
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "think",
+     "word": 10
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "give",
+     "word": 9,
+     "target": "muchukund"
+    },
+    {
+     "id": "krishna",
+     "act": "vanish",
+     "word": 10
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "kalyavan",
+     "act": "point",
+     "word": 1,
+     "target": "muchukund"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "kalyavan",
+     "act": "strike",
+     "word": 5,
+     "target": "muchukund"
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "muchukund",
+     "act": "rise",
+     "word": 3
+    },
+    {
+     "id": "kalyavan",
+     "act": "fall",
+     "word": 10
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "muchukund",
+     "act": "kneel",
+     "word": 0,
+     "target": "krishna"
+    },
+    {
+     "id": "muchukund",
+     "act": "ask",
+     "word": 6
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "bless",
+     "word": 8,
+     "target": "muchukund"
+    }
+   ],
+   "hang": [
+    {
+     "item": "sword",
+     "word": 1
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "krishna",
+     "act": "heart",
+     "word": 4
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 6
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}
