@@ -1,0 +1,164 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "vyasa",
+     "act": "point",
+     "word": 10,
+     "target": "dhritarashtra"
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "vyasa",
+     "act": "walk",
+     "word": 11
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "vyasa",
+     "act": "bless",
+     "word": 12,
+     "target": "dhritarashtra"
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "dhritarashtra",
+     "act": "think",
+     "word": 2
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "dhritarashtra",
+     "act": "weep",
+     "word": 4
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "dhritarashtra",
+     "act": "stop",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "sword",
+     "word": 6
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "dhritarashtra",
+     "act": "ask",
+     "word": 9
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "dhritarashtra",
+     "act": "bow",
+     "word": 9
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "sanjay",
+     "act": "kneel",
+     "word": 7
+    },
+    {
+     "id": "vyasa",
+     "act": "give",
+     "word": 9,
+     "target": "sanjay"
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 5
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "vyasa",
+     "act": "bless",
+     "word": 10,
+     "target": "sanjay"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "sanjay",
+     "act": "lift",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "shield",
+     "word": 3
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "sanjay",
+     "act": "think",
+     "word": 6
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "sanjay",
+     "act": "hips",
+     "word": 10
+    }
+   ],
+   "hang": [
+    {
+     "item": "conch",
+     "word": 5
+    }
+   ]
+  },
+  "13": {
+   "acts": [
+    {
+     "id": "sanjay",
+     "act": "heart",
+     "word": 8
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

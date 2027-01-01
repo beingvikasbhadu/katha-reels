@@ -1,0 +1,294 @@
+{
+ "title": "दिव्य दृष्टि का रहस्य",
+ "source": "महाभारत, भीष्म पर्व",
+ "keywords": [
+  "दिव्य दृष्टि",
+  "धृतराष्ट्र",
+  "वेदव्यास",
+  "संजय",
+  "वरदान",
+  "कुरुक्षेत्र",
+  "महाभारत"
+ ],
+ "cast": {
+  "dhritarashtra": {
+   "preset": "king",
+   "name": "धृतराष्ट्र"
+  },
+  "vyasa": {
+   "preset": "sage",
+   "name": "महर्षि व्यास"
+  },
+  "sanjay": {
+   "body": "man",
+   "skin": "wheat",
+   "head": "turban",
+   "dhoti": "cream",
+   "top": "brown",
+   "beard": "none",
+   "mustache": true,
+   "jewelry": "simple",
+   "name": "संजय"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "palace",
+   "tod": "sunset",
+   "music": "tense",
+   "fx": [],
+   "chars": [
+    {
+     "id": "vyasa",
+     "at": "left",
+     "size": "medium",
+     "pose": "offer",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "dhritarashtra",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "weary",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "court",
+   "tod": "night",
+   "music": "sad",
+   "fx": [],
+   "chars": [
+    {
+     "id": "vyasa",
+     "at": "left",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "dhritarashtra",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "court",
+   "tod": "dawn",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "vyasa",
+     "at": "left",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "sanjay",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "battlefield",
+   "tod": "blood",
+   "music": "battle",
+   "fx": [
+    "arrows"
+   ],
+   "chars": [
+    {
+     "id": "sanjay",
+     "at": "center",
+     "size": "close",
+     "pose": "rest",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "दिव्य दृष्टि का पहला वरदान संजय को नहीं, | स्वयं राजा धृतराष्ट्र को मिला था!",
+   "pause": 250,
+   "cue": "boom",
+   "punch": true,
+   "focus": "dhritarashtra"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "कुरुक्षेत्र के युद्ध से ठीक पहले, | महर्षि वेदव्यास हस्तिनापुर के राजमहल पहुँचे।",
+   "pause": 200,
+   "focus": "vyasa"
+  },
+  {
+   "scene": "s1",
+   "who": "vyasa",
+   "text": "हे राजन! | अगर तुम चाहो, | तो मैं तुम्हें देखने के लिए आँखें देता हूँ।",
+   "pause": 300,
+   "pose": {
+    "vyasa": "offer"
+   },
+   "focus": "vyasa"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "जन्म से अंधे राजा के लिए | यह जीवन का सबसे बड़ा वरदान था।",
+   "pause": 250,
+   "expr": {
+    "dhritarashtra": "surprised"
+   },
+   "focus": "dhritarashtra"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "मगर धृतराष्ट्र भय से काँप उठे।",
+   "pause": 200,
+   "cue": "sting",
+   "pose": {
+    "dhritarashtra": "stop"
+   },
+   "expr": {
+    "dhritarashtra": "fear"
+   },
+   "focus": "dhritarashtra"
+  },
+  {
+   "scene": "s2",
+   "who": "dhritarashtra",
+   "text": "मुनिवर! | मैं अपने ही कुल का विनाश | इन आँखों से नहीं देखना चाहता।",
+   "pause": 300,
+   "pose": {
+    "dhritarashtra": "weep"
+   },
+   "expr": {
+    "dhritarashtra": "sad"
+   },
+   "focus": "dhritarashtra"
+  },
+  {
+   "scene": "s2",
+   "who": "dhritarashtra",
+   "text": "मुझे दृष्टि नहीं चाहिए, | बस मुझे युद्ध का हाल सुनना है।",
+   "pause": 250,
+   "pose": {
+    "dhritarashtra": "namaste"
+   },
+   "focus": "dhritarashtra"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "पुत्रमोह में अंधे राजा ने | साक्षात दृष्टि का वरदान ठुकरा दिया!",
+   "pause": 250,
+   "cue": "hit",
+   "punch": true,
+   "focus": "dhritarashtra"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "तब व्यास जी ने अपनी शक्ति | सारथी संजय को सौंप दी।",
+   "pause": 200,
+   "cue": "swell",
+   "pose": {
+    "vyasa": "bless"
+   },
+   "focus": "sanjay"
+  },
+  {
+   "scene": "s3",
+   "who": "vyasa",
+   "text": "संजय! | तुम हर योद्धा के मन के विचार तक | साफ़ देख सकोगे।",
+   "pause": 300,
+   "fx": [
+    "divine_light"
+   ],
+   "focus": "vyasa"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "और कोई भी अस्त्र-शस्त्र | तुम्हें छू भी नहीं पाएगा।",
+   "pause": 250,
+   "cue": "dhum",
+   "fx": [
+    "arrows"
+   ],
+   "focus": "sanjay"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "एक राजा ने सच देखने के डर से आँखें फेर लीं,",
+   "pause": 200,
+   "focus": "sanjay"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "और एक साधारण सारथी | पूरे महाभारत का सबसे बड़ा साक्षी बन गया!",
+   "pause": 300,
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "आँखें होना काफी नहीं, | सच को सहने का साहस चाहिए।",
+   "pause": 350,
+   "focus": "sanjay"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "धृतराष्ट्र ने क्यों ठुकराई दिव्य दृष्टि? 👁️⚡\n\nमहाभारत युद्ध शुरू होने से पहले महर्षि वेदव्यास ने धृतराष्ट्र को दृष्टि देने का प्रस्ताव रखा था। लेकिन अपने ही पुत्रों और कुल का संहार देखने के डर से धृतराष्ट्र ने मना कर दिया।\n\nतब व्यास जी ने संजय को दिव्य दृष्टि दी—जिससे संजय न केवल पूरा युद्ध देख सकते थे, बल्कि योद्धाओं के मन के विचार भी जान सकते थे और अस्त्रों से पूरी तरह सुरक्षित थे!\n\nक्या धृतराष्ट्र का दृष्टि ठुकराना सच्चा वात्सल्य था या कठोर सत्य से भागने की कायरता? कमेंट्स में अपनी राय ज़रूर लिखें!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#mahabharat #vedavyas #sanjay #dhritarashtra #kurukshetra #bhishmaparva #sanatandharma #hindumythology #kahani #reelsindia #storytime #bhagavadgita",
+ "id": "sanjay-drishti",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
