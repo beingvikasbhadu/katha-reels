@@ -1,0 +1,150 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "hips",
+     "word": 4
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "lift",
+     "word": 2
+    }
+   ],
+   "hang": [
+    {
+     "item": "crown",
+     "word": 2
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "nandi",
+     "act": "stop",
+     "word": 10,
+     "target": "ravana"
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "point",
+     "word": 0,
+     "target": "nandi"
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "nandi",
+     "act": "point",
+     "word": 9,
+     "target": "ravana"
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "lift",
+     "word": 10
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "shiva",
+     "act": "meditate",
+     "word": 3
+    }
+   ],
+   "hang": [
+    {
+     "item": "trident",
+     "word": 1
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "fall",
+     "word": 9
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "weep",
+     "word": 5
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "pray",
+     "word": 7
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "kneel",
+     "word": 0
+    },
+    {
+     "id": "shiva",
+     "act": "bless",
+     "word": 11,
+     "target": "ravana"
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "pray",
+     "word": 8
+    }
+   ]
+  },
+  "12": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "bow",
+     "word": 6,
+     "target": "shiva"
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 4
+    }
+   ]
+  }
+ },
+ "model": "gemini-flash-latest"
+}

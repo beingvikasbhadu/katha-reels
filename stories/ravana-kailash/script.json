@@ -1,0 +1,296 @@
+{
+ "title": "रावण नाम का रहस्य",
+ "source": "वाल्मीकि रामायण, उत्तर कांड एवं शिव पुराण",
+ "keywords": [
+  "रावण",
+  "दशानन",
+  "कैलाश",
+  "महादेव",
+  "नंदी",
+  "शिव तांडव स्तोत्र",
+  "पुष्पक विमान"
+ ],
+ "cast": {
+  "ravana": {
+   "preset": "ravana",
+   "name": "दशानन"
+  },
+  "shiva": {
+   "preset": "shiva",
+   "name": "महादेव"
+  },
+  "nandi": {
+   "body": "man",
+   "skin": "fair",
+   "head": "jata",
+   "dhoti": "tiger",
+   "top": "none",
+   "beard": "none",
+   "mustache": false,
+   "jewelry": "beads",
+   "name": "नंदी"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "kailash",
+   "tod": "day",
+   "music": "tense",
+   "fx": [
+    "snow"
+   ],
+   "chars": [
+    {
+     "id": "nandi",
+     "at": "left",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "ravana",
+     "at": "right",
+     "size": "medium",
+     "pose": "rest",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "mountain",
+   "tod": "storm",
+   "music": "anger",
+   "fx": [
+    "lightning",
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "ravana",
+     "at": "center",
+     "size": "close",
+     "pose": "arms_up",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "kailash",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "shiva",
+     "at": "center",
+     "size": "close",
+     "pose": "rest",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "cave",
+   "tod": "night",
+   "music": "sad",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "ravana",
+     "at": "center",
+     "size": "close",
+     "pose": "knees",
+     "expr": "weary",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "kailash",
+   "tod": "sunset",
+   "music": "triumph",
+   "fx": [
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "shiva",
+     "at": "left",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "ravana",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "serene",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "क्या आप जानते हैं, | रावण का असली नाम पहले 'रावण' था ही नहीं?",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "focus": "ravana"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "कुबेर को जीतकर लौटते समय | वह केवल 'दशानन' कहलाता था।",
+   "pause": 250,
+   "focus": "ravana"
+  },
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "कैलाश पर पुष्पक विमान रुकते ही | नंदी ने उसका मार्ग रोक दिया।",
+   "pause": 250,
+   "focus": "nandi"
+  },
+  {
+   "scene": "s1",
+   "who": "ravana",
+   "text": "वानर मुख वाले सेवक, | त्रिलोक विजेता दशानन का मार्ग रोकेगा?",
+   "pause": 300,
+   "pose": {
+    "ravana": "fight"
+   },
+   "expr": {
+    "ravana": "laugh"
+   },
+   "focus": "ravana"
+  },
+  {
+   "scene": "s1",
+   "who": "nandi",
+   "text": "अहंकारी दशानन! | मेरे जैसे वानर ही तेरे कुल का संहार करेंगे!",
+   "pause": 350,
+   "cue": "sting",
+   "punch": true,
+   "pose": {
+    "nandi": "point"
+   },
+   "expr": {
+    "nandi": "stern"
+   },
+   "focus": "nandi"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "क्रोध में दशानन ने | अपनी भुजाओं से समूचे कैलाश को उखाड़ना चाहा।",
+   "pause": 300,
+   "pose": {
+    "ravana": "arms_up"
+   },
+   "expr": {
+    "ravana": "angry"
+   },
+   "focus": "ravana"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "तभी महादेव ने बिना हिले, | केवल अपने पैर का एक अंगूठा दबा दिया!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "focus": "shiva"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "पर्वत के भार से | दशानन की दोनों भुजाएं नीचे कुचल गईं।",
+   "pause": 250,
+   "focus": "ravana"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "असह्य वेदना में दशानन ऐसी चीख चीखा | कि तीनों लोक कांप उठे!",
+   "pause": 350,
+   "cue": "dhum",
+   "focus": "ravana"
+  },
+  {
+   "scene": "s4",
+   "who": "ravana",
+   "text": "हे देवाधिदेव महादेव! | मुझ अज्ञानी पापी पर दया कीजिए!",
+   "pause": 300,
+   "cue": "riser",
+   "pose": {
+    "ravana": "namaste"
+   },
+   "expr": {},
+   "focus": "ravana"
+  },
+  {
+   "scene": "s5",
+   "who": "shiva",
+   "text": "तेरी भयानक चीख यानी 'रव' से सृष्टि कांपी, | आज से तू 'रावण' कहलाएगा!",
+   "pause": 350,
+   "cue": "swell",
+   "punch": true,
+   "focus": "shiva"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "उसी असह्य पीड़ा में दशानन ने | पहली बार रचा था 'शिव तांडव स्तोत्र'!",
+   "pause": 250,
+   "focus": "wide"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "अहंकार जब शिव के चरणों में मिटता है, | तभी अमर स्तुति बनता है।",
+   "pause": 300,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "रावण को उसका नाम महादेव ने क्यों दिया था? 🔱\n\nवाल्मीकि रामायण के उत्तर कांड के अनुसार, कैलाश उठाने से पहले लंकापति को केवल 'दशानन' कहा जाता था। जब उसने नंदी के वानर मुख का उपहास उड़ाया, तो नंदी ने उसके कुल के संहार का शाप दिया। क्रोध में जब दशानन ने कैलाश पर्वत हिलाना चाहा, तो महादेव ने केवल अपने पैर के अंगूठे से पर्वत दबा दिया।\n\nउस भयंकर दबाव में दशानन ऐसी दारुण चीख (रव) चीखा जिससे तीनों लोक कांप उठे। उसी रुदन और पीड़ा से महादेव ने उसका नामकरण किया — 'रावण'।\n\n'यस्मात् त्वया कृतो रावः तस्माद् रावण उच्यसे।'\n(वाल्मीकि रामायण, उत्तर कांड १६.३६)\n\nक्या आप नंदी के इस शाप के बारे में जानते थे? कमेंट्स में 'हर हर महादेव' लिखें! 🕉️\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#shivtandav #ravana #mahadev #kailash #shivpuran #hindumythology #sanatandharma #harharmahadev #kahani #reelsindia #mythologystories #lordshiva #vedicwisdom #viralreels",
+ "id": "ravana-kailash",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
