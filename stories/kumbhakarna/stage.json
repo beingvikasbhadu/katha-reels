@@ -1,0 +1,183 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "kumbha",
+     "act": "sleep",
+     "word": 7
+    },
+    {
+     "id": "kumbha",
+     "act": "think",
+     "word": 14
+    }
+   ],
+   "hang": [
+    {
+     "item": "moon",
+     "word": 1
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "kumbha",
+     "act": "meditate",
+     "word": 9
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "kumbha",
+     "act": "lift",
+     "word": 9
+    },
+    {
+     "id": "kumbha",
+     "act": "grow",
+     "word": 13
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 3
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "point",
+     "word": 1
+    },
+    {
+     "id": "indra",
+     "act": "think",
+     "word": 7
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "bow",
+     "word": 8
+    },
+    {
+     "id": "indra",
+     "act": "exit_right",
+     "word": 10
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "kumbha",
+     "act": "pray",
+     "word": 0
+    }
+   ],
+   "hang": [
+    {
+     "item": "lotus",
+     "word": 8
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "kumbha",
+     "act": "lift",
+     "word": 1
+    },
+    {
+     "id": "kumbha",
+     "act": "hips",
+     "word": 9
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "kumbha",
+     "act": "ask",
+     "word": 1
+    },
+    {
+     "id": "kumbha",
+     "act": "sleep",
+     "word": 6
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "kumbha",
+     "act": "stand",
+     "word": 11
+    }
+   ],
+   "hang": [
+    {
+     "item": "cloud",
+     "word": 2
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "kumbha",
+     "act": "weep",
+     "word": 6
+    },
+    {
+     "id": "kumbha",
+     "act": "fall",
+     "word": 11
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "ravana",
+     "act": "pray",
+     "word": 2
+    },
+    {
+     "id": "ravana",
+     "act": "bow",
+     "word": 14
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "kumbha",
+     "act": "kneel",
+     "word": 9
+    }
+   ],
+   "hang": [
+    {
+     "item": "star",
+     "word": 9
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

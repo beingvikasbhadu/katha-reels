@@ -1,0 +1,276 @@
+{
+ "title": "कुंभकर्ण का असली सच",
+ "source": "वाल्मीकि रामायण, उत्तर कांड",
+ "keywords": [
+  "कुंभकर्ण",
+  "निर्देवत्वम्",
+  "निद्रा",
+  "सरस्वती",
+  "वरदान",
+  "तपस्या"
+ ],
+ "cast": {
+  "kumbha": {
+   "body": "demon",
+   "skin": "brown",
+   "head": "mukut",
+   "dhoti": "red",
+   "top": "none",
+   "beard": "black",
+   "mustache": true,
+   "jewelry": "royal",
+   "item_l": "none",
+   "item_r": "none",
+   "name": "कुंभकर्ण"
+  },
+  "indra": {
+   "preset": "indra",
+   "name": "इंद्रदेव"
+  },
+  "ravana": {
+   "preset": "ravana",
+   "name": "रावण"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "lanka",
+   "tod": "night",
+   "music": "mystery",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "kumbha",
+     "at": "center",
+     "size": "close",
+     "pose": "knees",
+     "expr": "weary",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "mountain",
+   "tod": "dawn",
+   "music": "tense",
+   "fx": [
+    "fire"
+   ],
+   "chars": [
+    {
+     "id": "kumbha",
+     "at": "center",
+     "size": "close",
+     "pose": "dhyana",
+     "expr": "stern",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "devlok",
+   "tod": "divine",
+   "music": "tense",
+   "fx": [
+    "lightning"
+   ],
+   "chars": [
+    {
+     "id": "indra",
+     "at": "center",
+     "size": "close",
+     "pose": "stop",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "mountain",
+   "tod": "sunset",
+   "music": "epic",
+   "fx": [
+    "divine_light"
+   ],
+   "chars": [
+    {
+     "id": "kumbha",
+     "at": "center",
+     "size": "close",
+     "pose": "ask",
+     "expr": "surprised",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "lanka",
+   "tod": "blood",
+   "music": "sad",
+   "fx": [
+    "embers"
+   ],
+   "chars": [
+    {
+     "id": "ravana",
+     "at": "left",
+     "size": "medium",
+     "pose": "point",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "kumbha",
+     "at": "right",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "sad",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "कुंभकर्ण छह महीने अपनी मर्जी से नहीं सोता था, | देवताओं ने उसके साथ भयंकर छल किया था!",
+   "pause": 340,
+   "cue": "boom",
+   "punch": true,
+   "focus": "kumbha"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "गोकर्ण तीर्थ पर कुंभकर्ण ने | हज़ारों साल तक घोर तपस्या की।",
+   "pause": 240,
+   "cue": "rewind",
+   "focus": "kumbha"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "चारों ओर जलती अग्नि और तूफ़ानों के बीच | उसका तपोबल देखकर तीनों लोक हिल गए।",
+   "pause": 280,
+   "pose": {
+    "kumbha": "arms_up"
+   },
+   "focus": "kumbha"
+  },
+  {
+   "scene": "s3",
+   "who": "indra",
+   "text": "अगर इसे वरदान मिला, | तो यह पूरी सृष्टि को निगल जाएगा!",
+   "pause": 300,
+   "cue": "hit",
+   "punch": true,
+   "focus": "indra"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "भयभीत होकर देवराज इंद्र | सीधे परमपिता ब्रह्मा की शरण में पहुंचे।",
+   "pause": 250,
+   "pose": {
+    "indra": "namaste"
+   },
+   "focus": "indra"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "ब्रह्माजी ने देवताओं की रक्षा के लिए | देवी सरस्वती को कुंभकर्ण की जीभ पर बैठा दिया।",
+   "pause": 320,
+   "cue": "swell",
+   "focus": "kumbha"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "वह मांगना चाहता था 'निर्देवत्वम्', | यानी देवताओं पर पूर्ण विजय!",
+   "pause": 250,
+   "focus": "kumbha"
+  },
+  {
+   "scene": "s4",
+   "who": "kumbha",
+   "text": "प्रभु! मुझे वर्षों तक | केवल घोर निद्रा चाहिए!",
+   "pause": 380,
+   "cue": "sting",
+   "punch": true,
+   "pose": {
+    "kumbha": "ask"
+   },
+   "expr": {
+    "kumbha": "surprised"
+   },
+   "focus": "kumbha"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "ब्रह्माजी ने तथास्तु कहा, | और देवी सरस्वती उसके कंठ से बाहर निकल गईं।",
+   "pause": 260,
+   "focus": "kumbha"
+  },
+  {
+   "scene": "s5",
+   "who": "kumbha",
+   "text": "हे विधाता, यह मेरे मुख से क्या निकल गया! | मेरा सर्वस्व लुट गया!",
+   "pause": 330,
+   "cue": "dhum",
+   "pose": {
+    "kumbha": "weep"
+   },
+   "expr": {
+    "kumbha": "sad"
+   },
+   "focus": "kumbha"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "रावण के गिड़गिड़ाने पर छह महीने की छूट तो मिली, | लेकिन राक्षस कुल की पराजय तय हो गई।",
+   "pause": 340,
+   "focus": "wide"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "एक भटके हुए शब्द ने | अजेय योद्धा का पूरा भाग्य बदल दिया।",
+   "pause": 320,
+   "punch": true,
+   "focus": "wide"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "कुंभकर्ण छह महीने तक क्यों सोता था? 😱\n\nवाल्मीकि रामायण के उत्तर कांड (सर्ग १०) के अनुसार, कुंभकर्ण ने गोकर्ण तीर्थ पर ऐसी घोर तपस्या की थी कि देवता थर-थर कांपने लगे। वह ब्रह्माजी से 'निर्देवत्वम्' यानी देवताओं पर विजय मांगना चाहता था।\n\nदेवताओं के अनुरोध पर ब्रह्माजी ने देवी सरस्वती को उसकी जिह्वा पर स्थापित किया, और कुंभकर्ण के मुख से निकला—'स्वप्तुं वर्षाण्यनेकानि' (मुझे वर्षों की नींद चाहिए)।\n\nक्या आप यह प्राचीन रहस्य पहले से जानते थे? कमेंट्स में बताइए!\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#ramayan #kumbhakarna #ravana #valmikiramayan #sanatandharma #hindumythology #kahani #reelsindia #unheardstories #mythologystories #dailyreels #vedas",
+ "id": "kumbhakarna",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
