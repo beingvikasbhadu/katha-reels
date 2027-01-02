@@ -1,0 +1,154 @@
+{
+ "lines": {
+  "0": {
+   "acts": [
+    {
+     "id": "bali",
+     "act": "hips",
+     "word": 4
+    }
+   ]
+  },
+  "1": {
+   "acts": [
+    {
+     "id": "bali",
+     "act": "lift",
+     "word": 10
+    }
+   ]
+  },
+  "2": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "think",
+     "word": 5
+    }
+   ]
+  },
+  "3": {
+   "acts": [
+    {
+     "id": "indra",
+     "act": "give",
+     "word": 3,
+     "target": "bali"
+    },
+    {
+     "id": "indra",
+     "act": "bless",
+     "word": 9,
+     "target": "bali"
+    }
+   ],
+   "hang": [
+    {
+     "item": "kavach",
+     "word": 3
+    }
+   ]
+  },
+  "4": {
+   "acts": [
+    {
+     "id": "bali",
+     "act": "hips",
+     "word": 7
+    }
+   ]
+  },
+  "5": {
+   "acts": [
+    {
+     "id": "bali",
+     "act": "fight",
+     "word": 4
+    }
+   ]
+  },
+  "6": {
+   "acts": [
+    {
+     "id": "ram",
+     "act": "shoot",
+     "word": 2,
+     "target": "bali"
+    },
+    {
+     "id": "bali",
+     "act": "fall",
+     "word": 6
+    }
+   ],
+   "hang": [
+    {
+     "item": "bow",
+     "word": 2
+    }
+   ]
+  },
+  "7": {
+   "acts": [
+    {
+     "id": "bali",
+     "act": "ask",
+     "word": 5,
+     "target": "ram"
+    }
+   ]
+  },
+  "8": {
+   "acts": [
+    {
+     "id": "ram",
+     "act": "point",
+     "word": 0,
+     "target": "bali"
+    }
+   ]
+  },
+  "9": {
+   "acts": [
+    {
+     "id": "ram",
+     "act": "point",
+     "word": 8,
+     "target": "bali"
+    }
+   ]
+  },
+  "10": {
+   "acts": [
+    {
+     "id": "bali",
+     "act": "bow",
+     "word": 3,
+     "target": "ram"
+    }
+   ],
+   "hang": [
+    {
+     "item": "kavach",
+     "word": 7
+    }
+   ]
+  },
+  "11": {
+   "acts": [
+    {
+     "id": "ram",
+     "act": "heart",
+     "word": 8
+    }
+   ],
+   "hang": [
+    {
+     "item": "sun",
+     "word": 0
+    }
+   ]
+  }
+ },
+ "model": "gemini-3.8-flash"
+}

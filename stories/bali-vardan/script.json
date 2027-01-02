@@ -1,0 +1,357 @@
+{
+ "title": "बाली का असली सच",
+ "source": "वाल्मीकि रामायण, किष्किंधा कांड",
+ "keywords": [
+  "बाली",
+  "श्री राम",
+  "इंद्र",
+  "स्वर्ण माला",
+  "सुग्रीव",
+  "धर्म",
+  "किष्किंधा"
+ ],
+ "cast": {
+  "ram": {
+   "preset": "ram",
+   "name": "श्री राम"
+  },
+  "indra": {
+   "preset": "indra",
+   "name": "इंद्रदेव"
+  },
+  "bali": {
+   "body": "monkey",
+   "skin": "brown",
+   "head": "mukut",
+   "dhoti": "yellow",
+   "top": "none",
+   "beard": "black",
+   "mustache": true,
+   "jewelry": "royal",
+   "item_l": "none",
+   "item_r": "none",
+   "name": "बाली"
+  }
+ },
+ "scenes": {
+  "s1": {
+   "bg": "forest",
+   "tod": "blood",
+   "music": "tense",
+   "fx": [
+    "dark"
+   ],
+   "chars": [
+    {
+     "id": "bali",
+     "at": "center",
+     "size": "giant",
+     "pose": "fight",
+     "expr": "angry",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s2": {
+   "bg": "devlok",
+   "tod": "divine",
+   "music": "divine",
+   "fx": [
+    "petals"
+   ],
+   "chars": [
+    {
+     "id": "indra",
+     "at": "left",
+     "size": "medium",
+     "pose": "bless",
+     "expr": "smile",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "bali",
+     "at": "right",
+     "size": "medium",
+     "pose": "namaste",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s3": {
+   "bg": "court",
+   "tod": "day",
+   "music": "epic",
+   "fx": [],
+   "chars": [
+    {
+     "id": "bali",
+     "at": "center",
+     "size": "close",
+     "pose": "hips",
+     "expr": "laugh",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s4": {
+   "bg": "forest",
+   "tod": "storm",
+   "music": "battle",
+   "fx": [
+    "arrows"
+   ],
+   "chars": [
+    {
+     "id": "ram",
+     "at": "left",
+     "size": "medium",
+     "pose": "archer",
+     "expr": "stern",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "bali",
+     "at": "right",
+     "size": "medium",
+     "pose": "stop",
+     "expr": "fear",
+     "sit": false,
+     "back": false
+    }
+   ]
+  },
+  "s5": {
+   "bg": "plain",
+   "tod": "sunset",
+   "music": "sad",
+   "fx": [
+    "dust"
+   ],
+   "chars": [
+    {
+     "id": "ram",
+     "at": "left",
+     "size": "medium",
+     "pose": "hold",
+     "expr": "calm",
+     "sit": false,
+     "back": false
+    },
+    {
+     "id": "bali",
+     "at": "right",
+     "size": "medium",
+     "pose": "knees",
+     "expr": "weary",
+     "sit": true,
+     "back": false
+    }
+   ]
+  },
+  "cta": {
+   "bg": "cosmic",
+   "tod": "night",
+   "music": "triumph",
+   "fx": [],
+   "chars": []
+  }
+ },
+ "lines": [
+  {
+   "scene": "s1",
+   "who": "narrator",
+   "text": "क्या राम सच में | बाली के वरदान से डर गए थे?",
+   "pause": 300,
+   "cue": "boom",
+   "punch": true,
+   "pose": {
+    "bali": "fight"
+   },
+   "expr": {
+    "bali": "angry"
+   },
+   "focus": "bali"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "लोग मानते हैं कि सामने आने वाले का | आधा बल बाली ले लेता था।",
+   "pause": 250,
+   "cue": "rewind",
+   "punch": false,
+   "card": "इंद्र की स्वर्ण माला",
+   "pose": {
+    "indra": "bless"
+   },
+   "expr": {
+    "indra": "smile"
+   },
+   "focus": "indra"
+  },
+  {
+   "scene": "s2",
+   "who": "narrator",
+   "text": "मगर मूल वाल्मीकि रामायण में | बात कुछ और ही लिखी है!",
+   "pause": 250,
+   "punch": false,
+   "pose": {
+    "bali": "namaste"
+   },
+   "expr": {
+    "bali": "calm"
+   },
+   "focus": "bali"
+  },
+  {
+   "scene": "s2",
+   "who": "indra",
+   "text": "बाली! यह स्वर्णिम माला | युद्ध में तुम्हारे प्राणों की रक्षा करेगी।",
+   "pause": 350,
+   "cue": "swell",
+   "punch": true,
+   "pose": {
+    "indra": "point"
+   },
+   "expr": {
+    "indra": "serene"
+   },
+   "focus": "indra"
+  },
+  {
+   "scene": "s3",
+   "who": "narrator",
+   "text": "इस दिव्य माला के कारण | रावण भी बाली से पराजित हुआ।",
+   "pause": 300,
+   "punch": false,
+   "pose": {
+    "bali": "hips"
+   },
+   "expr": {
+    "bali": "laugh"
+   },
+   "focus": "bali"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "फिर जब किष्किंधा में युद्ध हुआ, | तो राम ने वृक्ष की ओट ली।",
+   "pause": 300,
+   "prop": "bow",
+   "punch": false,
+   "pose": {
+    "ram": "archer"
+   },
+   "expr": {
+    "ram": "stern"
+   },
+   "focus": "ram"
+  },
+  {
+   "scene": "s4",
+   "who": "narrator",
+   "text": "एक ही बाण से | महाबली बाली धराशायी हो गया।",
+   "pause": 400,
+   "cue": "sting",
+   "punch": true,
+   "pose": {
+    "bali": "stop"
+   },
+   "expr": {
+    "bali": "fear"
+   },
+   "focus": "bali"
+  },
+  {
+   "scene": "s5",
+   "who": "bali",
+   "text": "हे राघव! छिपकर प्रहार किया? | क्या धर्म के रक्षक का यही आचरण है?",
+   "pause": 350,
+   "cue": "hit",
+   "punch": true,
+   "pose": {
+    "bali": "ask"
+   },
+   "expr": {
+    "bali": "sad"
+   },
+   "focus": "bali"
+  },
+  {
+   "scene": "s5",
+   "who": "ram",
+   "text": "बाली! तुमने जीवित अनुज की भार्या छीनकर | मर्यादा का घोर उल्लंघन किया।",
+   "pause": 300,
+   "punch": false,
+   "pose": {
+    "ram": "stop"
+   },
+   "expr": {
+    "ram": "stern"
+   },
+   "focus": "ram"
+  },
+  {
+   "scene": "s5",
+   "who": "ram",
+   "text": "राजधर्म के अनुसार दुराचारी पशु पर | आड़ से प्रहार करना भी उचित दंड है।",
+   "pause": 350,
+   "punch": false,
+   "pose": {
+    "ram": "point"
+   },
+   "expr": {
+    "ram": "calm"
+   },
+   "focus": "ram"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "बाली ने सत्य स्वीकारा | और वह दिव्य माला सुग्रीव को सौंप दी।",
+   "pause": 350,
+   "cue": "riser",
+   "punch": true,
+   "pose": {
+    "bali": "knees"
+   },
+   "expr": {
+    "bali": "weary"
+   },
+   "focus": "bali"
+  },
+  {
+   "scene": "s5",
+   "who": "narrator",
+   "text": "राम भयभीत नहीं थे, | उन्होंने केवल दंड-नीति का पालन किया था।",
+   "pause": 400,
+   "punch": false,
+   "pose": {
+    "ram": "hold"
+   },
+   "expr": {
+    "ram": "serene"
+   },
+   "focus": "ram"
+  },
+  {
+   "scene": "cta",
+   "who": "narrator",
+   "text": "ऐसी और कहानियों के लिए, फ़ॉलो करो।",
+   "pause": 500
+  }
+ ],
+ "caption": "क्या प्रभु श्री राम बाली से भयभीत थे? 🏹\n\nजनमानस में धारणा है कि बाली के सम्मुख आने पर आधा बल छिन जाता था, परंतु मूल वाल्मीकि रामायण के अनुसार देवराज इंद्र ने बाली को एक दिव्य स्वर्ण माला दी थी, जो युद्ध में उसकी जीवन-ऊर्जा और विजय की रक्षा करती थी।\n\nप्रभु श्री राम ने स्पष्ट किया कि अनुज सुग्रीव की पत्नी का हरण करने वाले अधर्मी को दंड देना राजधर्म था, छल नहीं। अंत समय में बाली ने स्वयं राम के न्याय को स्वीकार किया।\n\nक्या आपको वाल्मीकि रामायण का यह पक्ष पता था? अपने विचार कमेंट्स में लिखें! 👇\n\nऐसी ही कहानियों के लिए फ़ॉलो करो 🙏\n\n#ramayan #shrirama #valmikiramayan #bali #kishkindha #hindumythology #sanatandharma #reelsindia #dailyreels #viralreels #indianmythology #vedicstories",
+ "id": "bali-vardan",
+ "version": 4,
+ "series": "अनसुनी कथाएँ",
+ "handle": "@ansuni_.kathayein",
+ "narration": "single",
+ "narrator_voice": "Fenrir",
+ "voice_prompt": "Say like a popular Hindi Instagram story narrator: natural, conversational and confident, at an unhurried storytelling pace with small pauses, like telling a gripping story to a friend; change your tone slightly for each character's lines:"
+}
